@@ -24271,7 +24271,399 @@
       "transliteration": "Kya aap HOT SOSS alag se de DENGE?",
       "category": "Ordering Food & Dining",
       "generated_at": "2026-11-27T18:17:52.370683"
+    },
+    {
+      "english": "I can be nervous and still act.",
+      "hindi": "मैं घबराया हुआ भी हूँ, फिर भी कदम उठा सकता हूँ।",
+      "transliteration": "Main GHABRAAYA hua bhi hoon, phir bhi KADAM utha sakta hoon.",
+      "category": "Confidence",
+      "generated_at": "2026-11-28T16:59:10.154330"
+    },
+    {
+      "english": "Today I choose honesty over performance.",
+      "hindi": "आज मैं दिखावे से ज़्यादा ईमानदारी चुनता हूँ।",
+      "transliteration": "Aaj main DIKHAAVE se zyada EEMAANDAARI chunta hoon.",
+      "category": "Confidence",
+      "generated_at": "2026-11-28T16:59:10.154330"
+    },
+    {
+      "english": "I speak slowly, my calm returns.",
+      "hindi": "मैं धीरे बोलता हूँ, मेरी शांति वापस आती है।",
+      "transliteration": "Main DHEERE bolta hoon, meri SHAANTI vaapas aati hai.",
+      "category": "Confidence",
+      "generated_at": "2026-11-28T16:59:10.154330"
+    },
+    {
+      "english": "My boundaries protect my peace, daily.",
+      "hindi": "मेरी सीमाएँ हर दिन मेरी शांति बचाती हैं।",
+      "transliteration": "Meri SEEMAAYEIN har din meri SHAANTI bachati hain.",
+      "category": "Confidence",
+      "generated_at": "2026-11-28T16:59:10.154330"
+    },
+    {
+      "english": "I trust my readiness, not perfection.",
+      "hindi": "मैं अपनी तैयारी पर भरोसा करता हूँ, परफेक्शन पर नहीं।",
+      "transliteration": "Main apni TAYAARI par bharosa karta hoon, PARFECTION par nahin.",
+      "category": "Confidence",
+      "generated_at": "2026-11-28T16:59:10.154330"
+    },
+    {
+      "english": "I can change my mind with grace.",
+      "hindi": "मैं गरिमा से अपना मन बदल सकता हूँ।",
+      "transliteration": "Main GARIIMA se apna mann badal sakta hoon.",
+      "category": "Confidence",
+      "generated_at": "2026-11-28T16:59:10.154330"
+    },
+    {
+      "english": "I set one clear intention right now.",
+      "hindi": "मैं अभी एक साफ़ इरादा तय करता हूँ।",
+      "transliteration": "Main abhi ek SAAF iraada tay karta hoon.",
+      "category": "Confidence",
+      "generated_at": "2026-11-28T16:59:10.154330"
+    },
+    {
+      "english": "Say yes to gentle change",
+      "hindi": "हल्का-सा बदलाव अपनाओ,",
+      "transliteration": "Halka-sa badlav apnaao,",
+      "category": "Growth",
+      "generated_at": "2026-11-28T16:59:10.154330"
+    },
+    {
+      "english": "One uncomfortable minute builds confidence",
+      "hindi": "एक असहज मिनट, कॉन्फिडेंस बढ़ाता है,",
+      "transliteration": "Ek asahaj minit, confidence badhata hai,",
+      "category": "Growth",
+      "generated_at": "2026-11-28T16:59:10.154330"
+    },
+    {
+      "english": "Keep your promises to yourself",
+      "hindi": "अपने आप से किए वादे निभाओ,",
+      "transliteration": "Apne aap se kiye vaade nibhao,",
+      "category": "Growth",
+      "generated_at": "2026-11-28T16:59:10.154330"
+    },
+    {
+      "english": "Turn setbacks into useful data",
+      "hindi": "असफलता को उपयोगी डेटा बनाओ,",
+      "transliteration": "Asafalta ko upyogi data banao,",
+      "category": "Growth",
+      "generated_at": "2026-11-28T16:59:10.154330"
+    },
+    {
+      "english": "Speak to yourself with respect",
+      "hindi": "अपने लिए सम्मान से बोलो,",
+      "transliteration": "Apne liye samman se bolo,",
+      "category": "Growth",
+      "generated_at": "2026-11-28T16:59:10.154330"
+    },
+    {
+      "english": "Upgrade your environment for growth",
+      "hindi": "विकास के लिए अपना माहौल बदलो,",
+      "transliteration": "Vikas ke liye apna mahaul badlo,",
+      "category": "Growth",
+      "generated_at": "2026-11-28T16:59:10.154330"
+    },
+    {
+      "english": "Learn by asking better questions",
+      "hindi": "अच्छे सवाल पूछकर सीखो,",
+      "transliteration": "Achchhe sawaal poochhkar seekho,",
+      "category": "Growth",
+      "generated_at": "2026-11-28T16:59:10.154330"
+    },
+    {
+      "english": "I need a quiet workspace today.",
+      "hindi": "आज मुझे थोड़ी शांत जगह चाहिए।",
+      "transliteration": "Aaj mujhe THODI shaant jagah CHAHIYE.",
+      "category": "Work & Office",
+      "generated_at": "2026-11-28T16:59:10.154330"
+    },
+    {
+      "english": "Can you share the meeting agenda?",
+      "hindi": "क्या आप मीटिंग का एजेंडा भेज सकते हैं?",
+      "transliteration": "Kya aap MEETING ka EJENDA bhej sakte hain?",
+      "category": "Work & Office",
+      "generated_at": "2026-11-28T16:59:10.154330"
+    },
+    {
+      "english": "I ll handle the client call.",
+      "hindi": "मैं क्लाइंट कॉल संभाल लूंगा।",
+      "transliteration": "Main CLIENT CALL SAMBHAL loonga.",
+      "category": "Work & Office",
+      "generated_at": "2026-11-28T16:59:10.154330"
+    },
+    {
+      "english": "Where is the printer right now?",
+      "hindi": "अभी प्रिंटर कहाँ है?",
+      "transliteration": "Abhi PRINTER kahan hai?",
+      "category": "Work & Office",
+      "generated_at": "2026-11-28T16:59:10.154330"
+    },
+    {
+      "english": "Let s start with a quick check-in.",
+      "hindi": "चलो, पहले एक छोटा सा चेक-इन कर लेते हैं।",
+      "transliteration": "Chalo, pehle ek CHHOTA sa CHECK-in kar lete hain.",
+      "category": "Work & Office",
+      "generated_at": "2026-11-28T16:59:10.154330"
+    },
+    {
+      "english": "I m getting distracted by emails.",
+      "hindi": "मुझे ईमेल से ध्यान भटक रहा है।",
+      "transliteration": "Mujhe EMAIL se dhyaan BHATAK raha hai.",
+      "category": "Work & Office",
+      "generated_at": "2026-11-28T16:59:10.154330"
+    },
+    {
+      "english": "Can we move this to tomorrow?",
+      "hindi": "क्या हम इसे कल के लिए शिफ्ट कर सकते हैं?",
+      "transliteration": "Kya hum ise kal ke LIYE SHIFT kar sakte hain?",
+      "category": "Work & Office",
+      "generated_at": "2026-11-28T16:59:10.154330"
+    },
+    {
+      "english": "I’m feeling a little hopeful, today.",
+      "hindi": "मैं आज थोड़ा आशावान महसूस कर रहा",
+      "transliteration": "Main aaj THODA aashaavaan mehsoos kar raha/rahi hoon,",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-11-28T16:59:10.154330"
+    },
+    {
+      "english": "Right now, I feel emotionally raw.",
+      "hindi": "अभी, मेरा मन थोड़ा भावनात्मक रूप से नाज़ुक है,",
+      "transliteration": "Abhi, mera mann THODA bhaavnatmak roop se naazuk hai,",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-11-28T16:59:10.154330"
+    },
+    {
+      "english": "I feel warmed up, not judged.",
+      "hindi": "मुझे गर्माहट मिल रही है, जज नहीं किया जा रहा,",
+      "transliteration": "Mujhe GARAMAHT mil rahi hai, jaj nahin kiya ja raha,",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-11-28T16:59:10.154330"
+    },
+    {
+      "english": "I’m overwhelmed, but I’m coping.",
+      "hindi": "मैं अभिभूत हूँ, लेकिन संभल भी रहा",
+      "transliteration": "Main abhibhoot hoon, lekin sambhal bhi raha/rahi hoon,",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-11-28T16:59:10.154330"
+    },
+    {
+      "english": "That news shook me up.",
+      "hindi": "वह खबर ने मुझे झकझोर दिया,",
+      "transliteration": "Woh khabar ne mujhe JHAKJHOR diya,",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-11-28T16:59:10.154330"
+    },
+    {
+      "english": "I feel my confidence coming back.",
+      "hindi": "मेरा आत्मविश्वास लौटता हुआ लग रहा है,",
+      "transliteration": "Mera aatmvishvaas lauta hua lag raha hai,",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-11-28T16:59:10.154330"
+    },
+    {
+      "english": "I’m holding back tears right now.",
+      "hindi": "मैं अभी अभी आँसू रोक रहा",
+      "transliteration": "Main abhi abhi AANSOO rok raha/rahi hoon,",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-11-28T16:59:10.154330"
+    },
+    {
+      "english": "Focus on value, not applause.",
+      "hindi": "ताली नहीं, काम की वैल्यू पर फोकस करो।",
+      "transliteration": "Taali nahin, kaam ki VAilYoo par FOKAS karo.",
+      "category": "Success",
+      "generated_at": "2026-11-28T16:59:10.154330"
+    },
+    {
+      "english": "Win the morning, win the day.",
+      "hindi": "सुबह जीतोगे, दिन अपने आप जीत जाएगा।",
+      "transliteration": "Subah jeetoge, din apne aap jeet jaayega.",
+      "category": "Success",
+      "generated_at": "2026-11-28T16:59:10.154330"
+    },
+    {
+      "english": "Break big goals into tiny steps.",
+      "hindi": "बड़े लक्ष्य को छोटे कदमों में तोड़ो।",
+      "transliteration": "Bade LAKSHY ko chhote KADamon mein todo.",
+      "category": "Success",
+      "generated_at": "2026-11-28T16:59:10.154330"
+    },
+    {
+      "english": "Do one thing, do it well.",
+      "hindi": "एक काम करो, उसे अच्छे से करो।",
+      "transliteration": "Ek kaam karo, use achchhe se karo.",
+      "category": "Success",
+      "generated_at": "2026-11-28T16:59:10.154330"
+    },
+    {
+      "english": "Choose effort you can repeat.",
+      "hindi": "ऐसी मेहनत चुनो, जो तुम रोज़ दोहरा सको।",
+      "transliteration": "Aisi MEHNAT chuno, jo tum roz DObhRA sako.",
+      "category": "Success",
+      "generated_at": "2026-11-28T16:59:10.154330"
+    },
+    {
+      "english": "Let feedback sharpen your direction.",
+      "hindi": "फीडबैक को दिशा बनाने दो।",
+      "transliteration": "FEEDbak ko disha banane do.",
+      "category": "Success",
+      "generated_at": "2026-11-28T16:59:10.154330"
+    },
+    {
+      "english": "Keep moving, even in small ways.",
+      "hindi": "छोटे तरीकों से ही सही, चलते रहो।",
+      "transliteration": "Chhote tareekon se hi sahi, chalte raho.",
+      "category": "Success",
+      "generated_at": "2026-11-28T16:59:10.154330"
+    },
+    {
+      "english": "Is breakfast served early tomorrow?",
+      "hindi": "क्या नाश्ता कल जल्दी मिलेगा?",
+      "transliteration": "Kya NAASHTA kal jaldi milega?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-11-28T16:59:10.154330"
+    },
+    {
+      "english": "What’s the WiFi speed like here?",
+      "hindi": "यहाँ इंटरनेट की स्पीड कैसी है?",
+      "transliteration": "Yahaan INTERNET ki SPEED kaisi hai?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-11-28T16:59:10.154330"
+    },
+    {
+      "english": "Do you have a quiet wing?",
+      "hindi": "क्या आपके पास शांत वाला सेक्शन है?",
+      "transliteration": "Kya aapke paas shaant wala SECTION hai?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-11-28T16:59:10.154330"
+    },
+    {
+      "english": "Can I get a room near the elevator?",
+      "hindi": "क्या मुझे लिफ्ट के पास कमरा मिल सकता है?",
+      "transliteration": "Kya mujhe LIFT ke paas kamra mil sakta hai?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-11-28T16:59:10.154330"
+    },
+    {
+      "english": "Could I store my luggage today?",
+      "hindi": "क्या आज मेरा सामान रख सकते हैं?",
+      "transliteration": "Kya aaj mera SAAMAAN rakh sakte hain?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-11-28T16:59:10.154330"
+    },
+    {
+      "english": "Is there a mini fridge in the room?",
+      "hindi": "क्या कमरे में मिनी फ्रिज है?",
+      "transliteration": "Kya kamre mein MINI FRIDGE hai?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-11-28T16:59:10.154330"
+    },
+    {
+      "english": "Do rooms have blackout curtains?",
+      "hindi": "क्या कमरों में ब्लैकआउट परदे होते हैं?",
+      "transliteration": "Kya kamron mein BLACKOUT PARDE hote hain?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-11-28T16:59:10.154330"
+    },
+    {
+      "english": "I’m not asking for perfection.",
+      "hindi": "मैं परफेक्शन की मांग नहीं कर रहा",
+      "transliteration": "Main PER-fek-shen ki maang nahin kar raha/rahi.",
+      "category": "Forgiveness",
+      "generated_at": "2026-11-28T16:59:10.154330"
+    },
+    {
+      "english": "Let’s reset without blaming.",
+      "hindi": "चलो बिना दोषारोपण के फिर से शुरू करें।",
+      "transliteration": "Chalo bina dosh-aaro-pan ke phir se shuru karein.",
+      "category": "Forgiveness",
+      "generated_at": "2026-11-28T16:59:10.154330"
+    },
+    {
+      "english": "I forgive, even if it stings.",
+      "hindi": "मैं माफ कर देता",
+      "transliteration": "Main maaf kar deta/deti hoon, bhale hi chubhta ho.",
+      "category": "Forgiveness",
+      "generated_at": "2026-11-28T16:59:10.154330"
+    },
+    {
+      "english": "I’ll choose mercy, slowly.",
+      "hindi": "मैं धीरे-धीरे दया चुनूँगा",
+      "transliteration": "Main dheere-dheere DAYA chununga/chunungi.",
+      "category": "Forgiveness",
+      "generated_at": "2026-11-28T16:59:10.154330"
+    },
+    {
+      "english": "We can be kind, not just polite.",
+      "hindi": "हम सिर्फ शिष्ट न रहें, हम दयालु रहें।",
+      "transliteration": "Hum sirf SHIST na rahen, hum DAYALU rahen.",
+      "category": "Forgiveness",
+      "generated_at": "2026-11-28T16:59:10.154330"
+    },
+    {
+      "english": "I’m letting go of my anger.",
+      "hindi": "मैं अपनी गुस्से को छोड़ रहा",
+      "transliteration": "Main apni gusse ko chhod raha/rahi hoon.",
+      "category": "Forgiveness",
+      "generated_at": "2026-11-28T16:59:10.154330"
+    },
+    {
+      "english": "Thank you, I can unclench now.",
+      "hindi": "धन्यवाद, अब मैं अपना मन ढीला कर सकता",
+      "transliteration": "Dhanyavaad, ab main apna man dheela kar sakta/sakti hoon.",
+      "category": "Forgiveness",
+      "generated_at": "2026-11-28T16:59:10.154330"
+    },
+    {
+      "english": "My mom always remembers my birthday.",
+      "hindi": "मेरी माँ हमेशा मेरी जन्मदिन याद रखती है।",
+      "transliteration": "Meri maa HAMESHA meri janm-din YAAD rakhti hai.",
+      "category": "Family & Home",
+      "generated_at": "2026-11-28T16:59:10.154330"
+    },
+    {
+      "english": "Dad checks on me after work.",
+      "hindi": "पापा काम के बाद मेरे हाल-चाल पूछते हैं।",
+      "transliteration": "Papa kaam ke baad mere haal-CHAAL poochhte hain.",
+      "category": "Family & Home",
+      "generated_at": "2026-11-28T16:59:10.154330"
+    },
+    {
+      "english": "We sit together, then plan the week.",
+      "hindi": "हम साथ बैठते हैं, फिर हफ्ते की योजना बनाते हैं।",
+      "transliteration": "Hum saath BAITHte hain, phir hafte ki yojana BANATE hain.",
+      "category": "Family & Home",
+      "generated_at": "2026-11-28T16:59:10.154330"
+    },
+    {
+      "english": "Please tell me what you need.",
+      "hindi": "कृपया बताओ तुम्हें क्या चाहिए।",
+      "transliteration": "Kripya BATAO tumhe kya CHAHIYE.",
+      "category": "Family & Home",
+      "generated_at": "2026-11-28T16:59:10.154330"
+    },
+    {
+      "english": "I tidy up while we chat.",
+      "hindi": "हम बात करते करते मैं घर सहेज देती हूँ।",
+      "transliteration": "Hum baat karte karte main ghar SAHEJ deti hoon.",
+      "category": "Family & Home",
+      "generated_at": "2026-11-28T16:59:10.154330"
+    },
+    {
+      "english": "The laundry can wait, we talk first.",
+      "hindi": "कपड़े धोना बाद में, पहले हम बात करते हैं।",
+      "transliteration": "Kapde dhona BAAD mein, pehle hum baat karte hain.",
+      "category": "Family & Home",
+      "generated_at": "2026-11-28T16:59:10.154330"
+    },
+    {
+      "english": "Let’s keep the doorway welcoming.",
+      "hindi": "चलो, दरवाज़े को हमेशा स्वागत वाला रखें।",
+      "transliteration": "Chalo, darvaaze ko HAMESHA svaagat wala rakhen.",
+      "category": "Family & Home",
+      "generated_at": "2026-11-28T16:59:10.154330"
     }
   ],
-  "last_updated": "2026-11-27T18:17:52.370683"
+  "last_updated": "2026-11-28T16:59:10.154330"
 }
