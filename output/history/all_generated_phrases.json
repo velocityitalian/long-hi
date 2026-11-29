@@ -24663,7 +24663,399 @@
       "transliteration": "Chalo, darvaaze ko HAMESHA svaagat wala rakhen.",
       "category": "Family & Home",
       "generated_at": "2026-11-28T16:59:10.154330"
+    },
+    {
+      "english": "Thank you for showing up for me.",
+      "hindi": "धन्यवाद, मेरे लिए साथ निभाने के लिए।",
+      "transliteration": "dhanyavaad, mere liye saath nibhaane ke liye",
+      "category": "Gratitude",
+      "generated_at": "2026-11-29T17:00:58.745990"
+    },
+    {
+      "english": "I really appreciate your honest feedback.",
+      "hindi": "मैं सच में आपकी ईमानदार प्रतिक्रिया की कद्र करता",
+      "transliteration": "main sach mein aapki eemaan-daar pratikriya ki kadar karta/kar-ti hoon",
+      "category": "Gratitude",
+      "generated_at": "2026-11-29T17:00:58.745990"
+    },
+    {
+      "english": "Your words helped me breathe again.",
+      "hindi": "आपके शब्दों ने मुझे फिर से चैन दिया।",
+      "transliteration": "aapke shabdon ne mujhe phir se chain diya",
+      "category": "Gratitude",
+      "generated_at": "2026-11-29T17:00:58.745990"
+    },
+    {
+      "english": "I’m grateful for your patience today.",
+      "hindi": "आज आपके धैर्य के लिए मैं आभारी हूँ।",
+      "transliteration": "aaj aapke dhairya ke liye main aabhaari hoon",
+      "category": "Gratitude",
+      "generated_at": "2026-11-29T17:00:58.745990"
+    },
+    {
+      "english": "Thank you, that small kindness mattered.",
+      "hindi": "धन्यवाद, वो छोटी-सी मदद सच में मायने रखती है।",
+      "transliteration": "dhanyavaad, vo chhoti-si madad sach mein maayne rakhti hai",
+      "category": "Gratitude",
+      "generated_at": "2026-11-29T17:00:58.745990"
+    },
+    {
+      "english": "Thanks for making the hard part easier.",
+      "hindi": "कठिन हिस्से को आसान बनाने के लिए धन्यवाद।",
+      "transliteration": "kathin hisse ko aasaan banaane ke liye dhanyavaad",
+      "category": "Gratitude",
+      "generated_at": "2026-11-29T17:00:58.745990"
+    },
+    {
+      "english": "I’m thankful for your follow-through.",
+      "hindi": "मैं आपके पूरे करके दिखाने के लिए आभारी हूँ।",
+      "transliteration": "main aapke poore karke dikhaane ke liye aabhaari hoon",
+      "category": "Gratitude",
+      "generated_at": "2026-11-29T17:00:58.745990"
+    },
+    {
+      "english": "Make today lighter, not perfect.",
+      "hindi": "आज को हल्का बनाओ, परफेक्ट नहीं।",
+      "transliteration": "Aaj ko H LKA banao, parFECT nahi.",
+      "category": "Motivation",
+      "generated_at": "2026-11-29T17:00:58.745990"
+    },
+    {
+      "english": "Say it, do it, repeat.",
+      "hindi": "कहो, करो, और फिर दोहराओ।",
+      "transliteration": "Kaho, Karo, aur phir DOHRAo.",
+      "category": "Motivation",
+      "generated_at": "2026-11-29T17:00:58.745990"
+    },
+    {
+      "english": "Discomfort is a signpost, not a stop.",
+      "hindi": "असहजता रास्ते का संकेत है, रोक नहीं।",
+      "transliteration": "ASHAJta raaste ka sanket hai, rok nahi.",
+      "category": "Motivation",
+      "generated_at": "2026-11-29T17:00:58.745990"
+    },
+    {
+      "english": "Choose one promise to keep.",
+      "hindi": "एक वादा चुनो जिसे निभाना है।",
+      "transliteration": "Ek WAADA chuno jise NIBHANA hai.",
+      "category": "Motivation",
+      "generated_at": "2026-11-29T17:00:58.745990"
+    },
+    {
+      "english": "Let your effort become your identity.",
+      "hindi": "अपना प्रयास ही अपनी पहचान बने।",
+      "transliteration": "Apna PRAyas hi apni P HChaan bane.",
+      "category": "Motivation",
+      "generated_at": "2026-11-29T17:00:58.745990"
+    },
+    {
+      "english": "Small courage, big direction.",
+      "hindi": "छोटी हिम्मत, बड़ा रास्ता।",
+      "transliteration": "ChhoTI HIMMat, bada RAasta.",
+      "category": "Motivation",
+      "generated_at": "2026-11-29T17:00:58.745990"
+    },
+    {
+      "english": "Ask, what’s the next kind action?",
+      "hindi": "पूछो, अगला सबसे अच्छा कदम क्या है।",
+      "transliteration": "Poochho, agla SABse acchha kadam kya hai.",
+      "category": "Motivation",
+      "generated_at": "2026-11-29T17:00:58.745990"
+    },
+    {
+      "english": "I let my worries drift by.",
+      "hindi": "मैं अपनी चिंताओं को ऐसे ही बहने देता हूँ।",
+      "transliteration": "Main apni chintaaon ko aise hi behne deta hoon.",
+      "category": "Inner Peace",
+      "generated_at": "2026-11-29T17:00:58.745990"
+    },
+    {
+      "english": "My inner calm is my compass.",
+      "hindi": "मेरी आंतरिक शांति मेरा मार्गदर्शक है।",
+      "transliteration": "Meri aantarik shaanti mera maargdarshak hai.",
+      "category": "Inner Peace",
+      "generated_at": "2026-11-29T17:00:58.745990"
+    },
+    {
+      "english": "I unclutter my mind, one thought.",
+      "hindi": "मैं अपने मन को एक विचार में साफ कर देता हूँ।",
+      "transliteration": "Main apne man ko ek vichaar mein saaf kar deta hoon.",
+      "category": "Inner Peace",
+      "generated_at": "2026-11-29T17:00:58.745990"
+    },
+    {
+      "english": "I stop fighting the feeling, gently.",
+      "hindi": "मैं उस एहसास से लड़ना बंद करता हूँ, धीरे से।",
+      "transliteration": "Main us ehsaas se ladna band karta hoon, dheere se.",
+      "category": "Inner Peace",
+      "generated_at": "2026-11-29T17:00:58.745990"
+    },
+    {
+      "english": "Today, I choose steady over intense.",
+      "hindi": "आज मैं तीव्रता से ज़्यादा स्थिरता चुनता हूँ।",
+      "transliteration": "Aaj main teevrata se zyaada sthirta chunta hoon.",
+      "category": "Inner Peace",
+      "generated_at": "2026-11-29T17:00:58.745990"
+    },
+    {
+      "english": "I speak to myself with care.",
+      "hindi": "मैं अपने लिए नरमी से बोलता हूँ।",
+      "transliteration": "Main apne liye narmee se bolta hoon.",
+      "category": "Inner Peace",
+      "generated_at": "2026-11-29T17:00:58.745990"
+    },
+    {
+      "english": "Even my pause is progress.",
+      "hindi": "मेरी रुकावट भी प्रगति है।",
+      "transliteration": "Meri rukawat bhi pragati hai.",
+      "category": "Inner Peace",
+      "generated_at": "2026-11-29T17:00:58.745990"
+    },
+    {
+      "english": "I can pause, then continue.",
+      "hindi": "मैं रुक सकता हूँ, फिर आगे बढ़ सकता हूँ।",
+      "transliteration": "main ruk sakta hoon, phir aage badh sakta hoon",
+      "category": "Patience",
+      "generated_at": "2026-11-29T17:00:58.745990"
+    },
+    {
+      "english": "Slow down my breath, stay kind.",
+      "hindi": "मैं अपनी साँस धीमी करता हूँ, और दयालु रहता हूँ।",
+      "transliteration": "main apni saans dheemi karta hoon, aur dayalu rehta hoon",
+      "category": "Patience",
+      "generated_at": "2026-11-29T17:00:58.745990"
+    },
+    {
+      "english": "I wait without rehearsing worst cases.",
+      "hindi": "मैं डरावने नतीजे सोचकर नहीं, धैर्य से इंतज़ार करता हूँ।",
+      "transliteration": "main daraavane nateeje sochkar nahi, dhairya se intezaar karta hoon",
+      "category": "Patience",
+      "generated_at": "2026-11-29T17:00:58.745990"
+    },
+    {
+      "english": "Good things need boring time.",
+      "hindi": "अच्छी चीज़ों को बस साधारण समय चाहिए।",
+      "transliteration": "achchi cheezon ko bas saadhaaran samay chahiye",
+      "category": "Patience",
+      "generated_at": "2026-11-29T17:00:58.745990"
+    },
+    {
+      "english": "I let the delay work for me.",
+      "hindi": "जो देरी है, मैं उसे मेरे लिए काम करने देता हूँ।",
+      "transliteration": "jo deri hai, main use mere liye kaam karne deta hoon",
+      "category": "Patience",
+      "generated_at": "2026-11-29T17:00:58.745990"
+    },
+    {
+      "english": "When it’s late, I stay steady.",
+      "hindi": "जब देर हो जाती है, मैं स्थिर रहता हूँ।",
+      "transliteration": "jab der ho jaati hai, main sthir rehta hoon",
+      "category": "Patience",
+      "generated_at": "2026-11-29T17:00:58.745990"
+    },
+    {
+      "english": "I hear people out, no rush.",
+      "hindi": "मैं लोगों की बात पूरी सुनता हूँ, बिना जल्दी के।",
+      "transliteration": "main logon ki baat poori sunta hoon, bina jaldi ke",
+      "category": "Patience",
+      "generated_at": "2026-11-29T17:00:58.745990"
+    },
+    {
+      "english": "I miss you, come closer.",
+      "hindi": "मुझे तुम्हारी याद आती है, पास आओ।",
+      "transliteration": "mujhe tumhārī yaad ātī hai, PĀS āo",
+      "category": "Love",
+      "generated_at": "2026-11-29T17:00:58.745990"
+    },
+    {
+      "english": "Your smile keeps me steady.",
+      "hindi": "तुम्हारी मुस्कान मुझे संभालती है।",
+      "transliteration": "tumhārī muskaan mujhe saṁbhāltī hai",
+      "category": "Love",
+      "generated_at": "2026-11-29T17:00:58.745990"
+    },
+    {
+      "english": "I want to build with you.",
+      "hindi": "मैं तुम्हारे साथ मिलकर आगे बनाना चाहता हूँ।",
+      "transliteration": "maiṁ tumhāre saath milkar āge banānā chāhtā hū̃",
+      "category": "Love",
+      "generated_at": "2026-11-29T17:00:58.745990"
+    },
+    {
+      "english": "I choose honesty, always with you.",
+      "hindi": "मैं हमेशा तुम्हारे साथ ईमानदारी चुनता हूँ।",
+      "transliteration": "maiṁ hameshā tumhāre saath īmāndārī chuntā hū̃",
+      "category": "Love",
+      "generated_at": "2026-11-29T17:00:58.745990"
+    },
+    {
+      "english": "Let’s share the quiet too.",
+      "hindi": "चलो, चुप्पी भी साथ बाँटते हैं।",
+      "transliteration": "chalo, chuppī bhī saath bāṇṭte haiṁ",
+      "category": "Love",
+      "generated_at": "2026-11-29T17:00:58.745990"
+    },
+    {
+      "english": "When you rest, I rest.",
+      "hindi": "जब तुम आराम करते हो, मैं भी आराम करता हूँ।",
+      "transliteration": "jab tum ārām karte ho, maiṁ bhī ārām kartā hū̃",
+      "category": "Love",
+      "generated_at": "2026-11-29T17:00:58.745990"
+    },
+    {
+      "english": "I’ll protect your heart, softly.",
+      "hindi": "मैं तुम्हारे दिल को नरमी से संभालूँगा।",
+      "transliteration": "maiṁ tumhāre dil ko naramī se saṁbhālū̃gā",
+      "category": "Love",
+      "generated_at": "2026-11-29T17:00:58.745990"
+    },
+    {
+      "english": "I check my balance before spending.",
+      "hindi": "मैं खर्च करने से पहले अपना बैलेंस चेक करता",
+      "transliteration": "Main KHAARCh karne SE pehle apna BALans CHECK karta/karti hoon",
+      "category": "Banking & Money",
+      "generated_at": "2026-11-29T17:00:58.745990"
+    },
+    {
+      "english": "I keep transactions organized by date.",
+      "hindi": "मैं लेनदेन को तारीख के हिसाब से व्यवस्थित रखता",
+      "transliteration": "Main lenDEN ko taareekh ke HISaab se vyavasthit rakhta/rakhti hoon",
+      "category": "Banking & Money",
+      "generated_at": "2026-11-29T17:00:58.745990"
+    },
+    {
+      "english": "I read the fees, then decide.",
+      "hindi": "मैं फीस पढ़ता",
+      "transliteration": "Main FEES padhata/padhati hoon, phir FAISla karta/karti hoon",
+      "category": "Banking & Money",
+      "generated_at": "2026-11-29T17:00:58.745990"
+    },
+    {
+      "english": "I confirm the transfer before I send.",
+      "hindi": "मैं ट्रांसफर भेजने से पहले उसकी पुष्टि करता",
+      "transliteration": "Main TRANSfer bhejne se pehle uski pushti karta/karti hoon",
+      "category": "Banking & Money",
+      "generated_at": "2026-11-29T17:00:58.745990"
+    },
+    {
+      "english": "I use reminders to pay on time.",
+      "hindi": "मैं समय पर भुगतान के लिए रिमाइंडर लगाता",
+      "transliteration": "Main SAMay par bhugtaan ke liye riMAInder lagata/lagati hoon",
+      "category": "Banking & Money",
+      "generated_at": "2026-11-29T17:00:58.745990"
+    },
+    {
+      "english": "I save receipts for charge disputes.",
+      "hindi": "मैं चार्ज विवाद के लिए रसीदें संभालकर रखता",
+      "transliteration": "Main chaarj vivaad ke liye RASidain sambhaalkar rakhta/rakhti hoon",
+      "category": "Banking & Money",
+      "generated_at": "2026-11-29T17:00:58.745990"
+    },
+    {
+      "english": "I move money to savings weekly.",
+      "hindi": "मैं हर हफ्ते पैसे सेविंग में शिफ्ट करता",
+      "transliteration": "Main har haftे paise seVINg mein shift karta/karti hoon",
+      "category": "Banking & Money",
+      "generated_at": "2026-11-29T17:00:58.745990"
+    },
+    {
+      "english": "I fall, I learn, I return.",
+      "hindi": "मैं गिरता हूँ, सीखता हूँ, फिर लौटता हूँ।",
+      "transliteration": "Main GIRta hoon, SEEKhta hoon, phir LAUTta hoon.",
+      "category": "Perseverance",
+      "generated_at": "2026-11-29T17:00:58.745990"
+    },
+    {
+      "english": "Tomorrow, I keep the promise alive.",
+      "hindi": "कल भी, मैं अपने वादे को जिंदा रखता हूँ।",
+      "transliteration": "Kal bhi, main apne VADE ko ZINDA rakhta hoon.",
+      "category": "Perseverance",
+      "generated_at": "2026-11-29T17:00:58.745990"
+    },
+    {
+      "english": "I can’t do it yet, but I will.",
+      "hindi": "मैं अभी नहीं कर सकता, पर करूँगा।",
+      "transliteration": "Main abhi NAHI kar sakta, par KARunga.",
+      "category": "Perseverance",
+      "generated_at": "2026-11-29T17:00:58.745990"
+    },
+    {
+      "english": "I make it through, step by step.",
+      "hindi": "मैं इसे पार कर लूँगा, एक-एक कदम से।",
+      "transliteration": "Main ise paar kar LUNga, ek-ek KADAM se.",
+      "category": "Perseverance",
+      "generated_at": "2026-11-29T17:00:58.745990"
+    },
+    {
+      "english": "Small wins, big momentum for me.",
+      "hindi": "मेरे लिए छोटे जीत, बड़ी रफ्तार बनती है।",
+      "transliteration": "Mere liye chhote JEET, badi RAFTAR banati hai.",
+      "category": "Perseverance",
+      "generated_at": "2026-11-29T17:00:58.745990"
+    },
+    {
+      "english": "I rest, then I get back.",
+      "hindi": "मैं आराम करता हूँ, फिर वापस आ जाता हूँ।",
+      "transliteration": "Main AARAM karta hoon, phir vaapas aa jata hoon.",
+      "category": "Perseverance",
+      "generated_at": "2026-11-29T17:00:58.745990"
+    },
+    {
+      "english": "No drama, just daily discipline.",
+      "hindi": "कोई नाटक नहीं, बस रोज की अनुशासन।",
+      "transliteration": "Koi NAATAK nahi, bas roz ki ANUSHASAN.",
+      "category": "Perseverance",
+      "generated_at": "2026-11-29T17:00:58.745990"
+    },
+    {
+      "english": "I hear you, and I care.",
+      "hindi": "मैं सुन रहा",
+      "transliteration": "Main SUN raha/rahi hoon, aur mujhe PARWAH hai.",
+      "category": "Kindness",
+      "generated_at": "2026-11-29T17:00:58.745990"
+    },
+    {
+      "english": "You don’t have to handle this alone.",
+      "hindi": "तुम्हें यह अकेले संभालने की ज़रूरत नहीं है।",
+      "transliteration": "Tumhein yeh akele SAMBHALNE ki zaroorat nahin hai.",
+      "category": "Kindness",
+      "generated_at": "2026-11-29T17:00:58.745990"
+    },
+    {
+      "english": "Your kindness made my day easier.",
+      "hindi": "तुम्हारी दया ने मेरा दिन आसान बना दिया।",
+      "transliteration": "Tumhari DAYA ne mera din aasaan bana diya.",
+      "category": "Kindness",
+      "generated_at": "2026-11-29T17:00:58.745990"
+    },
+    {
+      "english": "Can I bring you some comfort?",
+      "hindi": "क्या मैं तुम्हें थोड़ा सा सुकून दिला सकता",
+      "transliteration": "Kya main tumhein thoda sa SUKOON dila sakta/sakti hoon?",
+      "category": "Kindness",
+      "generated_at": "2026-11-29T17:00:58.745990"
+    },
+    {
+      "english": "That was kind, truly, thank you.",
+      "hindi": "वाकई तुमने दयालुता दिखाई, धन्यवाद।",
+      "transliteration": "Waqai tumne DAYALUTA dikhai, dhanyavaad.",
+      "category": "Kindness",
+      "generated_at": "2026-11-29T17:00:58.745990"
+    },
+    {
+      "english": "Let me help, no questions asked.",
+      "hindi": "मैं मदद करूँगा",
+      "transliteration": "Main MADAD karunga/karungi, bina koi SAWAL.",
+      "category": "Kindness",
+      "generated_at": "2026-11-29T17:00:58.745990"
+    },
+    {
+      "english": "Slow down, I’m with you.",
+      "hindi": "धीरे चलो, मैं तुम्हारे साथ हूँ।",
+      "transliteration": "Dheere chalo, main tumhare SAATH hoon.",
+      "category": "Kindness",
+      "generated_at": "2026-11-29T17:00:58.745990"
     }
   ],
-  "last_updated": "2026-11-28T16:59:10.154330"
+  "last_updated": "2026-11-29T17:00:58.745990"
 }
