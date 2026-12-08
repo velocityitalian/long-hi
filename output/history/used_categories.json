@@ -899,7 +899,39 @@
     {
       "category": "Coffee Shop & Bakery",
       "date": "2026-12-07"
+    },
+    {
+      "category": "Common Native Slang",
+      "date": "2026-12-08"
+    },
+    {
+      "category": "Courage",
+      "date": "2026-12-08"
+    },
+    {
+      "category": "Doctor & Pharmacy",
+      "date": "2026-12-08"
+    },
+    {
+      "category": "Cultural Traditions",
+      "date": "2026-12-08"
+    },
+    {
+      "category": "Travel & Airport",
+      "date": "2026-12-08"
+    },
+    {
+      "category": "Making Plans",
+      "date": "2026-12-08"
+    },
+    {
+      "category": "Happiness",
+      "date": "2026-12-08"
+    },
+    {
+      "category": "Phone Calls & Messages",
+      "date": "2026-12-08"
     }
   ],
-  "last_updated": "2026-12-07T21:59:53.693806"
+  "last_updated": "2026-12-08T20:39:52.709324"
 }

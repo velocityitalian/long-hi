@@ -27799,7 +27799,399 @@
       "transliteration": "Kya aap ise mere liye GARAM kar denge?",
       "category": "Coffee Shop & Bakery",
       "generated_at": "2026-12-07T21:59:53.670006"
+    },
+    {
+      "english": "Bhai, give me a quick sec.",
+      "hindi": "भाई, मुझे एक जल्दी-सा सेक दे दो।",
+      "transliteration": "bhai, mujhe ek jaldi-sa SEK de do.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-08T20:39:52.685684"
+    },
+    {
+      "english": "Yaar, you serious right now?",
+      "hindi": "यार, क्या तुम सच में बोल रहे हो?",
+      "transliteration": "yaar, kya tum sach meN bol rahe ho?",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-08T20:39:52.685684"
+    },
+    {
+      "english": "Chal, let’s walk there together.",
+      "hindi": "चल, हम साथ चलकर वहीं पहुँचते हैं।",
+      "transliteration": "chal, hum saath chalke wahin pahunchte hain.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-08T20:39:52.685684"
+    },
+    {
+      "english": "That’s such a desi move, yaar.",
+      "hindi": "यार, ये तो पूरा देसी स्टाइल है।",
+      "transliteration": "yaar, ye to poora DESI style hai.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-08T20:39:52.685684"
+    },
+    {
+      "english": "I’ll handle it, don’t worry.",
+      "hindi": "मैं देख लूँगा, तुम टेंशन मत लो।",
+      "transliteration": "main dekh lunga, tum TENSHion mat lo.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-08T20:39:52.685684"
+    },
+    {
+      "english": "What’s the plan, start with this.",
+      "hindi": "पहले ये बता, प्लान क्या है?",
+      "transliteration": "pehle ye bata, PLAN kya hai?",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-08T20:39:52.685684"
+    },
+    {
+      "english": "Boss, call me when you’re free.",
+      "hindi": "बॉस, जब फ्री हो, मुझे कॉल कर देना।",
+      "transliteration": "boss, jab FREE ho, mujhe call kar dena.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-08T20:39:52.685684"
+    },
+    {
+      "english": "I’ll knock anyway, even nervous.",
+      "hindi": "मैं फिर भी दस्तक दूँगा",
+      "transliteration": "Main phir bhi DASTAK dunga/dungi, bhale GHABRAHAT ho.",
+      "category": "Courage",
+      "generated_at": "2026-12-08T20:39:52.685684"
+    },
+    {
+      "english": "I name my fear, then move.",
+      "hindi": "मैं अपने डर का नाम लेता",
+      "transliteration": "Main apne darr ka NAAM leta/leti hoon, phir aage badhta/badhti hoon.",
+      "category": "Courage",
+      "generated_at": "2026-12-08T20:39:52.685684"
+    },
+    {
+      "english": "I don’t wait for permission to be brave.",
+      "hindi": "मैं बहादुर बनने की इजाज़त का इंतज़ार नहीं करता",
+      "transliteration": "Main bahaadur banne ki IZAZAT ka intezaar nahi karta/karti.",
+      "category": "Courage",
+      "generated_at": "2026-12-08T20:39:52.685684"
+    },
+    {
+      "english": "I choose the honest next step.",
+      "hindi": "मैं ईमानदार अगला कदम चुनता",
+      "transliteration": "Main imandaar AGLa kadam chunta/chunti hoon.",
+      "category": "Courage",
+      "generated_at": "2026-12-08T20:39:52.685684"
+    },
+    {
+      "english": "I speak even when my voice shakes.",
+      "hindi": "मैं बोलता",
+      "transliteration": "Main bolta/bolti hoon, bhale meri aawaz KAAMPE.",
+      "category": "Courage",
+      "generated_at": "2026-12-08T20:39:52.685684"
+    },
+    {
+      "english": "Today, I’ll do it without overthinking.",
+      "hindi": "आज, मैं बिना ज़्यादा सोच-विचार के करूँगा",
+      "transliteration": "Aaj, main bina zyada soch-vichaar ke karunga/karungi.",
+      "category": "Courage",
+      "generated_at": "2026-12-08T20:39:52.685684"
+    },
+    {
+      "english": "I’ll set boundaries, gently but firmly.",
+      "hindi": "मैं सीमाएँ तय करूँगा",
+      "transliteration": "Main SEEMAAYE tay karunga/karungi, dheere se par mazbooti se.",
+      "category": "Courage",
+      "generated_at": "2026-12-08T20:39:52.685684"
+    },
+    {
+      "english": "I need help choosing the right medicine",
+      "hindi": "मुझे सही दवा चुनने में मदद चाहिए।",
+      "transliteration": "Mujhe sahi dawa chunne me madad chahiye.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-08T20:39:52.685684"
+    },
+    {
+      "english": "Can the doctor check my symptoms now",
+      "hindi": "क्या डॉक्टर अभी मेरे लक्षण देख सकते हैं?",
+      "transliteration": "Kya doctor abhi mere lakshan dekh sakte hain?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-08T20:39:52.685684"
+    },
+    {
+      "english": "I have burning while I pee",
+      "hindi": "मुझे पेशाब करते समय जलन होती है।",
+      "transliteration": "Mujhe peshab karte samay jalan hoti hai.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-08T20:39:52.685684"
+    },
+    {
+      "english": "My stomach feels upset, what should I do",
+      "hindi": "मेरे पेट में गड़बड़ी लग रही है, मैं क्या करूँ?",
+      "transliteration": "Mere pet me gadbadi lag rahi hai, main kya karun?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-08T20:39:52.685684"
+    },
+    {
+      "english": "Is this a viral or bacterial infection",
+      "hindi": "क्या यह वायरल है या बैक्टीरियल इंफेक्शन?",
+      "transliteration": "Kya yeh viral hai ya bacterial infection?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-08T20:39:52.685684"
+    },
+    {
+      "english": "Do I need an X-ray for this",
+      "hindi": "क्या इसके लिए एक्स-रे कराना जरूरी है?",
+      "transliteration": "Kya iske liye X-ray karana zaroori hai?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-08T20:39:52.685684"
+    },
+    {
+      "english": "What tests do you recommend today",
+      "hindi": "आज आप कौन से टेस्ट कराने की सलाह देंगे?",
+      "transliteration": "Aaj aap kaun se test karane ki salah denge?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-08T20:39:52.685684"
+    },
+    {
+      "english": "We greet with namaste and smiles.",
+      "hindi": "हम नमस्ते और मुस्कान के साथ अभिवादन करते हैं।",
+      "transliteration": "ham NAMASTE aur MUSKAAN ke saath abhivaadan karte hain",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-08T20:39:52.685684"
+    },
+    {
+      "english": "We light camphor and wave it gently.",
+      "hindi": "हम कपूर जलाकर आरती में हल्के से घुमाते हैं।",
+      "transliteration": "ham KAAPUR jalaakar AARTI mein halkE se ghumate hain",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-08T20:39:52.685684"
+    },
+    {
+      "english": "In spring, we trade harvest stories.",
+      "hindi": "वसंत में हम फसल की कहानियाँ बांटते हैं।",
+      "transliteration": "vasant mein ham FASAL ki kahaaniyaan BAANTte hain",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-08T20:39:52.685684"
+    },
+    {
+      "english": "At home, elders bless the kids.",
+      "hindi": "घर पर बुज़ुर्ग बच्चों को आशीर्वाद देते हैं।",
+      "transliteration": "ghar par BUZURG bachchon ko AASHIRVAAD dete hain",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-08T20:39:52.685684"
+    },
+    {
+      "english": "Before starting a new work, we pray.",
+      "hindi": "नई शुरुआत करने से पहले हम प्रार्थना करते हैं।",
+      "transliteration": "naee SHURUAAT karne se pehle ham praarthana karte hain",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-08T20:39:52.685684"
+    },
+    {
+      "english": "We keep a thread of family history.",
+      "hindi": "हम पारिवारिक इतिहास की एक कड़ी संभालते हैं।",
+      "transliteration": "ham paarivaarik itihas ki ek KADI sambhaalte hain",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-08T20:39:52.685684"
+    },
+    {
+      "english": "We sing folk songs during evening gatherings.",
+      "hindi": "शाम की महफ़िल में हम लोकगीत गाते हैं।",
+      "transliteration": "shaam ki mehfil mein ham LOKGEET gaate hain",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-08T20:39:52.685684"
+    },
+    {
+      "english": "Where can I buy duty free?",
+      "hindi": "ड्यूटी फ्री कहाँ मिलता है?",
+      "transliteration": "DUH-tee FREE kahan milta hai?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-08T20:39:52.685684"
+    },
+    {
+      "english": "Do I need to fill a form?",
+      "hindi": "क्या मुझे कोई फॉर्म भरना होगा?",
+      "transliteration": "KYA mujhe koi FORM bharna hoga?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-08T20:39:52.685684"
+    },
+    {
+      "english": "How do I find my baggage belt?",
+      "hindi": "मेरा बैगेज बेल्ट कैसे ढूँढूँ?",
+      "transliteration": "MERA BAI-jEZ BELT kaise dhundhun?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-08T20:39:52.685684"
+    },
+    {
+      "english": "Is there a place to sit?",
+      "hindi": "क्या यहाँ बैठने की जगह है?",
+      "transliteration": "KYA yahan baithne ki jagah hai?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-08T20:39:52.685684"
+    },
+    {
+      "english": "Can I get help with customs?",
+      "hindi": "कस्टम्स में आप मेरी मदद कर सकते हैं?",
+      "transliteration": "KAS-tums mein aap meri MADAD kar sakte hain?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-08T20:39:52.685684"
+    },
+    {
+      "english": "Where is the airport medical office?",
+      "hindi": "हवाई अड्डे का मेडिकल ऑफिस कहाँ है?",
+      "transliteration": "HAI-vee AD-de ka MED-i-kal oFISS kahan hai?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-08T20:39:52.685684"
+    },
+    {
+      "english": "Do you have a smoking area?",
+      "hindi": "क्या यहाँ स्मोकिंग एरिया है?",
+      "transliteration": "KYA yahan SMOH-king AIR-ee-ya hai?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-08T20:39:52.685684"
+    },
+    {
+      "english": "Let’s sketch the plan together.",
+      "hindi": "चलो, मिलकर प्लान का खाका बनाते हैं।",
+      "transliteration": "Chalo, milkar PLAN ka khaaka banaate hain.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-08T20:39:52.685684"
+    },
+    {
+      "english": "What’s the earliest we can start?",
+      "hindi": "हम सबसे जल्दी कब शुरू कर सकते हैं?",
+      "transliteration": "Hum sabse jaldi kab shuru kar sakte hain?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-08T20:39:52.685684"
+    },
+    {
+      "english": "I’ll check the route and timing.",
+      "hindi": "मैं रास्ता और टाइमिंग चेक कर लूंगा।",
+      "transliteration": "Main raasta aur TIMing check kar lunga.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-08T20:39:52.685684"
+    },
+    {
+      "english": "Let’s decide, then book right away.",
+      "hindi": "चलो, पहले तय करते हैं, फिर तुरंत बुक कर लेते हैं।",
+      "transliteration": "Chalo, pehle tay karte hain, phir turant BOOK kar lete hain.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-08T20:39:52.685684"
+    },
+    {
+      "english": "Do we need anything beforehand?",
+      "hindi": "क्या हमें पहले से कुछ चाहिए होगा?",
+      "transliteration": "Kya humein pehle se kuch chahiye hoga?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-08T20:39:52.685684"
+    },
+    {
+      "english": "I can do mornings this week.",
+      "hindi": "इस हफ्ते मैं सुबह कर सकता हूं।",
+      "transliteration": "Is haftे main subah kar sakta hoon.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-08T20:39:52.685684"
+    },
+    {
+      "english": "Let’s keep it simple and quick.",
+      "hindi": "चलो, इसे आसान और जल्दी रखते हैं।",
+      "transliteration": "Chalo, ise aasaan aur jaldi rakhte hain.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-08T20:39:52.685684"
+    },
+    {
+      "english": "I choose kindness, even to myself.",
+      "hindi": "मैं अपने लिए भी दयालु रहना चुनता",
+      "transliteration": "Main apne liye bhi DAYALU rehna CHUNTA/CHUNTI hoon.",
+      "category": "Happiness",
+      "generated_at": "2026-12-08T20:39:52.685684"
+    },
+    {
+      "english": "My body rests, and happiness follows.",
+      "hindi": "मेरा शरीर आराम करता है, खुशी साथ आती है।",
+      "transliteration": "Mera shareer AARAM karta hai, KHUSHI saath aati hai.",
+      "category": "Happiness",
+      "generated_at": "2026-12-08T20:39:52.685684"
+    },
+    {
+      "english": "I step outside, let sunlight in.",
+      "hindi": "मैं बाहर निकलता",
+      "transliteration": "Main baahar NIKALTA/ NIKALTI hoon, DHOOP andar aane deta/deti hoon.",
+      "category": "Happiness",
+      "generated_at": "2026-12-08T20:39:52.685684"
+    },
+    {
+      "english": "I call a friend, and smile.",
+      "hindi": "मैं किसी दोस्त को कॉल करता",
+      "transliteration": "Main kisi dost ko CALL karta/karti hoon, aur MUSKURATA/MUSKURATI hoon.",
+      "category": "Happiness",
+      "generated_at": "2026-12-08T20:39:52.685684"
+    },
+    {
+      "english": "I eat slowly, I feel safe.",
+      "hindi": "मैं धीरे खाता",
+      "transliteration": "Main DHEERE khaata/khaati hoon, mujhe suraksha lagti hai.",
+      "category": "Happiness",
+      "generated_at": "2026-12-08T20:39:52.685684"
+    },
+    {
+      "english": "I clean one small thing, relief.",
+      "hindi": "मैं एक छोटी सी चीज साफ करता",
+      "transliteration": "Main ek chhoti si cheez SAAF karta/karti hoon, RAHAAT mehsoos hoti hai.",
+      "category": "Happiness",
+      "generated_at": "2026-12-08T20:39:52.685684"
+    },
+    {
+      "english": "I say no, and I breathe easy.",
+      "hindi": "मैं ना कहता",
+      "transliteration": "Main NA kehta/kehti hoon, aur mera SAANS lena aasan ho jaata hai.",
+      "category": "Happiness",
+      "generated_at": "2026-12-08T20:39:52.685684"
+    },
+    {
+      "english": "Hi, I’m calling about tomorrow’s plan.",
+      "hindi": "नमस्ते, मैं कल की योजना के बारे में कॉल कर रहा हूँ।",
+      "transliteration": "Namaste, main kal ki yojana ke baare meM CALL kar raha hoon.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-08T20:39:52.685684"
+    },
+    {
+      "english": "Can you please send the receipt?",
+      "hindi": "क्या आप कृपया रसीद भेज देंगे?",
+      "transliteration": "Kya aap kripya raseed bhej denge?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-08T20:39:52.685684"
+    },
+    {
+      "english": "I just got your SMS, thanks.",
+      "hindi": "मुझे अभी आपका एसएमएस मिला, धन्यवाद।",
+      "transliteration": "Mujhe abhi aapka SMS mila, DHANYAVAAD.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-08T20:39:52.685684"
+    },
+    {
+      "english": "I’m trying to reach you right now.",
+      "hindi": "मैं अभी आपको मिलाने की कोशिश कर रहा हूँ।",
+      "transliteration": "Main abhi aapko milane ki koshish kar raha hoon.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-08T20:39:52.685684"
+    },
+    {
+      "english": "Could we talk for two minutes?",
+      "hindi": "क्या हम दो मिनट बात कर सकते हैं?",
+      "transliteration": "Kya hum do minat baat kar sakte hain?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-08T20:39:52.685684"
+    },
+    {
+      "english": "Text me when you’re on your way.",
+      "hindi": "जब आप निकलें, मुझे मैसेज कर देना।",
+      "transliteration": "Jab aap niklein, mujhe message kar dena.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-08T20:39:52.685684"
+    },
+    {
+      "english": "Sorry, I’m driving, I can’t talk.",
+      "hindi": "माफ़ कीजिए, मैं गाड़ी चला रहा हूँ, बात नहीं कर पाऊँगा।",
+      "transliteration": "Maaf kijiye, main gaadi chala raha hoon, baat nahi kar paunga.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-08T20:39:52.685684"
     }
   ],
-  "last_updated": "2026-12-07T21:59:53.670006"
+  "last_updated": "2026-12-08T20:39:52.685684"
 }
