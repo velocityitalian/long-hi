@@ -28191,7 +28191,399 @@
       "transliteration": "Maaf kijiye, main gaadi chala raha hoon, baat nahi kar paunga.",
       "category": "Phone Calls & Messages",
       "generated_at": "2026-12-08T20:39:52.685684"
+    },
+    {
+      "english": "Balance your phone with your palm.",
+      "hindi": "अपने फोन को हथेली से संतुलित करें।",
+      "transliteration": "apne phon ko hAtheli se SANtulIT kareN",
+      "category": "Balance",
+      "generated_at": "2026-12-09T23:32:43.630761"
+    },
+    {
+      "english": "Widen your stance, breathe, then move.",
+      "hindi": "अपना स्टांस थोड़ा चौड़ा करें, साँस लें, फिर चलें।",
+      "transliteration": "apnA stance thoṛA chOṛA kareN, sAans leN, phir chalen",
+      "category": "Balance",
+      "generated_at": "2026-12-09T23:32:43.630761"
+    },
+    {
+      "english": "I stand between urgency and patience.",
+      "hindi": "मैं तात्कालिकता और धैर्य के बीच खड़ा हूँ।",
+      "transliteration": "maiN tAtkALikta aur dhairY ke bIch khaṛA hUँ",
+      "category": "Balance",
+      "generated_at": "2026-12-09T23:32:43.630761"
+    },
+    {
+      "english": "Let your pace match the street.",
+      "hindi": "अपनी रफ्तार को रास्ते से मिलाएँ।",
+      "transliteration": "apnI raftar ko rAste se milAeN",
+      "category": "Balance",
+      "generated_at": "2026-12-09T23:32:43.630761"
+    },
+    {
+      "english": "Shoulders down, breath flows, balance returns.",
+      "hindi": "कंधे नीचे, साँस बहती है, संतुलन लौट आता है।",
+      "transliteration": "kaNdhe nIche, sAans bahTii hai, SANtuln loT aAtA hai",
+      "category": "Balance",
+      "generated_at": "2026-12-09T23:32:43.630761"
+    },
+    {
+      "english": "I check tension, then soften my body.",
+      "hindi": "मैं तनाव देखता हूँ, फिर अपने शरीर को नरम करता हूँ।",
+      "transliteration": "maiN tEnshan dekhtA hUँ, phir apne sharIr ko naram kartA hUँ",
+      "category": "Balance",
+      "generated_at": "2026-12-09T23:32:43.630761"
+    },
+    {
+      "english": "Two steps forward, one breath centered.",
+      "hindi": "दो कदम आगे, एक साँस बीच में।",
+      "transliteration": "do kAdam aage, ek sAans bIch meN",
+      "category": "Balance",
+      "generated_at": "2026-12-09T23:32:43.630761"
+    },
+    {
+      "english": "You text me, and I smile.",
+      "hindi": "तुम मैसेज करती हो, और मैं मुस्कुरा देता हूँ।",
+      "transliteration": "Tum MEE-sĳ karti ho, aur main MUS-kura de-ta hoon.",
+      "category": "Friendship",
+      "generated_at": "2026-12-09T23:32:43.630761"
+    },
+    {
+      "english": "We share everything, no judgment.",
+      "hindi": "हम सब कुछ शेयर करते हैं, बिना जजमेंट के।",
+      "transliteration": "Hum sab KUCH share karte hain, BI-NA JAJ-ment ke.",
+      "category": "Friendship",
+      "generated_at": "2026-12-09T23:32:43.630761"
+    },
+    {
+      "english": "Your presence makes things easier.",
+      "hindi": "तुम्हारे साथ होना सब कुछ आसान कर देता है।",
+      "transliteration": "TumHĀRE saath HON-a sab kuch AASAAN kar deta hai.",
+      "category": "Friendship",
+      "generated_at": "2026-12-09T23:32:43.630761"
+    },
+    {
+      "english": "When I fall, you pick me up.",
+      "hindi": "जब मैं गिरता हूँ, तुम मुझे संभाल लेती हो।",
+      "transliteration": "Jab main GIR-ta hoon, tum MUJHE san-bhaal LETI ho.",
+      "category": "Friendship",
+      "generated_at": "2026-12-09T23:32:43.630761"
+    },
+    {
+      "english": "You remember the little details.",
+      "hindi": "तुम छोटी-छोटी बातें भी याद रखती हो।",
+      "transliteration": "Tum chhoti-chhoti BAATEN bhi yaad RAKH-ti ho.",
+      "category": "Friendship",
+      "generated_at": "2026-12-09T23:32:43.630761"
+    },
+    {
+      "english": "Late calls, long laughs, always you.",
+      "hindi": "देर तक की बातें, लंबी हँसी, हमेशा तुम।",
+      "transliteration": "DER tak ki BAATEIN, lambi HAN-si, HAMESHA tum.",
+      "category": "Friendship",
+      "generated_at": "2026-12-09T23:32:43.630761"
+    },
+    {
+      "english": "You help me breathe when stressed.",
+      "hindi": "तुम तनाव में भी मुझे सुकून दिलाती हो।",
+      "transliteration": "Tum TAN-aav mein bhi mujhe SU-KOON dila-ti ho.",
+      "category": "Friendship",
+      "generated_at": "2026-12-09T23:32:43.630761"
+    },
+    {
+      "english": "I decide my purpose each morning.",
+      "hindi": "मैं हर सुबह अपना उद्देश्य तय करता हूँ।",
+      "transliteration": "Main HAR subah apna UDDESHYA tay karta hoon.",
+      "category": "Purpose",
+      "generated_at": "2026-12-09T23:32:43.630761"
+    },
+    {
+      "english": "Purpose is my compass, not my mood.",
+      "hindi": "उद्देश्य मेरा कम्पास है, मेरे मूड की तरह नहीं।",
+      "transliteration": "UDDESHYA mera COMPASS hai, mere MOOD ki tarah nahin.",
+      "category": "Purpose",
+      "generated_at": "2026-12-09T23:32:43.630761"
+    },
+    {
+      "english": "Tell me the deeper reason behind it.",
+      "hindi": "मुझे बताओ, इसके पीछे की असली वजह क्या है।",
+      "transliteration": "Mujhe batao, iske peeche ki ASLI wajah kya hai.",
+      "category": "Purpose",
+      "generated_at": "2026-12-09T23:32:43.630761"
+    },
+    {
+      "english": "My purpose keeps me honest under pressure.",
+      "hindi": "मेरा उद्देश्य दबाव में भी मुझे ईमानदार रखता है।",
+      "transliteration": "Mera UDDESHYA DABAV mein bhi mujhe EEMAANDAAR rakhta hai.",
+      "category": "Purpose",
+      "generated_at": "2026-12-09T23:32:43.630761"
+    },
+    {
+      "english": "I set one purpose, then act gently.",
+      "hindi": "मैं एक उद्देश्य चुनता हूँ, फिर शांति से काम करता हूँ।",
+      "transliteration": "Main ek UDDESHYA chunta hoon, phir SHAANTI se kaam karta hoon.",
+      "category": "Purpose",
+      "generated_at": "2026-12-09T23:32:43.630761"
+    },
+    {
+      "english": "What outcome matters most to you?",
+      "hindi": "आपके लिए सबसे ज़रूरी परिणाम कौन सा है।",
+      "transliteration": "Aapke liye sabse zaroori PARINAAM kaun sa hai.",
+      "category": "Purpose",
+      "generated_at": "2026-12-09T23:32:43.630761"
+    },
+    {
+      "english": "I align my day to my purpose.",
+      "hindi": "मैं अपने दिन को अपने उद्देश्य से जोड़ता हूँ।",
+      "transliteration": "Main apne din ko apne UDDESHYA se jodta hoon.",
+      "category": "Purpose",
+      "generated_at": "2026-12-09T23:32:43.630761"
+    },
+    {
+      "english": "I have trouble breathing, please help.",
+      "hindi": "मुझे सांस लेने में दिक्कत हो रही है, कृपया मदद करें।",
+      "transliteration": "Mujhe saans lene mein dikkat ho rahi hai, KRIPYA MADAD karein.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-09T23:32:43.630761"
+    },
+    {
+      "english": "My oxygen is low, call for help.",
+      "hindi": "मेरी ऑक्सीजन कम है, मदद बुलाइए।",
+      "transliteration": "Meri OXEEJAN kam hai, MADAD bulaaiye.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-09T23:32:43.630761"
+    },
+    {
+      "english": "I think my wound needs stitches.",
+      "hindi": "मुझे लगता है मेरे घाव को टांके लगेंगे।",
+      "transliteration": "Mujhe lagta hai mere ghaav ko TAANKE lagenge.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-09T23:32:43.630761"
+    },
+    {
+      "english": "There is swelling around my eye.",
+      "hindi": "मेरी आँख के आसपास सूजन है।",
+      "transliteration": "Meri AANKH ke aaspaas SUJAN hai.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-09T23:32:43.630761"
+    },
+    {
+      "english": "I have severe stomach pain and vomiting.",
+      "hindi": "मुझे पेट में बहुत तेज दर्द है और मैं उल्टी कर रहा",
+      "transliteration": "Mujhe PET mein bahut tez dard hai aur main ULTI kar raha/rahi hoon.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-09T23:32:43.630761"
+    },
+    {
+      "english": "I might have food poisoning, what now?",
+      "hindi": "मुझे फूड पॉइज़निंग हो सकती है, अब क्या करूँ?",
+      "transliteration": "Mujhe FOOD POIZONING ho sakti hai, AB kya karoon?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-09T23:32:43.630761"
+    },
+    {
+      "english": "My skin is itchy, I need relief.",
+      "hindi": "मेरी त्वचा में बहुत खुजली है, मुझे आराम चाहिए।",
+      "transliteration": "Meri TWACHA mein bahut KHujli hai, mujhe AARAM chahiye.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-09T23:32:43.630761"
+    },
+    {
+      "english": "Knowledge feels lighter when shared",
+      "hindi": "ज्ञान बाँटोगे तो हल्का महसूस होगा",
+      "transliteration": "GYAAN BAANTOGE TO HAI LAGHTA HAI",
+      "category": "Wisdom",
+      "generated_at": "2026-12-09T23:32:43.630761"
+    },
+    {
+      "english": "Say it simply, then you know",
+      "hindi": "सरल बोलो, फिर समझ पक्की होती है",
+      "transliteration": "SARAL BOLO, FIR SAMAJH PAKKI HOTI HAI",
+      "category": "Wisdom",
+      "generated_at": "2026-12-09T23:32:43.630761"
+    },
+    {
+      "english": "Let new facts update old views",
+      "hindi": "नई बातें पुराने विचारों को अपडेट करें",
+      "transliteration": "NAYI BAATEIN PURAANE VICHARON KO UPDATE KAREIN",
+      "category": "Wisdom",
+      "generated_at": "2026-12-09T23:32:43.630761"
+    },
+    {
+      "english": "Watch your assumptions, they mislead",
+      "hindi": "अपनी धारणाओं पर नजर रखो, वो भटका देती हैं",
+      "transliteration": "APNI DHAARNAON PAR NAZAR RAKHO, WO BHATKA DETI HAIN",
+      "category": "Wisdom",
+      "generated_at": "2026-12-09T23:32:43.630761"
+    },
+    {
+      "english": "Practice explaining without blaming",
+      "hindi": "बिना दोष दिए समझाना अभ्यास करो",
+      "transliteration": "BINA DOSH DIYE SAMAJHAANA ABHYAS KARO",
+      "category": "Wisdom",
+      "generated_at": "2026-12-09T23:32:43.630761"
+    },
+    {
+      "english": "Choose one book, follow it",
+      "hindi": "एक किताब चुनो, उसके साथ चलो",
+      "transliteration": "EK KITAAB CHUNO, USKE SAATH CHALO",
+      "category": "Wisdom",
+      "generated_at": "2026-12-09T23:32:43.630761"
+    },
+    {
+      "english": "Turn lessons into a daily question",
+      "hindi": "सीख को रोज़ एक सवाल बना लो",
+      "transliteration": "SEEKH KO ROZ EK SAWAAL BANA LO",
+      "category": "Wisdom",
+      "generated_at": "2026-12-09T23:32:43.630761"
+    },
+    {
+      "english": "I can feel gratitude right now.",
+      "hindi": "मैं अभी कृतज्ञता महसूस कर सकता हूँ।",
+      "transliteration": "main ABHI KRITGNATA MAHSOOS kar sakta hoon",
+      "category": "Joy",
+      "generated_at": "2026-12-09T23:32:43.630761"
+    },
+    {
+      "english": "A clean desk makes me smile.",
+      "hindi": "एक साफ मेज़ मुझे मुस्कुराता है।",
+      "transliteration": "ek SAAF mez mujhe MUSKURATA hai",
+      "category": "Joy",
+      "generated_at": "2026-12-09T23:32:43.630761"
+    },
+    {
+      "english": "I’m proud I kept going, today.",
+      "hindi": "मैं आज आगे बढ़ता रहा, यह गर्व है।",
+      "transliteration": "main AAJ aage badhta raha, yeh GARV hai",
+      "category": "Joy",
+      "generated_at": "2026-12-09T23:32:43.630761"
+    },
+    {
+      "english": "My worries shrink when I move.",
+      "hindi": "जब मैं चलता हूँ तो मेरी चिंताएँ छोटी लगती हैं।",
+      "transliteration": "jab main CHALTA hoon to meri chintayen chhoti lagti hain",
+      "category": "Joy",
+      "generated_at": "2026-12-09T23:32:43.630761"
+    },
+    {
+      "english": "That gentle breath resets everything for me.",
+      "hindi": "वो धीमी सांस मेरी दुनिया फिर से सेट कर देती है।",
+      "transliteration": "vo DHeeMI saans meri DUNIYA phir se set kar deti hai",
+      "category": "Joy",
+      "generated_at": "2026-12-09T23:32:43.630761"
+    },
+    {
+      "english": "Fresh air makes my mood lift.",
+      "hindi": "ताज़ी हवा मेरा मूड ऊँचा कर देती है।",
+      "transliteration": "TAAZI hawa mera mood OONCHA kar deti hai",
+      "category": "Joy",
+      "generated_at": "2026-12-09T23:32:43.630761"
+    },
+    {
+      "english": "I’m celebrating progress, not perfection.",
+      "hindi": "मैं परफेक्शन नहीं, प्रगति का जश्न मना रहा हूँ।",
+      "transliteration": "main perfection nahi, pragati ka jashn mana raha hoon",
+      "category": "Joy",
+      "generated_at": "2026-12-09T23:32:43.630761"
+    },
+    {
+      "english": "This playlist is pure party magic.",
+      "hindi": "यह प्लेलिस्ट तो पूरी पार्टी जादू है।",
+      "transliteration": "Yeh ple-list to POORI PARTY jaaDU hai.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-09T23:32:43.630761"
+    },
+    {
+      "english": "I love your colorful theme, seriously.",
+      "hindi": "मुझे तुम्हारा रंगीन थीम बहुत पसंद है।",
+      "transliteration": "Mujhe tumhara RANGeen THीम bahut pasand hai.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-09T23:32:43.630761"
+    },
+    {
+      "english": "Where’s the entrance photo backdrop?",
+      "hindi": "एंट्रेंस के पास फोटो बैकड्रॉप कहाँ है?",
+      "transliteration": "En-traans ke paas PHO-to BACK-drop kahan hai?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-09T23:32:43.630761"
+    },
+    {
+      "english": "Someone get the music volume up!",
+      "hindi": "कोई जाकर म्यूज़िक का वॉल्यूम बढ़ाओ।",
+      "transliteration": "Koi jaakar muzic ka VO-lyoom badhaa-o.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-09T23:32:43.630761"
+    },
+    {
+      "english": "Let me grab you a drink.",
+      "hindi": "मैं तुम्हारे लिए एक ड्रिंक ले आता हूँ।",
+      "transliteration": "Main tumhare liye ek DRINK le aata hoon.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-09T23:32:43.630761"
+    },
+    {
+      "english": "Save me, I’m starting the games!",
+      "hindi": "मुझे बचा लेना, मैं गेम्स शुरू कर रहा हूँ।",
+      "transliteration": "Mujhe bacha lena, main GEMS shuru kar raha hoon.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-09T23:32:43.630761"
+    },
+    {
+      "english": "That toast was heartfelt, wow.",
+      "hindi": "वो तोस्ट दिल से था, सच में।",
+      "transliteration": "Wo TOSt dil se tha, sach mein.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-09T23:32:43.630761"
+    },
+    {
+      "english": "I practice patience, especially with me.",
+      "hindi": "मैं धैर्य का अभ्यास करता हूं, खासकर अपने साथ।",
+      "transliteration": "Main DHAIRY ka abhyas karta hoon, KHAAS kar apne saath.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-09T23:32:43.630761"
+    },
+    {
+      "english": "I clean one corner, then I smile.",
+      "hindi": "मैं एक कोना साफ करता हूं, फिर मैं मुस्कुराता हूं।",
+      "transliteration": "Main ek KONA saaf karta hoon, phir main MUSKURATA hoon.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-09T23:32:43.630761"
+    },
+    {
+      "english": "I choose kindness in the next message.",
+      "hindi": "मैं अगली मैसेज में दयालु शब्द चुनता हूं।",
+      "transliteration": "Main AGLE message mein DAYALU shabd chunta hoon.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-09T23:32:43.630761"
+    },
+    {
+      "english": "My mind can rest without guilt.",
+      "hindi": "मेरी मन की आराम, बिना अपराधबोध के हो सकता है।",
+      "transliteration": "Meri MAN ki AARAM, bina APRAADH bodh ke ho sakti hai.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-09T23:32:43.630761"
+    },
+    {
+      "english": "I ask for help, and I mean it.",
+      "hindi": "मैं मदद मांगता हूं, और सच में मांगता हूं।",
+      "transliteration": "Main MADAD maangta hoon, aur sach mein maangta hoon.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-09T23:32:43.630761"
+    },
+    {
+      "english": "I speak up, calmly, before I boil.",
+      "hindi": "मैं पहले शांत रहकर बोलता हूं, इससे पहले कि मैं भड़क जाऊं।",
+      "transliteration": "Main pehle SHAANT rehkar bolta hoon, isse pehle ki main BHAADAK jaaun.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-09T23:32:43.630761"
+    },
+    {
+      "english": "I turn envy into a goal list.",
+      "hindi": "मैं ईर्ष्या को लक्ष्य की सूची में बदल देता हूं।",
+      "transliteration": "Main EERSHYA ko LAKSHYA ki soochi mein badal deta hoon.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-09T23:32:43.630761"
     }
   ],
-  "last_updated": "2026-12-08T20:39:52.685684"
+  "last_updated": "2026-12-09T23:32:43.630761"
 }
