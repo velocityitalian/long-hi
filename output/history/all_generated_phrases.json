@@ -28583,7 +28583,399 @@
       "transliteration": "Main EERSHYA ko LAKSHYA ki soochi mein badal deta hoon.",
       "category": "Positive Life",
       "generated_at": "2026-12-09T23:32:43.630761"
+    },
+    {
+      "english": "Hi, I’m so happy to meet you.",
+      "hindi": "हाय, मैं आपको देखकर बहुत खुश हूँ।",
+      "transliteration": "HAY, main aapko dekhkar BAHUT KHUSH hoon.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-11T01:41:23.089718"
+    },
+    {
+      "english": "Hello, thanks for meeting me here.",
+      "hindi": "नमस्ते, यहाँ मिलने के लिए धन्यवाद।",
+      "transliteration": "NAMASTE, yahan milne ke LIYE dhanyavaad.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-11T01:41:23.089718"
+    },
+    {
+      "english": "Great to see you, how’s today?",
+      "hindi": "अच्छा लगा आपको देखना, आज कैसे चल रहा है?",
+      "transliteration": "ACCHA laga aapko dekhna, aaj kaise chal raha hai?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-11T01:41:23.089718"
+    },
+    {
+      "english": "Hi, I’m looking forward to working together.",
+      "hindi": "हाय, आपके साथ काम करने की मुझे बहुत उम्मीद है।",
+      "transliteration": "HAY, aapke saath kaam karne ki mujhe BAHUT ummeed hai.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-11T01:41:23.089718"
+    },
+    {
+      "english": "Hello, it’s a pleasure to meet you here.",
+      "hindi": "नमस्ते, यहाँ आपसे मिलकर खुशी हुई।",
+      "transliteration": "NAMASTE, yahan aapse milkar KHUSHI hui.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-11T01:41:23.089718"
+    },
+    {
+      "english": "Nice meeting you, what do you do?",
+      "hindi": "मिलकर अच्छा लगा, आप क्या करते हैं?",
+      "transliteration": "MILKAR accha laga, aap kya karte hain?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-11T01:41:23.089718"
+    },
+    {
+      "english": "Hi there, welcome, have a seat.",
+      "hindi": "हाय, स्वागत है, आप बैठ जाइए।",
+      "transliteration": "HAY, SVAAGAT hai, aap baith jaiye.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-11T01:41:23.089718"
+    },
+    {
+      "english": "What’s the forecast for later today?",
+      "hindi": "Aaj baad mein mausam kaisa rahega?",
+      "transliteration": "Aaj BAAD mein MAUSam kaisa rahega?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-11T01:41:23.089718"
+    },
+    {
+      "english": "Is it still raining right now?",
+      "hindi": "Kya abhi bhi baarish ho rahi hai?",
+      "transliteration": "Kya abhi bhi BAARish ho RAHI hai?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-11T01:41:23.089718"
+    },
+    {
+      "english": "The clouds look a bit wild.",
+      "hindi": "Baadal thode behad garaj rahe lagte hain.",
+      "transliteration": "BAADal thode behaD GARaj rahe lagte hain.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-11T01:41:23.089718"
+    },
+    {
+      "english": "Do you feel that breeze outside?",
+      "hindi": "Kya baahar woh thandi hawa mehsoos ho rahi hai?",
+      "transliteration": "Kya BAahar woh THANdi HAWA mehsoos ho RAHI hai?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-11T01:41:23.089718"
+    },
+    {
+      "english": "It’s windy, but not uncomfortable.",
+      "hindi": "Hawa chal rahi hai, par zyada takleef nahi.",
+      "transliteration": "Hawa chal RAHI hai, par ZYADA takleef nahi.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-11T01:41:23.089718"
+    },
+    {
+      "english": "My umbrella might be overkill.",
+      "hindi": "Mera chhata shayad zyada ho jayega.",
+      "transliteration": "Mera chhaTA shayad ZYAda ho jayega.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-11T01:41:23.089718"
+    },
+    {
+      "english": "The sun’s gone, suddenly cooler.",
+      "hindi": "Suraj to chala gaya, achanak thand lag rahi hai.",
+      "transliteration": "Suraj to CHALA gaya, achanak thand LAG rahi hai.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-11T01:41:23.089718"
+    },
+    {
+      "english": "Right now, soften your gaze.",
+      "hindi": "अभी, अपनी नजर नरम करें।",
+      "transliteration": "Abhi, apni NAZAR NARM karein.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-11T01:41:23.089718"
+    },
+    {
+      "english": "Feel one breath, then continue.",
+      "hindi": "एक सांस महसूस करें, फिर आगे बढ़ें।",
+      "transliteration": "Ek SAANS mehsoos karein, phir aage badhein.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-11T01:41:23.089718"
+    },
+    {
+      "english": "Let your stomach settle quietly.",
+      "hindi": "अपने पेट को शांत बैठने दें।",
+      "transliteration": "Apne PET ko shaant baithne dein.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-11T01:41:23.089718"
+    },
+    {
+      "english": "Before you rush, name the moment.",
+      "hindi": "दौड़ने से पहले, पल को नाम दें।",
+      "transliteration": "Daudne se pehle, pal ko NAAM dein.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-11T01:41:23.089718"
+    },
+    {
+      "english": "Notice your shoulders, then release.",
+      "hindi": "अपनी कंधों को देखें, फिर छोड़ दें।",
+      "transliteration": "Apni KANDHON ko dekhein, phir chhod dein.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-11T01:41:23.089718"
+    },
+    {
+      "english": "Unclench your eyes, just for now.",
+      "hindi": "अभी के लिए अपनी आंखें ढीली छोड़ दें।",
+      "transliteration": "Abhi ke liye apni AANKHEN dheeli chhod dein.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-11T01:41:23.089718"
+    },
+    {
+      "english": "Listen for a sound, close or far.",
+      "hindi": "एक आवाज़ सुनिए, पास की या दूर की।",
+      "transliteration": "Ek aawaz SUNIYE, paas ki ya door ki.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-11T01:41:23.089718"
+    },
+    {
+      "english": "I feel stronger already, wow",
+      "hindi": "मुझे पहले से ही ताकत लग रही है, वाह",
+      "transliteration": "mujhe pehle se hi TAKAT lag rahi hai, VAH",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-11T01:41:23.089718"
+    },
+    {
+      "english": "Let’s go for a cycling session",
+      "hindi": "चलो साइक्लिंग सेशन करते हैं",
+      "transliteration": "chalo SAIKLING seSION karte hain",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-11T01:41:23.089718"
+    },
+    {
+      "english": "I’m taking breaks between sets",
+      "hindi": "मैं सेट्स के बीच में ब्रेक ले रहा हूँ",
+      "transliteration": "main SETS ke beech mein BREAK le raha hoon",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-11T01:41:23.089718"
+    },
+    {
+      "english": "Can you adjust the resistance, please",
+      "hindi": "क्या आप कृपया रेजिस्टेंस एडजस्ट कर सकते हैं",
+      "transliteration": "kya aap KRIPYA reJISTENS ADJUST kar sakte hain",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-11T01:41:23.089718"
+    },
+    {
+      "english": "My form looks better today",
+      "hindi": "आज मेरी फॉर्म बेहतर लग रही है",
+      "transliteration": "aaj meri FORM behtar lag rahi hai",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-11T01:41:23.089718"
+    },
+    {
+      "english": "I’m trying to hit my target pace",
+      "hindi": "मैं अपना टारगेट पेस पकड़ने की कोशिश कर रहा हूँ",
+      "transliteration": "main apna TARGET peys pakadne ki koshish kar raha hoon",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-11T01:41:23.089718"
+    },
+    {
+      "english": "That jump rope burns my calves",
+      "hindi": "वो जम्प रोप मेरी पिंडलियों को जला देता है",
+      "transliteration": "vo JUMP rope meri PINDALIyon ko jala deta hai",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-11T01:41:23.089718"
+    },
+    {
+      "english": "Inspiration, then action. Not waiting.",
+      "hindi": "प्रेरणा मिले, फिर काम शुरू करो, इंतज़ार नहीं।",
+      "transliteration": "prERaNA miLE, phir kaam SHUrū karo, INteZaar nahīN.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-11T01:41:23.089718"
+    },
+    {
+      "english": "Keep promises to yourself today.",
+      "hindi": "आज अपने लिए किए वादे निभाओ।",
+      "transliteration": "aaj apNE liye kiye VAde nibhAo.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-11T01:41:23.089718"
+    },
+    {
+      "english": "Small practice beats long planning.",
+      "hindi": "छोटा अभ्यास, लंबी योजना से बेहतर।",
+      "transliteration": "CHOtā abhyās, laMbī yojanā se behtar.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-11T01:41:23.089718"
+    },
+    {
+      "english": "Make it fun for one minute.",
+      "hindi": "एक मिनट के लिए इसे मज़ेदार बनाओ।",
+      "transliteration": "ek miNIt ke liye ise maZedaar banAo.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-11T01:41:23.089718"
+    },
+    {
+      "english": "Say what you will do, out loud.",
+      "hindi": "तुम क्या करोगे, ज़ोर से कहो।",
+      "transliteration": "tum kyā karoge, Zor se kaho.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-11T01:41:23.089718"
+    },
+    {
+      "english": "Break the task with a tiny timer.",
+      "hindi": "एक छोटे टाइमर से काम को तोड़ो।",
+      "transliteration": "ek choTe TAiमर se kaam ko toDo.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-11T01:41:23.089718"
+    },
+    {
+      "english": "When you wobble, reset gently.",
+      "hindi": "डगमगाओ तो भी, प्यार से फिर शुरू करो।",
+      "transliteration": "ḍagamagAo to bhī, pyaar se phir shurū karo.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-11T01:41:23.089718"
+    },
+    {
+      "english": "I set one tiny rule for today",
+      "hindi": "आज का एक छोटा सा नियम तय करता हूँ",
+      "transliteration": "aaj ka ek chhota sa niyam tay karta HUN",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-11T01:41:23.089718"
+    },
+    {
+      "english": "I choose effort, not mood",
+      "hindi": "मैं मूड नहीं, मेहनत चुनता हूँ",
+      "transliteration": "maiN mood nahiN, MEHNAT chuntaa HUN",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-11T01:41:23.089718"
+    },
+    {
+      "english": "I stop comparing, start improving",
+      "hindi": "मैं तुलना रोकता हूँ, सुधार शुरू करता हूँ",
+      "transliteration": "maiN tulna roKta HUN, sudhaar SHURU karta HUN",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-11T01:41:23.089718"
+    },
+    {
+      "english": "I breathe, then respond, not react",
+      "hindi": "मैं पहले साँस लेता हूँ, फिर जवाब देता हूँ",
+      "transliteration": "maiN pehle saaNs Leta HUN, phir jawaab deta HUN",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-11T01:41:23.089718"
+    },
+    {
+      "english": "I clean up one mess right now",
+      "hindi": "मैं अभी एक गंदगी साफ कर देता हूँ",
+      "transliteration": "maiN abhi ek gandagi saaf kar DETaa HUN",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-11T01:41:23.089718"
+    },
+    {
+      "english": "I read one page, stay consistent",
+      "hindi": "मैं रोज़ एक पन्ना पढ़ता हूँ, निरंतरता रखता हूँ",
+      "transliteration": "maiN roz ek panna PADHTaa HUN, nirantarataa rakhtaa HUN",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-11T01:41:23.089718"
+    },
+    {
+      "english": "I train my attention on purpose",
+      "hindi": "मैं अपनी ध्यान-शक्ति को जानबूझकर ट्रेन करता हूँ",
+      "transliteration": "maiN apni dhyaan-shakti ko jaanboojhkar TRAIN karta HUN",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-11T01:41:23.089718"
+    },
+    {
+      "english": "I jot flashes before they vanish.",
+      "hindi": "मैं चुपके से चमकते विचार लिख लेता हूँ।",
+      "transliteration": "Main chupke se chamakte vichaar likh leta hoon.",
+      "category": "Creativity",
+      "generated_at": "2026-12-11T01:41:23.089718"
+    },
+    {
+      "english": "My commute turns into idea hunting.",
+      "hindi": "मेरी कम्यूट भी आइडिया ढूँढने लगती है।",
+      "transliteration": "Meri commute bhi IDEA dhoondhne lagti hai.",
+      "category": "Creativity",
+      "generated_at": "2026-12-11T01:41:23.089718"
+    },
+    {
+      "english": "I talk out loud to unlock flow.",
+      "hindi": "मैं ज़ोर से बोलता हूँ, फिर फ्लो खुलता है।",
+      "transliteration": "Main zor se bolta hoon, phir flow khulta hai.",
+      "category": "Creativity",
+      "generated_at": "2026-12-11T01:41:23.089718"
+    },
+    {
+      "english": "I change fonts in my notes.",
+      "hindi": "मैं अपने नोट्स में फॉन्ट बदल देता हूँ।",
+      "transliteration": "Main apne notes mein font badal deta hoon.",
+      "category": "Creativity",
+      "generated_at": "2026-12-11T01:41:23.089718"
+    },
+    {
+      "english": "I turn mistakes into useful clues.",
+      "hindi": "मेरी गलतियाँ भी मुझे काम की संकेत देती हैं।",
+      "transliteration": "Meri galtiyaan bhi mujhe kaam ki sanket deti hain.",
+      "category": "Creativity",
+      "generated_at": "2026-12-11T01:41:23.089718"
+    },
+    {
+      "english": "I swap roles, then write the scene.",
+      "hindi": "मैं भूमिकाएँ बदलता हूँ, फिर उसी पल लिखता हूँ।",
+      "transliteration": "Main bhoomikaen badalta hoon, phir usi pal likhta hoon.",
+      "category": "Creativity",
+      "generated_at": "2026-12-11T01:41:23.089718"
+    },
+    {
+      "english": "I pick one object, then exaggerate it.",
+      "hindi": "मैं एक चीज चुनता हूँ, फिर उसे बढ़ा चढ़ाकर सोचता हूँ।",
+      "transliteration": "Main ek cheez chunta hoon, phir use badha chaadhakar sochta hoon.",
+      "category": "Creativity",
+      "generated_at": "2026-12-11T01:41:23.089718"
+    },
+    {
+      "english": "Where is the bus route map?",
+      "hindi": "बस रूट का नक्शा कहाँ है,",
+      "transliteration": "bas roote ka naksha kahan hai,",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-11T01:41:23.089718"
+    },
+    {
+      "english": "How often do these trams run?",
+      "hindi": "ये ट्राम कितनी बार चलती हैं,",
+      "transliteration": "ye tram kitni baar chalti hain,",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-11T01:41:23.089718"
+    },
+    {
+      "english": "Is there a night bus option?",
+      "hindi": "क्या रात में भी बस मिलती है,",
+      "transliteration": "kya raat mein bhi bas milti hai,",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-11T01:41:23.089718"
+    },
+    {
+      "english": "Do I need exact change?",
+      "hindi": "क्या मुझे ठीक-ठीक पैसे चाहिए,",
+      "transliteration": "kya mujhe theek-theek paise chahiye,",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-11T01:41:23.089718"
+    },
+    {
+      "english": "Can I pay with mobile wallet?",
+      "hindi": "क्या मैं मोबाइल वॉलेट से भुगतान कर सकता हूँ,",
+      "transliteration": "kya main mobile wallet se bhugtan kar sakta hoon,",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-11T01:41:23.089718"
+    },
+    {
+      "english": "Is this the right direction?",
+      "hindi": "क्या ये सही दिशा में जा रहा है,",
+      "transliteration": "kya ye sahi disha mein ja raha hai,",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-11T01:41:23.089718"
+    },
+    {
+      "english": "Do I have to stand in line?",
+      "hindi": "क्या मुझे लाइन में खड़ा होना होगा,",
+      "transliteration": "kya mujhe line mein khada hona hoga,",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-11T01:41:23.089718"
     }
   ],
-  "last_updated": "2026-12-09T23:32:43.630761"
+  "last_updated": "2026-12-11T01:41:23.089718"
 }
