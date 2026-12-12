@@ -28975,7 +28975,399 @@
       "transliteration": "kya mujhe line mein khada hona hoga,",
       "category": "Public Transportation",
       "generated_at": "2026-12-11T01:41:23.089718"
+    },
+    {
+      "english": "Is there a bundle deal available?",
+      "hindi": "क्या यहाँ कोई बंडल ऑफर उपलब्ध है?",
+      "transliteration": "kya yahan koi BUNDLE OFER UPALABDH hai",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-12T01:39:20.533527"
+    },
+    {
+      "english": "What’s the price for the set?",
+      "hindi": "इस सेट की कीमत क्या है?",
+      "transliteration": "is SET ki keemat kya hai",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-12T01:39:20.533527"
+    },
+    {
+      "english": "Are there cheaper brands here?",
+      "hindi": "क्या यहाँ सस्ते ब्रांड भी हैं?",
+      "transliteration": "kya yahan SASTE BRAND bhi hain",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-12T01:39:20.533527"
+    },
+    {
+      "english": "How much does shipping cost?",
+      "hindi": "शिपिंग का चार्ज कितना है?",
+      "transliteration": "shipping ka CHARJ kitna hai",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-12T01:39:20.533527"
+    },
+    {
+      "english": "Do I get points with this?",
+      "hindi": "क्या इस पर मुझे पॉइंट्स मिलेंगे?",
+      "transliteration": "kya is par mujhe POINTS milenge",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-12T01:39:20.533527"
+    },
+    {
+      "english": "Do you have any clearance sales?",
+      "hindi": "क्या यहाँ क्लियरेंस सेल चल रही है?",
+      "transliteration": "kya yahan CLEARANCE sale chal rahi hai",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-12T01:39:20.533527"
+    },
+    {
+      "english": "Can I see prices for the variants?",
+      "hindi": "क्या आप वैरिएंट्स की कीमतें दिखा देंगे?",
+      "transliteration": "kya aap VAIARIANTS ki keemtein dikha denge",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-12T01:39:20.533527"
+    },
+    {
+      "english": "I paint tiny scenes after dinner.",
+      "hindi": "मैं रात के खाने के बाद छोटी-छोटी तस्वीरें बनाता",
+      "transliteration": "main raat ke khaane ke baad CHHOTI chhoTI tasveerें banaata/banaati hoon",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-12T01:39:20.533527"
+    },
+    {
+      "english": "I brew chai and read slowly.",
+      "hindi": "मैं चाय बनाकर, धीरे-धीरे पढ़ता",
+      "transliteration": "main CHAY banaakar, dheere-dheere padhTa/ padhTi hoon",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-12T01:39:20.533527"
+    },
+    {
+      "english": "I fix small things, it relaxes me.",
+      "hindi": "मैं छोटी-छोटी चीज़ें ठीक करता",
+      "transliteration": "main chhoTI-chhoTI cheezein theek karta/ karti hoon, isse mann shaant hota hai",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-12T01:39:20.533527"
+    },
+    {
+      "english": "Weekend hikes make me feel lighter.",
+      "hindi": "सप्ताहांत की हाइक मुझे हल्का महसूस कराती है।",
+      "transliteration": "saptahaant ki HIKE mujhe halka mehsoos karaati hai",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-12T01:39:20.533527"
+    },
+    {
+      "english": "I try cooking desserts, not just meals.",
+      "hindi": "मैं सिर्फ़ खाना नहीं, मिठाइयाँ भी ट्राय करता",
+      "transliteration": "main sirf khaana nahi, MIthaaeeN bhi TRy karta/karti hoon",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-12T01:39:20.533527"
+    },
+    {
+      "english": "I do calligraphy, my handwriting improves.",
+      "hindi": "मैं कॅलिग्राफी करता",
+      "transliteration": "main calligRAphy karta/karti hoon, meri likhavat behtar hoti hai",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-12T01:39:20.533527"
+    },
+    {
+      "english": "I take photos, then wander mindfully.",
+      "hindi": "मैं फोटो खींचता",
+      "transliteration": "main photo kheenCHta/kheenCHti hoon, phir saCHet hokar ghoomta/ghoomti hoon",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-12T01:39:20.533527"
+    },
+    {
+      "english": "Is there a concierge to help?",
+      "hindi": "क्या मदद के लिए कंसीयर्ज है?",
+      "transliteration": "Kya madad ke liye CONSIERGE hai?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-12T01:39:20.533527"
+    },
+    {
+      "english": "What’s the hotel policy on visitors?",
+      "hindi": "मेहमान आने की आपकी होटल नीति क्या है?",
+      "transliteration": "MEHMAN aane ki aapki HOTEL NEETI kya hai?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-12T01:39:20.533527"
+    },
+    {
+      "english": "Is there an iron and ironing board?",
+      "hindi": "क्या यहाँ इस्त्री और इस्त्री बोर्ड है?",
+      "transliteration": "Kya yahan ISTREE aur ISTREE BOARD hai?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-12T01:39:20.533527"
+    },
+    {
+      "english": "Do you offer a wake-up call?",
+      "hindi": "क्या आप मुझे वेक-अप कॉल कर सकते हैं?",
+      "transliteration": "Kya aap mujhe VEK-UP CALL kar sakte hain?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-12T01:39:20.533527"
+    },
+    {
+      "english": "Where can I buy snacks nearby?",
+      "hindi": "पास में स्नैक्स कहाँ मिलेंगे?",
+      "transliteration": "Paas mein SNACKS kahan milenge?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-12T01:39:20.533527"
+    },
+    {
+      "english": "Is late night check-in available?",
+      "hindi": "क्या रात में देर से चेक-इन संभव है?",
+      "transliteration": "Kya raat mein der se CHECK-IN sambhav hai?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-12T01:39:20.533527"
+    },
+    {
+      "english": "Do you have a restaurant on site?",
+      "hindi": "क्या होटल में ही रेस्टोरेंट है?",
+      "transliteration": "Kya HOTEL mein hi RESTAURANT hai?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-12T01:39:20.533527"
+    },
+    {
+      "english": "Home feels safe when we listen",
+      "hindi": "जब हम सुनते हैं, तब घर सुरक्षित लगता है।",
+      "transliteration": "Jab hum SUN-te hain, tab ghar surakshit lagta hai.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-12T01:39:20.533527"
+    },
+    {
+      "english": "My parents’ hugs fix hard days",
+      "hindi": "मेरे माता पिता के गले, मुश्किल दिन भी ठीक कर देते हैं।",
+      "transliteration": "Mere maata-pita ke gale, mushkil din bhi THEEK kar dete hain.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-12T01:39:20.533527"
+    },
+    {
+      "english": "The hallway photos make me smile",
+      "hindi": "दालान की तस्वीरें मुझे मुस्कुराती हैं।",
+      "transliteration": "Daalan ki TASVEEREN mujhe muskuraati hain.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-12T01:39:20.533527"
+    },
+    {
+      "english": "Let’s open the windows for air",
+      "hindi": "चलो, खिड़कियाँ खोलते हैं, हवा आ जाएगी।",
+      "transliteration": "Chalo, KHIDKIYAAN kholte hain, HAWA aa jaayegi.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-12T01:39:20.533527"
+    },
+    {
+      "english": "I like cooking together, just us",
+      "hindi": "मुझे साथ मिलकर खाना बनाना अच्छा लगता है, बस हम।",
+      "transliteration": "Mujhe saath milkar khaana banana achchha lagta hai, bas hum.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-12T01:39:20.533527"
+    },
+    {
+      "english": "We celebrate small wins at home",
+      "hindi": "हम घर पर छोटी छोटी जीत भी मनाते हैं।",
+      "transliteration": "Hum ghar par chhoti chhoti jeet bhi manaate hain.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-12T01:39:20.533527"
+    },
+    {
+      "english": "Tonight, movie night, no phones",
+      "hindi": "आज रात, मूवी नाइट, कोई फोन नहीं।",
+      "transliteration": "Aaj raat, movie NIGHT, koi phone nahin.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-12T01:39:20.533527"
+    },
+    {
+      "english": "I breathe in, and hope rises.",
+      "hindi": "मैं साँस लेता हूँ, और आशा बढ़ती है।",
+      "transliteration": "Main saans leta hoon, aur AASHA badhtee hai.",
+      "category": "Hope",
+      "generated_at": "2026-12-12T01:39:20.533527"
+    },
+    {
+      "english": "Hope turns my doubt into direction.",
+      "hindi": "आशा मेरी शंका को दिशा देती है।",
+      "transliteration": "AASHA meri shanka ko DISHA deti hai.",
+      "category": "Hope",
+      "generated_at": "2026-12-12T01:39:20.533527"
+    },
+    {
+      "english": "I text back with hope in mind.",
+      "hindi": "मैं मन में आशा रखकर जवाब भेजता हूँ।",
+      "transliteration": "Main man mein AASHA rakhkar jawaab bhejta hoon.",
+      "category": "Hope",
+      "generated_at": "2026-12-12T01:39:20.533527"
+    },
+    {
+      "english": "I wait, but I don’t give up.",
+      "hindi": "मैं इंतज़ार करता हूँ, पर हारता नहीं।",
+      "transliteration": "Main intazaar karta hoon, par HAARTA nahi.",
+      "category": "Hope",
+      "generated_at": "2026-12-12T01:39:20.533527"
+    },
+    {
+      "english": "Hope is stronger than this feeling.",
+      "hindi": "ये एहसास भले भारी हो, आशा उससे मजबूत है।",
+      "transliteration": "Ye ehsaas bhale bhaari ho, AASHA usse MAZBOOT hai.",
+      "category": "Hope",
+      "generated_at": "2026-12-12T01:39:20.533527"
+    },
+    {
+      "english": "I choose one hopeful action today.",
+      "hindi": "मैं आज एक आशाभरा कदम चुनता हूँ।",
+      "transliteration": "Main aaj ek AASHABHARA kadam chunta hoon.",
+      "category": "Hope",
+      "generated_at": "2026-12-12T01:39:20.533527"
+    },
+    {
+      "english": "My inner voice says, try again.",
+      "hindi": "मेरी अंदर की आवाज़ कहती है, फिर कोशिश करो।",
+      "transliteration": "Meri andar ki Aawaz kehti hai, phir koshish karo.",
+      "category": "Hope",
+      "generated_at": "2026-12-12T01:39:20.533527"
+    },
+    {
+      "english": "Can I taste it first, please?",
+      "hindi": "क्या मैं पहले थोड़ा चख सकता हूँ?",
+      "transliteration": "Kya main PEHLE thoda CHAKH sakta hoon?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-12T01:39:20.533527"
+    },
+    {
+      "english": "I’m allergic to shellfish, sorry.",
+      "hindi": "मुझे शेलफिश से एलर्जी है, माफ कीजिए।",
+      "transliteration": "Mujhe SHELLFISH se ALLERGY hai, maaf kijiye.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-12T01:39:20.533527"
+    },
+    {
+      "english": "Is there a vegan version of this?",
+      "hindi": "क्या इसका वेगन वर्ज़न भी है?",
+      "transliteration": "Kya iska VEGAN varZAN bhi hai?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-12T01:39:20.533527"
+    },
+    {
+      "english": "What comes with it, exactly?",
+      "hindi": "इसके साथ क्या-क्या मिलेगा, बिल्कुल?",
+      "transliteration": "Iske SAATH kya-kya milega, bilkul?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-12T01:39:20.533527"
+    },
+    {
+      "english": "I want it extra hot, please.",
+      "hindi": "मुझे इसका तीखापन और बढ़ाकर दीजिए।",
+      "transliteration": "Mujhe iska TEKHEPAN aur badhakar dijiye.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-12T01:39:20.533527"
+    },
+    {
+      "english": "Do you have fresh lime for this?",
+      "hindi": "क्या इसके साथ नींबू ताज़ा मिलेगा?",
+      "transliteration": "Kya iske SAATH NEEMboo taaza milega?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-12T01:39:20.533527"
+    },
+    {
+      "english": "Can I swap the naan for roti?",
+      "hindi": "मैं नान के बदले रोटी ले सकता हूँ?",
+      "transliteration": "Main NAAN ke badle ROTI le sakta hoon?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-12T01:39:20.533527"
+    },
+    {
+      "english": "I’ll send the file right after.",
+      "hindi": "Main file abhi ke abhi bhej deta hoon.",
+      "transliteration": "Main FILE abhi ke abhi bhej DETa hoon.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-12T01:39:20.533527"
+    },
+    {
+      "english": "Can you share that in email?",
+      "hindi": "Kya aap woh email par bhej sakte hain?",
+      "transliteration": "Kya aap woh EMAIL par bhej SAKTE hain?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-12T01:39:20.533527"
+    },
+    {
+      "english": "I’m stepping away for five minutes.",
+      "hindi": "Main paanch minute ke liye bahar ja raha hoon.",
+      "transliteration": "Main PAANCH minute ke liye BAHAR ja RAHA hoon.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-12T01:39:20.533527"
+    },
+    {
+      "english": "Which team owns this task?",
+      "hindi": "Is kaam ki jimmedari kis team ki hai?",
+      "transliteration": "Is KAAM ki jimMEDAARI kis TEAM ki hai?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-12T01:39:20.533527"
+    },
+    {
+      "english": "Please confirm the conference room booking.",
+      "hindi": "Kripya conference room ki booking confirm kar dijiye.",
+      "transliteration": "Kripya CONFERENCE ROOM ki BOOKING confirm kar DIJIYE.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-12T01:39:20.533527"
+    },
+    {
+      "english": "I need access to the shared drive.",
+      "hindi": "Mujhe shared drive tak access chahiye.",
+      "transliteration": "Mujhe SHARED drive TAK access CHAAHIYE.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-12T01:39:20.533527"
+    },
+    {
+      "english": "The printer is jamming again.",
+      "hindi": "Printer phir se jam ho raha hai.",
+      "transliteration": "PRINTER phir se JAM ho RAHA hai.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-12T01:39:20.533527"
+    },
+    {
+      "english": "Seek progress, not instant perfection.",
+      "hindi": "तत्काल परिपूर्णता नहीं, प्रगति तलाशो।",
+      "transliteration": "taTKAAL paripUrNataa nahin, pragati talaasho",
+      "category": "Growth",
+      "generated_at": "2026-12-12T01:39:20.533527"
+    },
+    {
+      "english": "Measure growth by effort, daily.",
+      "hindi": "हर दिन मेहनत से ही विकास नापो।",
+      "transliteration": "har din mehnat se hi vikaaS naapO",
+      "category": "Growth",
+      "generated_at": "2026-12-12T01:39:20.533527"
+    },
+    {
+      "english": "Turn confusion into a guided question.",
+      "hindi": "हैरानी को एक सही सवाल में बदलो।",
+      "transliteration": "hairaanii ko ek saahii savaal mein badlo",
+      "category": "Growth",
+      "generated_at": "2026-12-12T01:39:20.533527"
+    },
+    {
+      "english": "Keep a small promise, then repeat.",
+      "hindi": "छोटा वादा निभाओ, फिर दुहराओ।",
+      "transliteration": "choTaa vaadaa nibhaaO, phir duhraaO",
+      "category": "Growth",
+      "generated_at": "2026-12-12T01:39:20.533527"
+    },
+    {
+      "english": "Your comfort zone can wait today.",
+      "hindi": "आज तुम्हारा कम्फर्ट ज़ोन इंतज़ार कर सकता है।",
+      "transliteration": "aaj tumhaaraa kَمfərT zon iंतzaar kar saktaa hai",
+      "category": "Growth",
+      "generated_at": "2026-12-12T01:39:20.533527"
+    },
+    {
+      "english": "Do one brave thing before you think.",
+      "hindi": "सोचने से पहले एक साहसी काम कर लो।",
+      "transliteration": "sochne se pehle ek saaHsee kaam kar lo",
+      "category": "Growth",
+      "generated_at": "2026-12-12T01:39:20.533527"
+    },
+    {
+      "english": "Learn the rule, then bend it.",
+      "hindi": "नियम सीखो, फिर उसे थोड़ा मोड़ो।",
+      "transliteration": "niyam sIkho, phir use thoRaa moddo",
+      "category": "Growth",
+      "generated_at": "2026-12-12T01:39:20.533527"
     }
   ],
-  "last_updated": "2026-12-11T01:41:23.089718"
+  "last_updated": "2026-12-12T01:39:20.533527"
 }
