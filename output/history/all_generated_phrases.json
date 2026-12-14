@@ -29759,7 +29759,399 @@
       "transliteration": "main jaldi SAMBHALta/SAMBHALti hoon, aur aage BADHta/BADHti hoon",
       "category": "Confidence",
       "generated_at": "2026-12-13T00:16:18.240557"
+    },
+    {
+      "english": "I enable SMS alerts for every debit.",
+      "hindi": "Main har debit ke liye SMS alerts on karta hoon.",
+      "transliteration": "Main har debit ke liye SMS alerts on karta hoon.",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-13T23:55:20.845668"
+    },
+    {
+      "english": "I keep my cards, but I freeze spending.",
+      "hindi": "Main card toh rakhta hoon, par spending rok deta hoon.",
+      "transliteration": "Main card toh rakhta hoon, par spending rok deta hoon.",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-13T23:55:20.845668"
+    },
+    {
+      "english": "I choose UPI over cards when possible.",
+      "hindi": "Jab ho sake, main cards ki jagah UPI use karta hoon.",
+      "transliteration": "Jab ho sake, main cards ki jagah UPI use karta hoon.",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-13T23:55:20.845668"
+    },
+    {
+      "english": "I double-check the amount before tapping send.",
+      "hindi": "Main send par tap karne se pehle amount dobara check karta hoon.",
+      "transliteration": "Main send par tap karne se pehle amount dobara check karta hoon.",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-13T23:55:20.845668"
+    },
+    {
+      "english": "I withdraw only for today’s needs.",
+      "hindi": "Main sirf aaj ki zarurat ke liye hi cash nikaalta hoon.",
+      "transliteration": "Main sirf aaj ki zarurat ke liye hi cash nikaalta hoon.",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-13T23:55:20.845668"
+    },
+    {
+      "english": "I store my emergency cash separately.",
+      "hindi": "Main apna emergency cash alag rakh ta hoon.",
+      "transliteration": "Main apna emergency cash alag rakh-ta hoon.",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-13T23:55:20.845668"
+    },
+    {
+      "english": "I set a hard limit for credit cards.",
+      "hindi": "Main apne credit card ke liye ek strict limit set karta hoon.",
+      "transliteration": "Main apne credit card ke liye ek strict limit set karta hoon.",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-13T23:55:20.845668"
+    },
+    {
+      "english": "Momentum starts before motivation does",
+      "hindi": "प्रेरणा आने से पहले गति बनाइए,",
+      "transliteration": "prerana aane se pahle gati banaiye",
+      "category": "Motivation",
+      "generated_at": "2026-12-13T23:55:20.845668"
+    },
+    {
+      "english": "Pick the smallest win, now",
+      "hindi": "सबसे छोटा जीत अभी चुनिए,",
+      "transliteration": "sabse chhota jeet abhi chuniye",
+      "category": "Motivation",
+      "generated_at": "2026-12-13T23:55:20.845668"
+    },
+    {
+      "english": "Do it messy, then improve",
+      "hindi": "गड़बड़ तरीके से भी करें, फिर सुधारें,",
+      "transliteration": "gadbad tareeke se bhi karein, phir sudharein",
+      "category": "Motivation",
+      "generated_at": "2026-12-13T23:55:20.845668"
+    },
+    {
+      "english": "Tell yourself, I can learn this",
+      "hindi": "खुद से बोलिए, मैं यह सीख सकता हूं,",
+      "transliteration": "khud se boliye, main yeh seekh sakta hoon",
+      "category": "Motivation",
+      "generated_at": "2026-12-13T23:55:20.845668"
+    },
+    {
+      "english": "Your effort is proof, not a wish",
+      "hindi": "आपका प्रयास ही प्रमाण है, इच्छा नहीं,",
+      "transliteration": "aapka prayas hi pramaan hai, ichchha nahi",
+      "category": "Motivation",
+      "generated_at": "2026-12-13T23:55:20.845668"
+    },
+    {
+      "english": "One breath, one brave decision",
+      "hindi": "एक सांस, एक बहादुर फैसला,",
+      "transliteration": "ek saans, ek bahadur faisla",
+      "category": "Motivation",
+      "generated_at": "2026-12-13T23:55:20.845668"
+    },
+    {
+      "english": "Turn pressure into focused action",
+      "hindi": "दबाव को लक्ष्य पर फोकस कार्रवाई में बदलिए,",
+      "transliteration": "dabav ko lakshya par fokus karwai mein badliye",
+      "category": "Motivation",
+      "generated_at": "2026-12-13T23:55:20.845668"
+    },
+    {
+      "english": "I’m here, my heart is listening.",
+      "hindi": "मैं यहाँ हूँ, मेरा दिल सुन रहा है।",
+      "transliteration": "Main YAHAN hoon, mera DIL sun raha hai.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-13T23:55:20.845668"
+    },
+    {
+      "english": "I unclog my mind with one exhale.",
+      "hindi": "मैं एक साँस छोड़कर अपना दिमाग़ साफ़ करता हूँ।",
+      "transliteration": "Main ek SAANS chhodkar apna dimaag saaf karta hoon.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-13T23:55:20.845668"
+    },
+    {
+      "english": "Let my shoulders drop, softly, now.",
+      "hindi": "मेरे कंधे धीरे-धीरे अपने आप ढीले हो जाते हैं।",
+      "transliteration": "Mere kandhe dheere-dheere apne aap DHEELE ho jaate hain.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-13T23:55:20.845668"
+    },
+    {
+      "english": "I can reset without explaining everything.",
+      "hindi": "मैं बिना सब कुछ समझाए, अपने आप को रीसेट कर सकता हूँ।",
+      "transliteration": "Main bina sab kuch samjhaaye, apne aap ko RESET kar sakta hoon.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-13T23:55:20.845668"
+    },
+    {
+      "english": "I guard my attention like a candle.",
+      "hindi": "मैं अपनी ध्यान को एक दीए की तरह बचाता हूँ।",
+      "transliteration": "Main apni DHYAN ko ek DIYE ki tarah bachata hoon.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-13T23:55:20.845668"
+    },
+    {
+      "english": "My breath knows the way back.",
+      "hindi": "मेरी साँस मुझे वापस रास्ता दिखाती है।",
+      "transliteration": "Meri SAANS mujhe vaapas RAasta dikhati hai.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-13T23:55:20.845668"
+    },
+    {
+      "english": "I choose quiet dignity over winning.",
+      "hindi": "मैं जीतने से ज़्यादा शांत गरिमा चुनता हूँ।",
+      "transliteration": "Main jeetne se ZYAADA shaant GARIMA chunta hoon.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-13T23:55:20.845668"
+    },
+    {
+      "english": "I’ll wait, not worry, today.",
+      "hindi": "मैं आज चिंता नहीं, धैर्य से इंतज़ार करता",
+      "transliteration": "Main aaj chinta nahin, DHAIRY se intezaar karta/karti hoon.",
+      "category": "Patience",
+      "generated_at": "2026-12-13T23:55:20.845668"
+    },
+    {
+      "english": "Let it be delayed, I’m okay.",
+      "hindi": "अगर देर हो भी जाए, तो भी मैं ठीक हूँ।",
+      "transliteration": "Agar der ho bhi jaaye, to bhi main theek hoon.",
+      "category": "Patience",
+      "generated_at": "2026-12-13T23:55:20.845668"
+    },
+    {
+      "english": "I can hold my tongue.",
+      "hindi": "मैं अपनी ज़ुबान थाम सकता",
+      "transliteration": "Main apni zubaan thaam sakta/sakti hoon.",
+      "category": "Patience",
+      "generated_at": "2026-12-13T23:55:20.845668"
+    },
+    {
+      "english": "Slow replies are still progress.",
+      "hindi": "धीरे जवाब भी प्रगति ही हैं।",
+      "transliteration": "Dheere jawaab bhi pragati hi hain.",
+      "category": "Patience",
+      "generated_at": "2026-12-13T23:55:20.845668"
+    },
+    {
+      "english": "I’ll pause, then ask again politely.",
+      "hindi": "मैं रुककर, फिर से विनम्रता से पूछूँगा",
+      "transliteration": "Main ruk kar, phir se vinamrata se poochunga/poochungi.",
+      "category": "Patience",
+      "generated_at": "2026-12-13T23:55:20.845668"
+    },
+    {
+      "english": "Stay steady, even when it’s unclear.",
+      "hindi": "जब बात साफ़ न हो, तब भी मैं स्थिर रहता",
+      "transliteration": "Jab baat saaf na ho, tab bhi main sthir rehta/rehti hoon.",
+      "category": "Patience",
+      "generated_at": "2026-12-13T23:55:20.845668"
+    },
+    {
+      "english": "I won’t chase speed, I’ll choose calm.",
+      "hindi": "मैं गति का पीछा नहीं करता",
+      "transliteration": "Main gati ka peechha nahin karta/karti, main shaanti chunta/chunti hoon.",
+      "category": "Patience",
+      "generated_at": "2026-12-13T23:55:20.845668"
+    },
+    {
+      "english": "Can I meet you halfway?",
+      "hindi": "क्या हम आधे रास्ते में मिल सकते हैं?",
+      "transliteration": "KYA hum aadhe raaste me mil SA-kte hain?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-13T23:55:20.845668"
+    },
+    {
+      "english": "What makes you feel truly seen?",
+      "hindi": "तुम्हें सच में देखा हुआ महसूस कब होता है?",
+      "transliteration": "tumhe sach me DE-KHA hua meh-soos kab hota hai?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-13T23:55:20.845668"
+    },
+    {
+      "english": "Let’s go for a night walk.",
+      "hindi": "चलो रात में टहलते हैं, बस तुम और मैं।",
+      "transliteration": "chalo raat me TAHL-te hain, bas tum aur main.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-13T23:55:20.845668"
+    },
+    {
+      "english": "Tell me the most romantic thing.",
+      "hindi": "मुझे वो सबसे रोमांटिक बात बताओ।",
+      "transliteration": "mujhe wo sabse ro-MAN-tik baat BA-taa-o.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-13T23:55:20.845668"
+    },
+    {
+      "english": "I’m craving your company tonight.",
+      "hindi": "आज रात मैं तुम्हारी साथ की चाहत कर रहा",
+      "transliteration": "aaj raat main tumhaari saath ki chaahat kar RA-ha/rahi hoon.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-13T23:55:20.845668"
+    },
+    {
+      "english": "I love your honest opinions.",
+      "hindi": "मुझे तुम्हारी बेबाक राय बहुत पसंद है।",
+      "transliteration": "mujhe tumhaari BE-baa-k rai bahut pasand hai.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-13T23:55:20.845668"
+    },
+    {
+      "english": "Should we plan a mini getaway?",
+      "hindi": "क्या हम छोटा सा ट्रिप प्लान करें?",
+      "transliteration": "kya hum CHHOTA sa trip PLAA-N karein?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-13T23:55:20.845668"
+    },
+    {
+      "english": "I push, then I recover well.",
+      "hindi": "मैं धक्का देता हूँ, फिर अच्छी तरह रिकवर करता हूँ।",
+      "transliteration": "Main dhakka deta hoon, phir achchhi tarah recover karta hoon.",
+      "category": "Strength",
+      "generated_at": "2026-12-13T23:55:20.845668"
+    },
+    {
+      "english": "Strength is showing up tired.",
+      "hindi": "ताकत है, थककर भी आना।",
+      "transliteration": "Taqat hai, thak kar bhi aana.",
+      "category": "Strength",
+      "generated_at": "2026-12-13T23:55:20.845668"
+    },
+    {
+      "english": "I do the reps that scare me.",
+      "hindi": "मैं वो रेप्स करता हूँ जो डराते हैं।",
+      "transliteration": "Main woh reps karta hoon jo darate hain.",
+      "category": "Strength",
+      "generated_at": "2026-12-13T23:55:20.845668"
+    },
+    {
+      "english": "I keep my balance under pressure.",
+      "hindi": "मैं दबाव में भी अपना बैलेंस बनाए रखता हूँ।",
+      "transliteration": "Main dabav mein bhi apna balance banaye rakhta hoon.",
+      "category": "Strength",
+      "generated_at": "2026-12-13T23:55:20.845668"
+    },
+    {
+      "english": "My mind stays calm while I train.",
+      "hindi": "ट्रेन करते समय मेरा दिमाग शांत रहता है।",
+      "transliteration": "Train karte samay mera dimaag shaant rehta hai.",
+      "category": "Strength",
+      "generated_at": "2026-12-13T23:55:20.845668"
+    },
+    {
+      "english": "I choose control over rushing.",
+      "hindi": "मैं जल्दबाज़ी से ज़्यादा कंट्रोल चुनता हूँ।",
+      "transliteration": "Main jaldbaazi se zyada control chunta hoon.",
+      "category": "Strength",
+      "generated_at": "2026-12-13T23:55:20.845668"
+    },
+    {
+      "english": "Even small progress feels like power.",
+      "hindi": "छोटी प्रगति भी मुझे ताकत जैसा महसूस कराती है।",
+      "transliteration": "Chhoti pragati bhi mujhe taqat jaisa mehsoos karati hai.",
+      "category": "Strength",
+      "generated_at": "2026-12-13T23:55:20.845668"
+    },
+    {
+      "english": "Where exactly is the entrance?",
+      "hindi": "यहाँ पर सही प्रवेश कहाँ है, प्लीज़?",
+      "transliteration": "YAHaan par sahi pravesh kahan hai, please?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-13T23:55:20.845668"
+    },
+    {
+      "english": "Is there a way through the market?",
+      "hindi": "क्या बाज़ार से होकर रास्ता मिलता है?",
+      "transliteration": "Kya BAzaar se hokar raasta milta hai?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-13T23:55:20.845668"
+    },
+    {
+      "english": "How do I get to Gate B?",
+      "hindi": "मैं गेट बी तक कैसे पहुँचूँ?",
+      "transliteration": "Main gate B TAK kaise pahunchun?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-13T23:55:20.845668"
+    },
+    {
+      "english": "Can you help me with nearby streets?",
+      "hindi": "क्या आप आसपास की गलियों का बता सकते हैं?",
+      "transliteration": "Kya aap aaspaas ki galiyon ka bata sakte hain?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-13T23:55:20.845668"
+    },
+    {
+      "english": "Do I follow the river this way?",
+      "hindi": "क्या मुझे नदी के साथ-साथ जाना चाहिए?",
+      "transliteration": "Kya mujhe NADI ke saath-saath jana chahiye?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-13T23:55:20.845668"
+    },
+    {
+      "english": "Is the road one-way here?",
+      "hindi": "यहाँ यह सड़क वन-वे है क्या?",
+      "transliteration": "Yahaan yeh sadak one-way hai kya?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-13T23:55:20.845668"
+    },
+    {
+      "english": "How can I avoid the traffic?",
+      "hindi": "मैं ट्रैफिक से कैसे बचूँ, कोई रास्ता है?",
+      "transliteration": "Main TRAFFIC se kaise bachu, koi raasta hai?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-13T23:55:20.845668"
+    },
+    {
+      "english": "Do you have decaf coffee today?",
+      "hindi": "क्या आज डिकैफ़ कॉफी मिल सकती है?",
+      "transliteration": "Kya Aaj DIKAIIF Coffee Mil Sakti Hai?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-13T23:55:20.845668"
+    },
+    {
+      "english": "I’d like a plain scone, please.",
+      "hindi": "मुझे एक सादा स्कोन चाहिए, कृपया।",
+      "transliteration": "Mujhe Ek Saada SCON Chahiye, Kripya.",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-13T23:55:20.845668"
+    },
+    {
+      "english": "Is the croissant buttery or light?",
+      "hindi": "क्रोसाँ बटर वाला है या हल्का?",
+      "transliteration": "KROOZAA'N BAtar Vaala Hai Ya Halkaa?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-13T23:55:20.845668"
+    },
+    {
+      "english": "Can I get a small Americano?",
+      "hindi": "क्या मुझे छोटा अमेरिकानो मिल सकता है?",
+      "transliteration": "Kya Mujhe Chhota Americano Mil Sakta Hai?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-13T23:55:20.845668"
+    },
+    {
+      "english": "Do you have oat-free options?",
+      "hindi": "क्या आपके पास ओट-फ्री विकल्प हैं?",
+      "transliteration": "Kya Aapke Paas OAT-FREE Vikalp Hain?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-13T23:55:20.845668"
+    },
+    {
+      "english": "What’s the best thing for kids?",
+      "hindi": "बच्चों के लिए सबसे अच्छा क्या है?",
+      "transliteration": "Bachchon Ke Liye Sabse Achchha Kya Hai?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-13T23:55:20.845668"
+    },
+    {
+      "english": "Can I see the dessert menu?",
+      "hindi": "क्या मैं डेज़र्ट मेनू देख सकता हूँ?",
+      "transliteration": "Kya Main Deyzart MENU Dekh Sakta Hoon?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-13T23:55:20.845668"
     }
   ],
-  "last_updated": "2026-12-13T00:16:18.240557"
+  "last_updated": "2026-12-13T23:55:20.845668"
 }
