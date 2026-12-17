@@ -31327,7 +31327,399 @@
       "transliteration": "Aapki taraf Garmi kaisi lag rahi hai?",
       "category": "Weather & Small Talk",
       "generated_at": "2026-12-16T19:04:57.792401"
+    },
+    {
+      "english": "I practice one skill, daily.",
+      "hindi": "मैं रोज़ एक कौशल का अभ्यास करता हूँ,",
+      "transliteration": "main ROZ ek KAUSAL ka abhyas KARTA hoon,",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-17T15:13:14.927019"
+    },
+    {
+      "english": "I close the loop, today.",
+      "hindi": "मैं आज अधूरा काम पूरा करता हूँ,",
+      "transliteration": "main AAJ adhoora kaam POORA karta hoon,",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-17T15:13:14.927019"
+    },
+    {
+      "english": "I talk less, listen more.",
+      "hindi": "मैं कम बोलता हूँ, ज़्यादा सुनता हूँ,",
+      "transliteration": "main kam BOLTA hoon, zyada SUNTA hoon,",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-17T15:13:14.927019"
+    },
+    {
+      "english": "I delete one distraction right now.",
+      "hindi": "मैं अभी एक ध्यान भटकाने वाली चीज़ हटा देता हूँ,",
+      "transliteration": "main abhi ek dhyan bhatkane wali CHEEZ hata deta hoon,",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-17T15:13:14.927019"
+    },
+    {
+      "english": "I build confidence through small wins.",
+      "hindi": "मैं छोटे-छोटे जीत से आत्मविश्वास बनाता हूँ,",
+      "transliteration": "main chhote-chhote JEET se aatmvishwas BANAta hoon,",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-17T15:13:14.927019"
+    },
+    {
+      "english": "I speak up calmly when needed.",
+      "hindi": "ज़रूरत हो तो मैं शांति से अपना पक्ष रखता हूँ,",
+      "transliteration": "zaroorat ho to main shanti se apna paksh RAKHTA hoon,",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-17T15:13:14.927019"
+    },
+    {
+      "english": "I take a mindful walk break.",
+      "hindi": "मैं सोच-बिचार के साथ थोड़ा सचेत टहलता हूँ,",
+      "transliteration": "main soch-bichar ke saath thoda SAchet talhta hoon,",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-17T15:13:14.927019"
+    },
+    {
+      "english": "Feel your breath behind your eyes",
+      "hindi": "अपनी सांस को आँखों के पीछे महसूस करो",
+      "transliteration": "apni saans ko aankhon ke peeche mehsoos karo",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-17T15:13:14.927019"
+    },
+    {
+      "english": "Notice your hands, not your worries",
+      "hindi": "अपनी हथेलियाँ देखो, चिंताएँ नहीं",
+      "transliteration": "apni hatheliyaan dekho, chintaen nahin",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-17T15:13:14.927019"
+    },
+    {
+      "english": "Before you scroll, soften for one beat",
+      "hindi": "स्क्रॉल करने से पहले एक पल नरम हो जाओ",
+      "transliteration": "scroll karne se pehle ek pal naram ho jao",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-17T15:13:14.927019"
+    },
+    {
+      "english": "Let your gaze land, then move",
+      "hindi": "अपनी नज़र ठहरने दो, फिर आगे बढ़ो",
+      "transliteration": "apni nazar thaharne do, phir aage badho",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-17T15:13:14.927019"
+    },
+    {
+      "english": "Hear your body, no judgment",
+      "hindi": "अपने शरीर की सुनो, कोई जजमेंट नहीं",
+      "transliteration": "apne shareer ki suno, koi judgment nahin",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-17T15:13:14.927019"
+    },
+    {
+      "english": "Relax your brow, feel space open",
+      "hindi": "माथा ढीला करो, जगह खुलती महसूस करो",
+      "transliteration": "maatha dheela karo, jagah khulti mehsoos karo",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-17T15:13:14.927019"
+    },
+    {
+      "english": "Exhale slowly, like letting go of steam",
+      "hindi": "धीरे धीरे साँस छोड़ो, जैसे भाप छोड़ रहे हो",
+      "transliteration": "dheere dheere saans chhodo, jaise bhaap chhod rahe ho",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-17T15:13:14.927019"
+    },
+    {
+      "english": "Do you have a cheaper similar one?",
+      "hindi": "क्या इससे मिलती-जुलती कोई सस्ती चीज़ है?",
+      "transliteration": "Kya isse milti-julti koi SASTI cheez hai?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-17T15:13:14.927019"
+    },
+    {
+      "english": "What’s the price for this exact item?",
+      "hindi": "इस बिल्कुल इसी आइटम की कीमत क्या है?",
+      "transliteration": "Is bilkul isee ITEM ki keemat kya hai?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-17T15:13:14.927019"
+    },
+    {
+      "english": "Can I see the item up close?",
+      "hindi": "क्या मैं इसे करीब से देख सकता हूँ?",
+      "transliteration": "Kya main ise kareeb se dekh sakta hoon?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-17T15:13:14.927019"
+    },
+    {
+      "english": "Does the price change on weekends?",
+      "hindi": "क्या वीकेंड पर इस प्राइस में बदलाव होता है?",
+      "transliteration": "Kya weekend par is PRICE mein badlav hota hai?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-17T15:13:14.927019"
+    },
+    {
+      "english": "Is this price for one unit only?",
+      "hindi": "क्या यह कीमत सिर्फ एक यूनिट के लिए है?",
+      "transliteration": "Kya yeh keemat sirf ek UNIT ke liye hai?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-17T15:13:14.927019"
+    },
+    {
+      "english": "Do you accept UPI for payment?",
+      "hindi": "क्या आप UPI से भुगतान लेते हैं?",
+      "transliteration": "Kya aap UPI se bhugtan lete hain?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-17T15:13:14.927019"
+    },
+    {
+      "english": "Is there a delivery fee for my area?",
+      "hindi": "क्या मेरे इलाके में डिलीवरी का चार्ज लगता है?",
+      "transliteration": "Kya mere ilake mein DELIVERY ka charge lagta hai?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-17T15:13:14.927019"
+    },
+    {
+      "english": "Hope makes the next minute easier.",
+      "hindi": "आशा अगला हर मिनट आसान बना देती है,",
+      "transliteration": "AASHA agla har MINIT aasaan bana deti hai,",
+      "category": "Hope",
+      "generated_at": "2026-12-17T15:13:14.927019"
+    },
+    {
+      "english": "I can wait with hope, not fear.",
+      "hindi": "मैं डर नहीं, आशा के साथ इंतज़ार कर सकता हूँ,",
+      "transliteration": "Main DARR nahin, AASHA ke saath INTEZAR kar sakta hoon,",
+      "category": "Hope",
+      "generated_at": "2026-12-17T15:13:14.927019"
+    },
+    {
+      "english": "Hope says, keep going, gently.",
+      "hindi": "आशा कहती है, धीरे-धीरे आगे बढ़ो,",
+      "transliteration": "AASHA kehti hai, dheere-DHEERE aage badho,",
+      "category": "Hope",
+      "generated_at": "2026-12-17T15:13:14.927019"
+    },
+    {
+      "english": "I allow hope to be real.",
+      "hindi": "मैं आशा को असली रहने देता हूँ,",
+      "transliteration": "Main AASHA ko ASLI rehne deta hoon,",
+      "category": "Hope",
+      "generated_at": "2026-12-17T15:13:14.927019"
+    },
+    {
+      "english": "Hope turns my panic into breathing.",
+      "hindi": "आशा मेरी घबराहट को सांसों में बदल देती है,",
+      "transliteration": "AASHA meri GHBRAHAT ko SAASON mein badal deti hai,",
+      "category": "Hope",
+      "generated_at": "2026-12-17T15:13:14.927019"
+    },
+    {
+      "english": "I look for one good sign today.",
+      "hindi": "मैं आज एक अच्छा संकेत खोजता हूँ,",
+      "transliteration": "Main aaj ek accha sanket khojta hoon,",
+      "category": "Hope",
+      "generated_at": "2026-12-17T15:13:14.927019"
+    },
+    {
+      "english": "Hope helps me forgive myself quickly.",
+      "hindi": "आशा मुझे जल्दी खुद को माफ़ करने में मदद करती है,",
+      "transliteration": "AASHA mujhe jaldi khud ko maaf karne mein madad karti hai,",
+      "category": "Hope",
+      "generated_at": "2026-12-17T15:13:14.927019"
+    },
+    {
+      "english": "I cook while a timer keeps me honest.",
+      "hindi": "मैं टाइमर लगाकर पकाता हूँ, बस जल्दी जल्दी नहीं।",
+      "transliteration": "Main TIMER lagaakar pakata hoon, bas jaldi jaldi nahi.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-17T15:13:14.927019"
+    },
+    {
+      "english": "I volunteer at a local food drive.",
+      "hindi": "मैं लोकल फूड ड्राइव में मदद करता हूँ।",
+      "transliteration": "Main local FOOD DRIVE mein madad karta hoon.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-17T15:13:14.927019"
+    },
+    {
+      "english": "I tidy one drawer, then stop.",
+      "hindi": "मैं एक दराज बस साफ करता हूँ, फिर रुक जाता हूँ।",
+      "transliteration": "Main ek DARAJ bas saaf karta hoon, phir ruk jaata hoon.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-17T15:13:14.927019"
+    },
+    {
+      "english": "I play table games with my friends.",
+      "hindi": "मैं दोस्तों के साथ टेबल गेम खेलता हूँ।",
+      "transliteration": "Main doston ke saath TABLE GAME khelta hoon.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-17T15:13:14.927019"
+    },
+    {
+      "english": "I make breakfast for someone unexpected.",
+      "hindi": "मैं किसी अनजाने दोस्त के लिए नाश्ता बना देता हूँ।",
+      "transliteration": "Main kisi anjaane dost ke liye NAASHTA bana deta hoon.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-17T15:13:14.927019"
+    },
+    {
+      "english": "I do a jigsaw puzzle on weekends.",
+      "hindi": "मैं वीकेंड पर जिग्सॉ पज़ल जोड़ता हूँ।",
+      "transliteration": "Main weekend par JIGSAW PAZL jodta hoon.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-17T15:13:14.927019"
+    },
+    {
+      "english": "I practice Hindi by chatting online slowly.",
+      "hindi": "मैं ऑनलाइन धीरे-धीरे बात करके हिंदी का अभ्यास करता हूँ।",
+      "transliteration": "Main online dheere-dheere baat karke Hindi ka abhyas karta hoon.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-17T15:13:14.927019"
+    },
+    {
+      "english": "Start where you are, then adjust",
+      "hindi": "जहाँ हो, वहीं से शुरू करो, फिर सुधारो",
+      "transliteration": "jahaan HO, vahIN se SHURoo karo, phir sudhaaro",
+      "category": "Growth",
+      "generated_at": "2026-12-17T15:13:14.927019"
+    },
+    {
+      "english": "Practice today, not just plan",
+      "hindi": "आज अभ्यास करो, सिर्फ योजना नहीं",
+      "transliteration": "aaj abhyaas KARO, sirf yojana nahin",
+      "category": "Growth",
+      "generated_at": "2026-12-17T15:13:14.927019"
+    },
+    {
+      "english": "Your pace is still progress",
+      "hindi": "तुम्हारी रफ्तार भी प्रगति है",
+      "transliteration": "tumhaari RAFTAAR bhi pragati hai",
+      "category": "Growth",
+      "generated_at": "2026-12-17T15:13:14.927019"
+    },
+    {
+      "english": "Move one step despite fear",
+      "hindi": "डर के बावजूद एक कदम आगे बढ़ो",
+      "transliteration": "dar ke BAVjood ek KADAM aage badho",
+      "category": "Growth",
+      "generated_at": "2026-12-17T15:13:14.927019"
+    },
+    {
+      "english": "Learn in public, grow faster",
+      "hindi": "सार्वजनिक रूप से सीखो, जल्दी बढ़ोगे",
+      "transliteration": "saarvajanik roop se SEEKHO, jaldi badhoge",
+      "category": "Growth",
+      "generated_at": "2026-12-17T15:13:14.927019"
+    },
+    {
+      "english": "Ask for help, then apply",
+      "hindi": "मदद माँगो, फिर लागू करो",
+      "transliteration": "madad MAANGO, phir laagu karo",
+      "category": "Growth",
+      "generated_at": "2026-12-17T15:13:14.927019"
+    },
+    {
+      "english": "Track habits, not your worth",
+      "hindi": "अपनी क़ीमत नहीं, बस आदतें ट्रैक करो",
+      "transliteration": "apni KIMat nahin, bas aadatein track karo",
+      "category": "Growth",
+      "generated_at": "2026-12-17T15:13:14.927019"
+    },
+    {
+      "english": "Can I get a table, please?",
+      "hindi": "कृपया मुझे एक टेबल मिल जाएगी?",
+      "transliteration": "KRIPYA mujhe ek TABLE mil jaayegi?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-17T15:13:14.927019"
+    },
+    {
+      "english": "Do I need a reservation?",
+      "hindi": "क्या आरक्षण जरूरी है?",
+      "transliteration": "KYA aarakshan zaroori hai?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-17T15:13:14.927019"
+    },
+    {
+      "english": "How long is the wait time?",
+      "hindi": "इंतज़ार कितनी देर का होगा?",
+      "transliteration": "INTZAAR kitni DER ka hoga?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-17T15:13:14.927019"
+    },
+    {
+      "english": "Is the bread served hot?",
+      "hindi": "क्या रोटी और नान गरम मिलते हैं?",
+      "transliteration": "KYA roti aur naan garam milte hain?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-17T15:13:14.927019"
+    },
+    {
+      "english": "I’ll have it with the house drink.",
+      "hindi": "मैं इसे आपके घर के ड्रिंक के साथ लूंगा।",
+      "transliteration": "MAIN ise aapke ghar ke DRINK ke saath LOONGA.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-17T15:13:14.927019"
+    },
+    {
+      "english": "Do you have hot tea?",
+      "hindi": "क्या आपके पास गर्म चाय है?",
+      "transliteration": "KYA aapke paas GARm CHAAI hai?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-17T15:13:14.927019"
+    },
+    {
+      "english": "Can I order dessert now?",
+      "hindi": "क्या मैं अभी मिठाई ऑर्डर कर सकता हूँ?",
+      "transliteration": "KYA main abhi MITHAAI order kar sakta hoon?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-17T15:13:14.927019"
+    },
+    {
+      "english": "Home feels warm when we talk gently.",
+      "hindi": "जब हम धीरे से बात करते हैं तो घर गर्म लगता है।",
+      "transliteration": "Jab HUM dhIre se baat karte hain to ghar GARm lagta hai.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-17T15:13:14.927019"
+    },
+    {
+      "english": "I wake up, then hug you first.",
+      "hindi": "मैं उठता हूँ, फिर सबसे पहले तुम्हें गले लगाता हूँ।",
+      "transliteration": "Main UTHTA hoon, phir SABSE pehle tumhe gale lagaata hoon.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-17T15:13:14.927019"
+    },
+    {
+      "english": "Let’s do a family reset, right now.",
+      "hindi": "चलो अभी परिवार का रीसेट करते हैं।",
+      "transliteration": "Chalo ABHI parivaar ka REEset karte hain.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-17T15:13:14.927019"
+    },
+    {
+      "english": "The kids’ homework, we sit nearby.",
+      "hindi": "बच्चों का होमवर्क, हम पास बैठ जाते हैं।",
+      "transliteration": "BACchon ka HOMEwork, hum PAAS baith jaate hain.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-17T15:13:14.927019"
+    },
+    {
+      "english": "I keep a basket for shoes at entry.",
+      "hindi": "मैं घर के दरवाज़े पर जूतों के लिए एक टोकरी रखता हूँ।",
+      "transliteration": "Main ghar ke darvaaze par JUTON ke liye ek TOKRI rakhta hoon.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-17T15:13:14.927019"
+    },
+    {
+      "english": "Can you call me when you’re home?",
+      "hindi": "क्या तुम घर आ जाओ तो मुझे फोन कर दोगे?",
+      "transliteration": "Kya tum ghar aa jao to mujhe PHONE kar doge?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-17T15:13:14.927019"
+    },
+    {
+      "english": "We make room for guests without stress.",
+      "hindi": "हम मेहमानों के लिए बिना टेंशन जगह बना लेते हैं।",
+      "transliteration": "Hum MEHmaanon ke liye bina TENshan jagah bana lete hain.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-17T15:13:14.927019"
     }
   ],
-  "last_updated": "2026-12-16T19:04:57.792401"
+  "last_updated": "2026-12-17T15:13:14.927019"
 }
