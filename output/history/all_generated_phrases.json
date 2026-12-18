@@ -31719,7 +31719,399 @@
       "transliteration": "Hum MEHmaanon ke liye bina TENshan jagah bana lete hain.",
       "category": "Family & Home",
       "generated_at": "2026-12-17T15:13:14.927019"
+    },
+    {
+      "english": "Do you have any rooms for tonight?",
+      "hindi": "क्या आपके पास आज रात के लिए कोई कमरा है?",
+      "transliteration": "KYA aapke paas aaj raat ke liye koi kamra hai?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-18T15:08:13.346376"
+    },
+    {
+      "english": "I booked online, can I get help?",
+      "hindi": "मैंने ऑनलाइन बुकिंग की थी, क्या आप मदद करेंगे?",
+      "transliteration": "MAINNE ONLINE BOOKING ki thi, kya aap madad karenge?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-18T15:08:13.346376"
+    },
+    {
+      "english": "Can I pay by card here?",
+      "hindi": "क्या यहाँ कार्ड से भुगतान हो सकता है?",
+      "transliteration": "KYA yahan CARD se bhugtaan ho sakta hai?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-18T15:08:13.346376"
+    },
+    {
+      "english": "What’s your cancellation policy, please?",
+      "hindi": "कृपया आपकी कैंसलेशन पॉलिसी क्या है?",
+      "transliteration": "Kripya aapki CANCELATION POLICY kya hai?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-18T15:08:13.346376"
+    },
+    {
+      "english": "Is there a hotel map available?",
+      "hindi": "क्या यहाँ होटल का मैप मिलेगा?",
+      "transliteration": "KYA yahan hotel ka MAP milega?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-18T15:08:13.346376"
+    },
+    {
+      "english": "Where is reception, please?",
+      "hindi": "कृपया रिसेप्शन कहाँ है?",
+      "transliteration": "Kripya reception kahan hai?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-18T15:08:13.346376"
+    },
+    {
+      "english": "I need a quieter room, if possible.",
+      "hindi": "अगर हो सके तो मुझे एक शांत कमरा चाहिए।",
+      "transliteration": "AGAR ho sake to mujhe ek SHANT kamra chahiye.",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-18T15:08:13.346376"
+    },
+    {
+      "english": "Can you fix this in the system?",
+      "hindi": "क्या आप इसे सिस्टम में ठीक कर सकते हैं,",
+      "transliteration": "Kya aap ise SISTEM men theek kar sakte hain,",
+      "category": "Work & Office",
+      "generated_at": "2026-12-18T15:08:13.346376"
+    },
+    {
+      "english": "I’ll check the inbox, then reply.",
+      "hindi": "मैं पहले इनबॉक्स देख लूँगा, फिर जवाब दूँगा।",
+      "transliteration": "Main pehle INBOX dekh loon ga, phir jawab doonga.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-18T15:08:13.346376"
+    },
+    {
+      "english": "Could you update the status for me?",
+      "hindi": "क्या आप मेरे लिए स्टेटस अपडेट कर देंगे,",
+      "transliteration": "Kya aap mere liye STATUS UPDATE kar denge,",
+      "category": "Work & Office",
+      "generated_at": "2026-12-18T15:08:13.346376"
+    },
+    {
+      "english": "Please resend it to the right list.",
+      "hindi": "कृपया इसे सही लिस्ट पर फिर से भेज दें,",
+      "transliteration": "Kripya ise sahi LIST par phir se bhej den,",
+      "category": "Work & Office",
+      "generated_at": "2026-12-18T15:08:13.346376"
+    },
+    {
+      "english": "I need this ready before the standup.",
+      "hindi": "मुझे यह स्टैंडअप से पहले तैयार चाहिए।",
+      "transliteration": "Mujhe yeh STANDUP se pehle taiyar chahiye.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-18T15:08:13.346376"
+    },
+    {
+      "english": "Where should I upload the files?",
+      "hindi": "मैं फाइलें कहाँ अपलोड करूँ,",
+      "transliteration": "Main files kahan UPLOAD karun,",
+      "category": "Work & Office",
+      "generated_at": "2026-12-18T15:08:13.346376"
+    },
+    {
+      "english": "Let’s lock the plan for tomorrow.",
+      "hindi": "चलो कल के लिए प्लान फाइनल कर दें।",
+      "transliteration": "Chalo kal ke liye PLAN FINAL kar dein.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-18T15:08:13.346376"
+    },
+    {
+      "english": "Celebrate tiny wins, honestly.",
+      "hindi": "छोट-छोट जीत का जश्न मनाओ, सच में।",
+      "transliteration": "chhot-chhot jeet ka jashn manao, sach mein.",
+      "category": "Success",
+      "generated_at": "2026-12-18T15:08:13.346376"
+    },
+    {
+      "english": "You earn trust through steady work.",
+      "hindi": "हर दिन की मेहनत से भरोसा बनता है।",
+      "transliteration": "har din ki mehnat se bharosa banta hai.",
+      "category": "Success",
+      "generated_at": "2026-12-18T15:08:13.346376"
+    },
+    {
+      "english": "Make obstacles smaller with action.",
+      "hindi": "रुकावटें काम से छोटी हो जाती हैं।",
+      "transliteration": "rukavṭeṅ kaam se chhoti ho jaati hain.",
+      "category": "Success",
+      "generated_at": "2026-12-18T15:08:13.346376"
+    },
+    {
+      "english": "One win today beats perfect plans.",
+      "hindi": "आज की एक जीत, परफेक्ट प्लान से बेहतर है।",
+      "transliteration": "aaj ki ek jeet, perfect plaan se behtar hai.",
+      "category": "Success",
+      "generated_at": "2026-12-18T15:08:13.346376"
+    },
+    {
+      "english": "Protect your energy, not just time.",
+      "hindi": "सिर्फ समय नहीं, अपनी ऊर्जा भी बचाओ।",
+      "transliteration": "sirf samay nahin, apni urja bhi bachao.",
+      "category": "Success",
+      "generated_at": "2026-12-18T15:08:13.346376"
+    },
+    {
+      "english": "Say it clearly, then do it.",
+      "hindi": "पहले साफ कहो, फिर कर दिखाओ।",
+      "transliteration": "pehle saaf kaho, phir kar dikhाओ.",
+      "category": "Success",
+      "generated_at": "2026-12-18T15:08:13.346376"
+    },
+    {
+      "english": "Follow the habit, not the mood.",
+      "hindi": "मूड नहीं, आदत चलाओ।",
+      "transliteration": "mood nahin, aadat chalao.",
+      "category": "Success",
+      "generated_at": "2026-12-18T15:08:13.346376"
+    },
+    {
+      "english": "Thank you for listening to my worries.",
+      "hindi": "मेरी चिंताओं को सुनने के लिए धन्यवाद।",
+      "transliteration": "MERI CHINTAON ko SUNNE ke LIYE DHANYAVAAD.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-18T15:08:13.346376"
+    },
+    {
+      "english": "I appreciate your kindness, especially today.",
+      "hindi": "आज खासकर, आपकी दयालुता की मैं कद्र करता",
+      "transliteration": "AAJ KHAS KAR, AAPKI DAYAALUTA ki MAIN KADAR KARTA/KARTI HOON.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-18T15:08:13.346376"
+    },
+    {
+      "english": "Thanks for cheering me up so quickly.",
+      "hindi": "इतनी जल्दी मुझे खुश करने के लिए धन्यवाद।",
+      "transliteration": "ITNI JALDI mujhe KHUSH karne ke LIYE DHANYAVAAD.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-18T15:08:13.346376"
+    },
+    {
+      "english": "I’m grateful you stayed on my side.",
+      "hindi": "मैं आभारी हूँ कि आप मेरे साथ रहे।",
+      "transliteration": "MAIN AABHAARI HOON ki AAP mere SAATH rahe.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-18T15:08:13.346376"
+    },
+    {
+      "english": "Your help felt like a real relief.",
+      "hindi": "आपकी मदद सच में राहत जैसी लगी।",
+      "transliteration": "AAPKI MADAD sach mein RAAHAT jaise LAGI.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-18T15:08:13.346376"
+    },
+    {
+      "english": "Thank you for your thoughtful check-in.",
+      "hindi": "आपका सोच-समझकर किया गया हालचाल पूछना, धन्यवाद।",
+      "transliteration": "AAPKA SOCH-SAMAJKAR Kiya gaya HAALCHAAL POOCHNA, DHANYAVAAD.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-18T15:08:13.346376"
+    },
+    {
+      "english": "I truly value your steady support.",
+      "hindi": "मैं आपकी निरंतर मदद को सच में महत्व देता",
+      "transliteration": "MAIN aapki NIRANTAR MADAD ko sach mein MAHATV deta/DETI HOON.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-18T15:08:13.346376"
+    },
+    {
+      "english": "You are not bothering me at all.",
+      "hindi": "तुम बिल्कुल भी परेशान नहीं कर रहे हो।",
+      "transliteration": "Tum bilkul bhi PARESHĀN nahin kar rahe ho.",
+      "category": "Kindness",
+      "generated_at": "2026-12-18T15:08:13.346376"
+    },
+    {
+      "english": "I appreciate your patience right now.",
+      "hindi": "इस समय तुम्हारी धैर्य की मैं कद्र करता",
+      "transliteration": "Is samay tumhārī DHAIRYA kī main KADR kartā/kartī hūn.",
+      "category": "Kindness",
+      "generated_at": "2026-12-18T15:08:13.346376"
+    },
+    {
+      "english": "Please, take your time.",
+      "hindi": "कृपया अपना समय ले लो।",
+      "transliteration": "Kṙpiyā apnā SAMAY le lo.",
+      "category": "Kindness",
+      "generated_at": "2026-12-18T15:08:13.346376"
+    },
+    {
+      "english": "That empathy helps more than you think.",
+      "hindi": "तुम्हारी समझदारी, तुम्हें पता नहीं है, बहुत मदद करती है।",
+      "transliteration": "Tumhārī samajhdārī, tumhēn patā nahin hai, bahut madad kartī hai.",
+      "category": "Kindness",
+      "generated_at": "2026-12-18T15:08:13.346376"
+    },
+    {
+      "english": "I won’t rush you, promise.",
+      "hindi": "मैं तुम्हें जल्दी नहीं कराऊँगा",
+      "transliteration": "Main tumhēn jaldi nahin karāū̃gā/karāū̃gī, VAAdā hai.",
+      "category": "Kindness",
+      "generated_at": "2026-12-18T15:08:13.346376"
+    },
+    {
+      "english": "Can I offer a kind word?",
+      "hindi": "क्या मैं तुम्हें एक अच्छी बात कहूँ?",
+      "transliteration": "Kyā main tumhēn ek ACHCHHĪ bāt kahū̃?",
+      "category": "Kindness",
+      "generated_at": "2026-12-18T15:08:13.346376"
+    },
+    {
+      "english": "Even small kindness counts.",
+      "hindi": "छोटी दया भी मायने रखती है।",
+      "transliteration": "Chhotī DAYA bhī māyne rakhtī hai.",
+      "category": "Kindness",
+      "generated_at": "2026-12-18T15:08:13.346376"
+    },
+    {
+      "english": "I don’t quit, I recalibrate",
+      "hindi": "मैं हार नहीं मानता, मैं अपने तरीके बदलता हूँ",
+      "transliteration": "Main haar nahin maanta, main apne tareeke badalta hoon",
+      "category": "Perseverance",
+      "generated_at": "2026-12-18T15:08:13.346376"
+    },
+    {
+      "english": "I keep my goal in focus",
+      "hindi": "मैं अपना लक्ष्य फोकस में रखता हूँ",
+      "transliteration": "Main apna laXya focus mein rakhta hoon",
+      "category": "Perseverance",
+      "generated_at": "2026-12-18T15:08:13.346376"
+    },
+    {
+      "english": "I take the hard route anyway",
+      "hindi": "मैं मुश्किल रास्ता भी चुनता हूँ",
+      "transliteration": "Main mushkil raasta bhi chunta hoon",
+      "category": "Perseverance",
+      "generated_at": "2026-12-18T15:08:13.346376"
+    },
+    {
+      "english": "Some days are for practice",
+      "hindi": "कुछ दिन बस अभ्यास के लिए होते हैं",
+      "transliteration": "Kuchh din bas abhyaas ke liye hote hain",
+      "category": "Perseverance",
+      "generated_at": "2026-12-18T15:08:13.346376"
+    },
+    {
+      "english": "I do it, even when it’s boring",
+      "hindi": "मैं ये करता हूँ, भले ही मन न लगे",
+      "transliteration": "Main ye karta hoon, bhale hi man na lage",
+      "category": "Perseverance",
+      "generated_at": "2026-12-18T15:08:13.346376"
+    },
+    {
+      "english": "Progress beats perfection today",
+      "hindi": "आज पूरी तरह परफेक्ट से ज्यादा प्रगति ज़रूरी है",
+      "transliteration": "Aaj poori tarah perfect se zyada pragati zaroori hai",
+      "category": "Perseverance",
+      "generated_at": "2026-12-18T15:08:13.346376"
+    },
+    {
+      "english": "I answer, then I take action",
+      "hindi": "पहले मैं जवाब देता हूँ, फिर कदम उठाता हूँ",
+      "transliteration": "Pehle main jawaab deta hoon, phir qadam uthaata hoon",
+      "category": "Perseverance",
+      "generated_at": "2026-12-18T15:08:13.346376"
+    },
+    {
+      "english": "I can be imperfect and still lead.",
+      "hindi": "मैं अपूर्ण होते हुए भी नेतृत्व कर सकता",
+      "transliteration": "Main APHOORn hote hue bhi NAYETW aa kar sakta/ sakti hoon",
+      "category": "Confidence",
+      "generated_at": "2026-12-18T15:08:13.346376"
+    },
+    {
+      "english": "I deserve chances, not perfect conditions.",
+      "hindi": "मुझे मौके मिलने चाहिए, परफेक्ट शर्तें नहीं।",
+      "transliteration": "Mujhe MOKE milne chahiye, PERFECT SHARTEN nahin",
+      "category": "Confidence",
+      "generated_at": "2026-12-18T15:08:13.346376"
+    },
+    {
+      "english": "I won’t shrink when I feel unsure.",
+      "hindi": "जब असमंजस होता है, मैं खुद को सिकोड़ूँगा",
+      "transliteration": "Jab ASMAnjas hota hai, main khud ko SIKOONGA/ SI K OONGI nahin",
+      "category": "Confidence",
+      "generated_at": "2026-12-18T15:08:13.346376"
+    },
+    {
+      "english": "I can pause, then choose my next move.",
+      "hindi": "मैं रुक सकता",
+      "transliteration": "Main RUK sakta/ sakti hoon, phir agla KADAM chunta/ chunti hoon",
+      "category": "Confidence",
+      "generated_at": "2026-12-18T15:08:13.346376"
+    },
+    {
+      "english": "My confidence grows with practice.",
+      "hindi": "मेरे अंदर आत्मविश्वास अभ्यास से बढ़ता है।",
+      "transliteration": "Mere andar AATMVISHWAS abhyas se badhta hai",
+      "category": "Confidence",
+      "generated_at": "2026-12-18T15:08:13.346376"
+    },
+    {
+      "english": "I speak with kindness and certainty.",
+      "hindi": "मैं सुकून और यकीन के साथ बोलता",
+      "transliteration": "Main sukoon aur YAKEEn ke saath bolta/ bolti hoon",
+      "category": "Confidence",
+      "generated_at": "2026-12-18T15:08:13.346376"
+    },
+    {
+      "english": "I trust the process, even today.",
+      "hindi": "मैं प्रक्रिया पर भरोसा करता",
+      "transliteration": "Main PRakriya par bharosa karta/ karti hoon, aaj bhi",
+      "category": "Confidence",
+      "generated_at": "2026-12-18T15:08:13.346376"
+    },
+    {
+      "english": "Do you have a vegan breakfast sandwich?",
+      "hindi": "क्या आपके पास वेगन ब्रेकफास्ट सैंडविच है?",
+      "transliteration": "Kya aapke paas vegan breakfast sandwich hai?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-18T15:08:13.346376"
+    },
+    {
+      "english": "Can I get a hot chocolate too?",
+      "hindi": "क्या मैं एक गरम हॉट चॉकलेट भी ले सकता हूँ?",
+      "transliteration": "Kya main ek garam hot chocolate bhi le sakta hoon?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-18T15:08:13.346376"
+    },
+    {
+      "english": "How fresh are your muffins this morning?",
+      "hindi": "आज सुबह आपके मफिन कितने ताज़ा हैं?",
+      "transliteration": "Aaj subah aapke muffins kitne taaza hain?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-18T15:08:13.346376"
+    },
+    {
+      "english": "Do you sell bottled cold brew here?",
+      "hindi": "क्या यहाँ बोतलबंद कोल्ड ब्रू मिलता है?",
+      "transliteration": "Kya yahan bottलबंद cold brew milta hai?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-18T15:08:13.346376"
+    },
+    {
+      "english": "I need a quick cinnamon bun, please.",
+      "hindi": "मुझे जल्दी एक दालचीनी वाला बन चाहिए, कृपया।",
+      "transliteration": "Mujhe jaldi ek dalchini wala bun chahiye, kripya.",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-18T15:08:13.346376"
+    },
+    {
+      "english": "Is there a sugar-free latte option?",
+      "hindi": "क्या शुगर-फ्री लट्टे का विकल्प है?",
+      "transliteration": "Kya sugar-free latte ka vikalp hai?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-18T15:08:13.346376"
+    },
+    {
+      "english": "Can I try your lemon tart today?",
+      "hindi": "क्या मैं आज आपका लेमन टार्ट चख सकता हूँ?",
+      "transliteration": "Kya main aaj aapka lemon tart chak sakta hoon?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-18T15:08:13.346376"
     }
   ],
-  "last_updated": "2026-12-17T15:13:14.927019"
+  "last_updated": "2026-12-18T15:08:13.346376"
 }
