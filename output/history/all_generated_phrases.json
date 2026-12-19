@@ -32503,7 +32503,399 @@
       "transliteration": "Jab jalan hoti hai, main USI pal mein rehta hoon.",
       "category": "Strength",
       "generated_at": "2026-12-18T22:51:55.505140"
+    },
+    {
+      "english": "Stay with me, I need you",
+      "hindi": "मेरे पास रहो, मुझे तुम्हारी जरूरत है",
+      "transliteration": "mere PAAS raho, mujhe tumhAri ZARoorat hai",
+      "category": "Love",
+      "generated_at": "2026-12-19T14:19:37.443926"
+    },
+    {
+      "english": "I fall for you, again and again",
+      "hindi": "मैं फिर-फिर तुम पर ही फिदा होता हूँ",
+      "transliteration": "main phir-PHiR tum par hi FIDA hota hoon",
+      "category": "Love",
+      "generated_at": "2026-12-19T14:19:37.443926"
+    },
+    {
+      "english": "I want to hear your story",
+      "hindi": "मैं तुम्हारी बात सुनना चाहता हूँ",
+      "transliteration": "main tumhAri BAAT sunna chAHTA hoon",
+      "category": "Love",
+      "generated_at": "2026-12-19T14:19:37.443926"
+    },
+    {
+      "english": "Let me be your favorite place",
+      "hindi": "मैं तुम्हारी सबसे प्यारी जगह बन जाऊँ",
+      "transliteration": "main tumhAri sabase pyaAri JAGAH ban jaaoon",
+      "category": "Love",
+      "generated_at": "2026-12-19T14:19:37.443926"
+    },
+    {
+      "english": "Your eyes say more than words",
+      "hindi": "तुम्हारी आँखें, शब्दों से ज़्यादा बोलती हैं",
+      "transliteration": "tumhAri AANKHEN, shabdon se zyaadA bolti hain",
+      "category": "Love",
+      "generated_at": "2026-12-19T14:19:37.443926"
+    },
+    {
+      "english": "I choose you when I’m overwhelmed",
+      "hindi": "जब मेरा मन भर जाता है, मैं तुम्हें ही चुनता हूँ",
+      "transliteration": "jab mera man bhar jAtA hai, main tumhEN hi CHUNta hoon",
+      "category": "Love",
+      "generated_at": "2026-12-19T14:19:37.443926"
+    },
+    {
+      "english": "I’ll learn your moods, softly",
+      "hindi": "मैं तुम्हारे मूड समझूँगा, धीरे-धीरे",
+      "transliteration": "main tumhAre MOOD samjhoongA, dhIre-dhIre",
+      "category": "Love",
+      "generated_at": "2026-12-19T14:19:37.443926"
+    },
+    {
+      "english": "Can I kiss you, just a little?",
+      "hindi": "क्या मैं तुम्हें चूमूं, बस थोड़ा सा?",
+      "transliteration": "Kya main tumhe chumoon, bas THODA sa?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-19T14:19:37.443926"
+    },
+    {
+      "english": "Let’s flirt properly, no overthinking.",
+      "hindi": "चलो ठीक से फ्लर्ट करें, ज्यादा सोचते नहीं।",
+      "transliteration": "Chalo theek se flirt karein, zyada SOCHTE nahin.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-19T14:19:37.443926"
+    },
+    {
+      "english": "I want a real date with you.",
+      "hindi": "मैं तुम्हारे साथ एक असली डेट चाहती हूं।",
+      "transliteration": "Main tumhare saath ek ASLI date chahti hoon.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-19T14:19:37.443926"
+    },
+    {
+      "english": "What’s your love language in Hindi?",
+      "hindi": "तुम्हारी love language क्या है?",
+      "transliteration": "Tumhari love language kya hai?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-19T14:19:37.443926"
+    },
+    {
+      "english": "Come closer, I miss your warmth.",
+      "hindi": "पास आओ, मुझे तुम्हारी गर्माहट याद आती है।",
+      "transliteration": "Paas aao, mujhe tumhari garmahat YAAD aati hai.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-19T14:19:37.443926"
+    },
+    {
+      "english": "Tell me what you want tonight.",
+      "hindi": "आज रात तुम क्या चाहते हो, बताओ।",
+      "transliteration": "Aaj raat tum kya chahte ho, BAATAO.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-19T14:19:37.443926"
+    },
+    {
+      "english": "I’m smiling, even before you speak.",
+      "hindi": "तुम बोलने से पहले ही मैं मुस्कुरा रही हूं।",
+      "transliteration": "Tum bolne se pehle hi main MUSKURA rahi hoon.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-19T14:19:37.443926"
+    },
+    {
+      "english": "Is my flight on time?",
+      "hindi": "क्या मेरी उड़ान समय पर है?",
+      "transliteration": "KYA meri UDAAN SAMAY par hai",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-19T14:19:37.443926"
+    },
+    {
+      "english": "Where is the check-in desk?",
+      "hindi": "चेक-इन काउंटर कहाँ है?",
+      "transliteration": "CHECK-in COUNTER kahan hai",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-19T14:19:37.443926"
+    },
+    {
+      "english": "I need to change seats.",
+      "hindi": "मुझे सीट बदलनी है।",
+      "transliteration": "Mujhe SEAT badalni hai",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-19T14:19:37.443926"
+    },
+    {
+      "english": "Can I rebook my ticket here?",
+      "hindi": "क्या मैं यहाँ अपना टिकट रीबुक कर सकता हूँ?",
+      "transliteration": "KYA main yahan apna TIKET REBOOK kar sakta hun",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-19T14:19:37.443926"
+    },
+    {
+      "english": "Do you have a transit desk?",
+      "hindi": "क्या ट्रांजिट के लिए कोई काउंटर है?",
+      "transliteration": "KYA TRANZIT ke liye koi COUNTER hai",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-19T14:19:37.443926"
+    },
+    {
+      "english": "Where do I get help rebooking?",
+      "hindi": "रीबुकिंग के लिए मदद कहाँ मिलेगी?",
+      "transliteration": "REBOOKing ke liye MADAD kahan milegi",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-19T14:19:37.443926"
+    },
+    {
+      "english": "How early should I arrive?",
+      "hindi": "मुझे कितनी जल्दी पहुँचने की जरूरत है?",
+      "transliteration": "Mujhe KITNI jaldi pahunchne ki zarurat hai",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-19T14:19:37.443926"
+    },
+    {
+      "english": "I send love, then let go.",
+      "hindi": "मैं प्यार भेजता",
+      "transliteration": "Main pyaar bhejta/ bhejti hoon, phir chhod deta/ deti hoon.",
+      "category": "Happiness",
+      "generated_at": "2026-12-19T14:19:37.443926"
+    },
+    {
+      "english": "I make space for laughter today.",
+      "hindi": "मैं आज हँसी के लिए जगह बनाता",
+      "transliteration": "Main aaj hansi ke liye jagah banata/ banati hoon.",
+      "category": "Happiness",
+      "generated_at": "2026-12-19T14:19:37.443926"
+    },
+    {
+      "english": "I keep my promises, small ones.",
+      "hindi": "मैं अपने छोटे वादे निभाता",
+      "transliteration": "Main apne chhote vaade nibhata/ nibhati hoon.",
+      "category": "Happiness",
+      "generated_at": "2026-12-19T14:19:37.443926"
+    },
+    {
+      "english": "I notice my shoulders unclench.",
+      "hindi": "मैं देखता",
+      "transliteration": "Main dekhta/ dekhti hoon, mere kandhe dheele ho rahe hain.",
+      "category": "Happiness",
+      "generated_at": "2026-12-19T14:19:37.443926"
+    },
+    {
+      "english": "Warm light in, heavy thoughts out.",
+      "hindi": "गर्म रोशनी भीतर, भारी विचार बाहर।",
+      "transliteration": "Garm roshni bheetar, bhaari vichaar baahar.",
+      "category": "Happiness",
+      "generated_at": "2026-12-19T14:19:37.443926"
+    },
+    {
+      "english": "I choose one task, then breathe.",
+      "hindi": "मैं एक काम चुनता",
+      "transliteration": "Main ek kaam chunta/ chunti hoon, phir saans leta/ leti hoon.",
+      "category": "Happiness",
+      "generated_at": "2026-12-19T14:19:37.443926"
+    },
+    {
+      "english": "I write it down, and feel lighter.",
+      "hindi": "मैं उसे लिख देता",
+      "transliteration": "Main use likh deta/ deti hoon, aur halka mehsoos karta/ karti hoon.",
+      "category": "Happiness",
+      "generated_at": "2026-12-19T14:19:37.443926"
+    },
+    {
+      "english": "I’ll move, even if it’s messy.",
+      "hindi": "मैं आगे बढ़ूँगा, भले ही सब गड़बड़ हो।",
+      "transliteration": "Main aage badhunga, bhale hi sab gadbadi ho.",
+      "category": "Courage",
+      "generated_at": "2026-12-19T14:19:37.443926"
+    },
+    {
+      "english": "I can say no, firmly, kindly.",
+      "hindi": "मैं ना कह सकता हूँ, नरमी से पर पक्का।",
+      "transliteration": "Main na keh sakta hoon, narami se par pakka.",
+      "category": "Courage",
+      "generated_at": "2026-12-19T14:19:37.443926"
+    },
+    {
+      "english": "I’m allowed to take up space.",
+      "hindi": "मुझे जगह लेने का हक है।",
+      "transliteration": "Mujhe jagah lene ka haq hai.",
+      "category": "Courage",
+      "generated_at": "2026-12-19T14:19:37.443926"
+    },
+    {
+      "english": "I’ll start small, then build.",
+      "hindi": "मैं छोटा शुरू करूँगा, फिर बढ़ाऊँगा।",
+      "transliteration": "Main chhota shuru karunga, phir badhaunga.",
+      "category": "Courage",
+      "generated_at": "2026-12-19T14:19:37.443926"
+    },
+    {
+      "english": "I’ll be honest, even with fear.",
+      "hindi": "मैं सच्चाई बोलूँगा, डर के साथ भी।",
+      "transliteration": "Main sachchai bolunga, dar ke saath bhi.",
+      "category": "Courage",
+      "generated_at": "2026-12-19T14:19:37.443926"
+    },
+    {
+      "english": "I’m not quitting, I’m recalibrating.",
+      "hindi": "मैं हार नहीं मान रहा, मैं बस दोबारा सेट कर रहा हूँ।",
+      "transliteration": "Main haar nahi maan raha, main bas dobaara set kar raha hoon.",
+      "category": "Courage",
+      "generated_at": "2026-12-19T14:19:37.443926"
+    },
+    {
+      "english": "I’ll ask for clarity, not perfection.",
+      "hindi": "मैं परफेक्ट नहीं, बस स्पष्टता माँगूँगा।",
+      "transliteration": "Main perfect nahi, bas spashtata maangoonga.",
+      "category": "Courage",
+      "generated_at": "2026-12-19T14:19:37.443926"
+    },
+    {
+      "english": "Sorry, I missed you earlier.",
+      "hindi": "माफ़ कीजिए, मैं पहले आपको मिस कर गया।",
+      "transliteration": "Maaf Kijiye, main pehle aapko MIS kar gaya.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-19T14:19:37.443926"
+    },
+    {
+      "english": "I need to reach you quickly.",
+      "hindi": "मुझे आपसे जल्दी बात करनी है।",
+      "transliteration": "Mujhe aapse jaldi BAAT karni hai.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-19T14:19:37.443926"
+    },
+    {
+      "english": "Can I call you back now?",
+      "hindi": "क्या मैं अभी आपको वापस कॉल कर सकता हूँ?",
+      "transliteration": "Kya main ABHI aapko vaapas CALL kar sakta hoon?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-19T14:19:37.443926"
+    },
+    {
+      "english": "Thanks, I got your voice message.",
+      "hindi": "धन्यवाद, मुझे आपका वॉइस मैसेज मिल गया।",
+      "transliteration": "Dhanyavaad, mujhe aapka VOICE message mil gaya.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-19T14:19:37.443926"
+    },
+    {
+      "english": "Please text me a quick reply.",
+      "hindi": "कृपया मुझे बस जल्दी सा जवाब टेक्स्ट कर दें।",
+      "transliteration": "Kripya mujhe bas jaldi SA jawaab TEXT kar dein.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-19T14:19:37.443926"
+    },
+    {
+      "english": "I called, but it went to voicemail.",
+      "hindi": "मैंने कॉल किया, लेकिन वो वॉइसमेल पर चला गया।",
+      "transliteration": "Maine CALL kiya, lekin vo VOICEMAIL par chala gaya.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-19T14:19:37.443926"
+    },
+    {
+      "english": "Are you free to talk right now?",
+      "hindi": "क्या आप अभी बात करने के लिए फ्री हैं?",
+      "transliteration": "Kya aap ABHI baat karne ke liye FREE hain?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-19T14:19:37.443926"
+    },
+    {
+      "english": "You make a good case, though.",
+      "hindi": "Aapki baat achchi lagti hai, phir bhi.",
+      "transliteration": "Aapki baat ACHCHI lagti hai, phir bhi.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-19T14:19:37.443926"
+    },
+    {
+      "english": "I’m not convinced yet, but listening.",
+      "hindi": "Main abhi convinced nahin hoon, par sun raha hoon.",
+      "transliteration": "Main ABHI convinced nahin HOON, par sun RAHA hoon.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-19T14:19:37.443926"
+    },
+    {
+      "english": "That’s fair, but I still disagree.",
+      "hindi": "Woh theek hai, par main ab bhi asahmat hoon.",
+      "transliteration": "Woh THEEK hai, par main AB bhi asahmat HOON.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-19T14:19:37.443926"
+    },
+    {
+      "english": "I agree, and I’ll back that.",
+      "hindi": "Main sahmat hoon, aur main uska samarthan karta hoon.",
+      "transliteration": "Main SAHMAT hoon, aur main USka samarthan karta HOON.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-19T14:19:37.443926"
+    },
+    {
+      "english": "Okay, I can live with that.",
+      "hindi": "Theek hai, main iske saath chal sakta hoon.",
+      "transliteration": "THEEK hai, main ISke saath chal SAKTA hoon.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-19T14:19:37.443926"
+    },
+    {
+      "english": "I mostly agree, but one part troubles me.",
+      "hindi": "Main zyada tar sahmat hoon, lekin ek baat mujhe chubhti hai.",
+      "transliteration": "Main ZYAADA tar SAHMAT hoon, lekin ek BAAT mujhe chubhti hai.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-19T14:19:37.443926"
+    },
+    {
+      "english": "I’m with you on the spirit.",
+      "hindi": "Main aapke intent ke saath hoon.",
+      "transliteration": "Main aapke INTENT ke saath HOON.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-19T14:19:37.443926"
+    },
+    {
+      "english": "I need to see a doctor, please.",
+      "hindi": "मुझे डॉक्टर को दिखाना है, कृपया।",
+      "transliteration": "Mujhe DOCTOR ko dikhana hai, KRIPYA.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-19T14:19:37.443926"
+    },
+    {
+      "english": "Do I need an appointment first?",
+      "hindi": "क्या पहले अपॉइंटमेंट लेना ज़रूरी है?",
+      "transliteration": "Kya pehle APPOINTMENT lena zaroori hai?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-19T14:19:37.443926"
+    },
+    {
+      "english": "I have severe headache since morning.",
+      "hindi": "मेरे सिर में तेज़ दर्द हो रहा है, सुबह से।",
+      "transliteration": "Mere sir me TEZ dard ho raha hai, subah se.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-19T14:19:37.443926"
+    },
+    {
+      "english": "Can you help with dosage timing?",
+      "hindi": "क्या आप दवा का समय और डोज़ बता देंगे?",
+      "transliteration": "Kya aap DAVA ka SAMAY aur dose bata denge?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-19T14:19:37.443926"
+    },
+    {
+      "english": "Is this medicine safe for breastfeeding?",
+      "hindi": "क्या यह दवा स्तनपान कराने वाली महिला के लिए सुरक्षित है?",
+      "transliteration": "Kya yeh DAVA stanyapan karane wali MAHILA ke liye SURAKSHIT hai?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-19T14:19:37.443926"
+    },
+    {
+      "english": "I need cough syrup without sugar.",
+      "hindi": "मुझे बिना शक्कर की कफ सिरप चाहिए।",
+      "transliteration": "Mujhe BINA SHAKKAR ki KAF sirup chahiye.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-19T14:19:37.443926"
+    },
+    {
+      "english": "What side effects should I watch for?",
+      "hindi": "इस दवा के कौन से साइड इफेक्ट्स देखना चाहिए?",
+      "transliteration": "Is DAVA ke kaun se SIDE EFFECTS dekhna chahiye?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-19T14:19:37.443926"
     }
   ],
-  "last_updated": "2026-12-18T22:51:55.505140"
+  "last_updated": "2026-12-19T14:19:37.443926"
 }
