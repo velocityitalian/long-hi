@@ -32895,7 +32895,399 @@
       "transliteration": "Is DAVA ke kaun se SIDE EFFECTS dekhna chahiye?",
       "category": "Doctor & Pharmacy",
       "generated_at": "2026-12-19T14:19:37.443926"
+    },
+    {
+      "english": "We make laddus for neighbor visits.",
+      "hindi": "हम पड़ोसियों के आने पर लड्डू बनाते हैं।",
+      "transliteration": "hum padosiyon ke aane par LADDU banate hain",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-20T14:39:52.986463"
+    },
+    {
+      "english": "At temples, we offer flowers silently.",
+      "hindi": "मंदिर में हम फूल चुपचाप चढ़ाते हैं।",
+      "transliteration": "mandir mein hum phool chupchaap chadhate hain",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-20T14:39:52.986463"
+    },
+    {
+      "english": "During bhajan nights, we sing together.",
+      "hindi": "भजन रातों में हम साथ मिलकर गाते हैं।",
+      "transliteration": "bhajan raaton mein hum saath milkar GAATE hain",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-20T14:39:52.986463"
+    },
+    {
+      "english": "We tie a rakhi with heartfelt blessings.",
+      "hindi": "हम रक्षाबंधन पर राखी दिल से बाँधते हैं।",
+      "transliteration": "hum rakshaBandhan par RAKHI dil se baandhte hain",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-20T14:39:52.986463"
+    },
+    {
+      "english": "On Mondays, we visit Hanumanji.",
+      "hindi": "सोमवार को हम हनुमानजी के दर्शन करने जाते हैं।",
+      "transliteration": "somvaar ko hum hanumaanji ke darshan karne jaate hain",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-20T14:39:52.986463"
+    },
+    {
+      "english": "We keep a simple water pot outside.",
+      "hindi": "हम बाहर एक छोटा सा पानी का घड़ा रखते हैं।",
+      "transliteration": "hum baahar ek chhota sa paani ka GHADA rakhte hain",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-20T14:39:52.986463"
+    },
+    {
+      "english": "Before festivals, we decorate the corridor.",
+      "hindi": "त्योहार से पहले हम आंगन की सजावट करते हैं।",
+      "transliteration": "tyohaar se pehle hum AANGAN ki sajavat karte hain",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-20T14:39:52.986463"
+    },
+    {
+      "english": "I wash my face gently, then smile.",
+      "hindi": "मैं अपना चेहरा धीरे से धोता हूँ, फिर मुस्कुराता हूँ।",
+      "transliteration": "Main apna chehra dheere se dhota hoon, phir MUSKURATA hoon.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-20T14:39:52.986463"
+    },
+    {
+      "english": "I make my bed, no excuses.",
+      "hindi": "मैं अपना बिस्तर साफ करता हूँ, बहाने नहीं।",
+      "transliteration": "Main apna bistar saaf karta hoon, BAHANE nahin.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-20T14:39:52.986463"
+    },
+    {
+      "english": "I sip water and check the time.",
+      "hindi": "मैं पानी की चुस्की लेता हूँ और समय देखता हूँ।",
+      "transliteration": "Main paani ki CHUSKI leta hoon aur SAMAY dekhta hoon.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-20T14:39:52.986463"
+    },
+    {
+      "english": "I take a warm shower to wake up.",
+      "hindi": "मैं सुबह उठने के लिए गरम शॉवर लेता हूँ।",
+      "transliteration": "Main subah uthne ke liye GARAM SHOWER leta hoon.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-20T14:39:52.986463"
+    },
+    {
+      "english": "I listen to one calm song.",
+      "hindi": "मैं एक शांत गाना सुनता हूँ।",
+      "transliteration": "Main ek shaant GAANA sunta hoon.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-20T14:39:52.986463"
+    },
+    {
+      "english": "I say good morning to everyone.",
+      "hindi": "मैं सबको सुप्रभात कहता हूँ।",
+      "transliteration": "Main sabko SUPRABHAAT kehta hoon.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-20T14:39:52.986463"
+    },
+    {
+      "english": "I pack lunch before I forget.",
+      "hindi": "मैं याद रहने के पहले अपना लंच पैक कर लेता हूँ।",
+      "transliteration": "Main yaad rehne ke pehle apna LUNCH pack kar leta hoon.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-20T14:39:52.986463"
+    },
+    {
+      "english": "I need a short warm-up",
+      "hindi": "मुझे थोड़ा सा वार्म-अप चाहिए",
+      "transliteration": "MUJHE thodā sā VARM-AP CHAHIYE",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-20T14:39:52.986463"
+    },
+    {
+      "english": "Can we stretch calves a bit?",
+      "hindi": "क्या हम थोड़ी देर पिंडलियाँ स्ट्रेच करें",
+      "transliteration": "KYA ham thodī der PINdliyā̃ STRETCH karẽ",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-20T14:39:52.986463"
+    },
+    {
+      "english": "I’m feeling out of breath again",
+      "hindi": "मुझे फिर से सांस फूल रही है",
+      "transliteration": "MUJHE phir se SĀ̃S PHOOL rahī HAI",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-20T14:39:52.986463"
+    },
+    {
+      "english": "What’s my target heart rate?",
+      "hindi": "मेरा टार्गेट हार्ट रेट क्या है",
+      "transliteration": "MERA TARGET HAART RATE kyā HAI",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-20T14:39:52.986463"
+    },
+    {
+      "english": "Let’s slow down and reset",
+      "hindi": "चलो थोड़ा धीमे होते हैं, फिर रीसेट करें",
+      "transliteration": "CHALO thodā DHĪME hote haĩ, phir REESET karẽ",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-20T14:39:52.986463"
+    },
+    {
+      "english": "Give me two minutes of rest",
+      "hindi": "मुझे दो मिनट का ब्रेक दीजिए",
+      "transliteration": "MUJHE do MINIT kā BREAK dījiye",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-20T14:39:52.986463"
+    },
+    {
+      "english": "I’ll count reps, you cue me",
+      "hindi": "मैं रेप्स गिन लूँगा, आप मुझे संकेत देते रहिए",
+      "transliteration": "MAIN REPS giN LŪ̃GĀ, aap MUJHE sanket dete rahie",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-20T14:39:52.986463"
+    },
+    {
+      "english": "Hi, I’m glad we finally connected.",
+      "hindi": "नमस्ते, मुझे खुशी है कि हम आखिर मिल पाए।",
+      "transliteration": "Namaste, mujhe khushi hai ki hum aakhir mil paaye.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-20T14:39:52.986463"
+    },
+    {
+      "english": "Hello, how do you know the host?",
+      "hindi": "नमस्ते, आप आयोजक को कैसे जानते हैं?",
+      "transliteration": "Namaste, aap aayojak ko kaise jaante hain?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-20T14:39:52.986463"
+    },
+    {
+      "english": "Hi, your introduction sounded great.",
+      "hindi": "नमस्ते, आपका परिचय बहुत अच्छा लगा।",
+      "transliteration": "Namaste, aapka parichay bahut achchha laga.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-20T14:39:52.986463"
+    },
+    {
+      "english": "Great to meet you, I’m from HR.",
+      "hindi": "आपसे मिलकर अच्छा लगा, मैं एचआर से हूँ।",
+      "transliteration": "Aapse milkar achchha laga, main HR se hoon.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-20T14:39:52.986463"
+    },
+    {
+      "english": "Hello, may I offer you my seat?",
+      "hindi": "नमस्ते, क्या मैं आपको अपनी जगह दे दूँ?",
+      "transliteration": "Namaste, kya main aapko apni jagah de doon?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-20T14:39:52.986463"
+    },
+    {
+      "english": "Hi, I brought a few notes for you.",
+      "hindi": "नमस्ते, मैंने आपके लिए कुछ नोट्स लाए हैं।",
+      "transliteration": "Namaste, maine aapke liye kuchh notes laaye hain.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-20T14:39:52.986463"
+    },
+    {
+      "english": "Excuse me, can we talk for a minute?",
+      "hindi": "माफ़ कीजिए, क्या हम एक मिनट बात कर सकते हैं?",
+      "transliteration": "Maaf kijiye, kya hum ek minute baat kar sakte hain?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-20T14:39:52.986463"
+    },
+    {
+      "english": "You make me brave, not alone.",
+      "hindi": "तुम मुझे हिम्मत देते हो, अकेला नहीं।",
+      "transliteration": "Tum mujhe HIMMAT dete ho, akela nahi.",
+      "category": "Friendship",
+      "generated_at": "2026-12-20T14:39:52.986463"
+    },
+    {
+      "english": "Thanks for cheering my big dreams.",
+      "hindi": "मेरे बड़े सपनों के लिए तुम हमेशा हौसला बढ़ाते हो, धन्यवाद।",
+      "transliteration": "Mere bade sapnon ke liye tum hamesha hausla badhate ho, DHANYAVAAD.",
+      "category": "Friendship",
+      "generated_at": "2026-12-20T14:39:52.986463"
+    },
+    {
+      "english": "We stick together through everything.",
+      "hindi": "हम हर हाल में साथ रहते हैं।",
+      "transliteration": "Hum har haal mein saath rehte hain.",
+      "category": "Friendship",
+      "generated_at": "2026-12-20T14:39:52.986463"
+    },
+    {
+      "english": "Your kindness shows up in small ways.",
+      "hindi": "तुम्हारी अच्छाई छोटी-छोटी बातों में दिखती है।",
+      "transliteration": "Tumhari acchhai chhoti-chhoti baaton mein dikhati hai.",
+      "category": "Friendship",
+      "generated_at": "2026-12-20T14:39:52.986463"
+    },
+    {
+      "english": "You never rush my feelings.",
+      "hindi": "तुम मेरी भावनाओं को कभी जल्दी में नहीं समझते।",
+      "transliteration": "Tum meri bhaavnaon ko kabhi jaldi mein nahi samajhte.",
+      "category": "Friendship",
+      "generated_at": "2026-12-20T14:39:52.986463"
+    },
+    {
+      "english": "Let me return the favor for you.",
+      "hindi": "मैं भी तुम्हारे लिए वही करूँगा",
+      "transliteration": "Main bhi tumhare liye wahi karunga/karrungi, EHSAAN vaapas.",
+      "category": "Friendship",
+      "generated_at": "2026-12-20T14:39:52.986463"
+    },
+    {
+      "english": "When I doubt myself, you believe.",
+      "hindi": "जब मैं खुद पर शक करता",
+      "transliteration": "Jab main khud par SHAK karta/karti hoon, tum mujh par bharosa rakhte ho.",
+      "category": "Friendship",
+      "generated_at": "2026-12-20T14:39:52.986463"
+    },
+    {
+      "english": "I choose my next step, on purpose.",
+      "hindi": "मैं अपनी अगली क़दम, इरादे से चुनता हूँ।",
+      "transliteration": "Main apni agli qadam, IRAADE se chunta hoon",
+      "category": "Purpose",
+      "generated_at": "2026-12-20T14:39:52.986463"
+    },
+    {
+      "english": "Help me stay aligned, not distracted.",
+      "hindi": "मुझे भटकने के बजाय सही राह पर रहने दो।",
+      "transliteration": "Mujhe BHA ke bajay sahi raah par rehne do",
+      "category": "Purpose",
+      "generated_at": "2026-12-20T14:39:52.986463"
+    },
+    {
+      "english": "My purpose is rest that repairs me.",
+      "hindi": "मेरा उद्देश्य ऐसा आराम है जो मुझे ठीक करे।",
+      "transliteration": "Mera UDDESHYA aisa AARAM hai jo mujhe theek kare",
+      "category": "Purpose",
+      "generated_at": "2026-12-20T14:39:52.986463"
+    },
+    {
+      "english": "When I drift, I return to my why.",
+      "hindi": "जब मैं बहकता हूँ, तो अपने कारण पर लौटता हूँ।",
+      "transliteration": "Jab main bHATakta hoon, to apne KAARAN par laut ta hoon",
+      "category": "Purpose",
+      "generated_at": "2026-12-20T14:39:52.986463"
+    },
+    {
+      "english": "I act, then I check the reason.",
+      "hindi": "मैं करता हूँ, फिर कारण को जाँचता हूँ।",
+      "transliteration": "Main karta hoon, phir KAARAN ko jaanchta hoon",
+      "category": "Purpose",
+      "generated_at": "2026-12-20T14:39:52.986463"
+    },
+    {
+      "english": "Today, my purpose is clear communication.",
+      "hindi": "आज मेरा उद्देश्य साफ़-साफ़ बात करना है।",
+      "transliteration": "Aaj mera UDDESHYA saaf-saaf baat karna hai",
+      "category": "Purpose",
+      "generated_at": "2026-12-20T14:39:52.986463"
+    },
+    {
+      "english": "I protect my purpose with boundaries.",
+      "hindi": "मैं सीमाएँ बनाकर अपने उद्देश्य की रक्षा करता हूँ।",
+      "transliteration": "Main SIIMAAYE banakar apne UDDESHYA ki raksha karta hoon",
+      "category": "Purpose",
+      "generated_at": "2026-12-20T14:39:52.986463"
+    },
+    {
+      "english": "Let s plan the meeting length",
+      "hindi": "चलो मीटिंग की अवधि तय करते हैं,",
+      "transliteration": "chalo MEETING ki AVADHI tay KARte hain,",
+      "category": "Making Plans",
+      "generated_at": "2026-12-20T14:39:52.986463"
+    },
+    {
+      "english": "Which day works best for you?",
+      "hindi": "तुम्हारे लिए कौन सा दिन सबसे अच्छा है,",
+      "transliteration": "tumhaare liye kaun SA din sabse ACHA hai,",
+      "category": "Making Plans",
+      "generated_at": "2026-12-20T14:39:52.986463"
+    },
+    {
+      "english": "I m thinking late afternoon instead",
+      "hindi": "मैं देर दोपहर का सोच रहा हूँ,",
+      "transliteration": "main DER dopahar ka SOCH raha HOON,",
+      "category": "Making Plans",
+      "generated_at": "2026-12-20T14:39:52.986463"
+    },
+    {
+      "english": "Do we need to budget for extras?",
+      "hindi": "क्या हमें एक्स्ट्रा के लिए बजट भी रखना होगा,",
+      "transliteration": "kya hamein EKSTRA ke liye BUDGET bhi Rakhna hoga,",
+      "category": "Making Plans",
+      "generated_at": "2026-12-20T14:39:52.986463"
+    },
+    {
+      "english": "Let s choose a simple start time",
+      "hindi": "चलो एक आसान स्टार्ट टाइम तय कर लेते हैं,",
+      "transliteration": "chalo ek aasan START TIME tay kar Lete hain,",
+      "category": "Making Plans",
+      "generated_at": "2026-12-20T14:39:52.986463"
+    },
+    {
+      "english": "I can hold a time for us",
+      "hindi": "मैं हमारे लिए एक समय होल्ड कर सकता हूँ,",
+      "transliteration": "main hamaare liye ek SAMAY HOLD kar sakta HOON,",
+      "category": "Making Plans",
+      "generated_at": "2026-12-20T14:39:52.986463"
+    },
+    {
+      "english": "What s our plan if it rains?",
+      "hindi": "अगर बारिश हो जाए, तो हमारी क्या योजना होगी,",
+      "transliteration": "agar baarish ho jaaye, to hamari kya yojana hogi,",
+      "category": "Making Plans",
+      "generated_at": "2026-12-20T14:39:52.986463"
+    },
+    {
+      "english": "Where should we hang the banner?",
+      "hindi": "हम बैनर कहाँ टाँग सकते हैं,",
+      "transliteration": "Hum banner kahan tang sakte hain,",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-20T14:39:52.986463"
+    },
+    {
+      "english": "Grab a drink, I made a punch.",
+      "hindi": "एक ड्रिंक लो, मैंने पन्च बनाया है,",
+      "transliteration": "Ek drink lo, maine punch banaya hai,",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-20T14:39:52.986463"
+    },
+    {
+      "english": "That centerpiece is incredible, wow.",
+      "hindi": "ये सेंटरपीस बहुत शानदार है,",
+      "transliteration": "Yeh centerpiece bahut shandaar hai,",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-20T14:39:52.986463"
+    },
+    {
+      "english": "Do you want my help with balloons?",
+      "hindi": "क्या आपको गुब्बारों में मेरी मदद चाहिए,",
+      "transliteration": "Kya aapko gubbaron mein meri madad chahiye,",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-20T14:39:52.986463"
+    },
+    {
+      "english": "Let’s toast to friendship tonight.",
+      "hindi": "आज रात दोस्ती के लिए हम जाम उठाएँ,",
+      "transliteration": "Aaj raat dosti ke liye hum jaam uthayein,",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-20T14:39:52.986463"
+    },
+    {
+      "english": "Should I call everyone to the table?",
+      "hindi": "क्या मैं सबको टेबल पर बुलाऊँ,",
+      "transliteration": "Kya main sabko table par bulaun,",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-20T14:39:52.986463"
+    },
+    {
+      "english": "I love your party outfit, it’s bold.",
+      "hindi": "मुझे तुम्हारा पार्टी आउटफिट बहुत पसंद है, कितना बोल्ड है,",
+      "transliteration": "Mujhe tumhara party outfit bahut pasand hai, kitna bold hai,",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-20T14:39:52.986463"
     }
   ],
-  "last_updated": "2026-12-19T14:19:37.443926"
+  "last_updated": "2026-12-20T14:39:52.986463"
 }

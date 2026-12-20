@@ -1315,7 +1315,39 @@
     {
       "category": "Doctor & Pharmacy",
       "date": "2026-12-19"
+    },
+    {
+      "category": "Cultural Traditions",
+      "date": "2026-12-20"
+    },
+    {
+      "category": "Daily Routine",
+      "date": "2026-12-20"
+    },
+    {
+      "category": "Sports & Fitness",
+      "date": "2026-12-20"
+    },
+    {
+      "category": "Meeting People & Greetings",
+      "date": "2026-12-20"
+    },
+    {
+      "category": "Friendship",
+      "date": "2026-12-20"
+    },
+    {
+      "category": "Purpose",
+      "date": "2026-12-20"
+    },
+    {
+      "category": "Making Plans",
+      "date": "2026-12-20"
+    },
+    {
+      "category": "Celebrations & Parties",
+      "date": "2026-12-20"
     }
   ],
-  "last_updated": "2026-12-19T14:19:37.465822"
+  "last_updated": "2026-12-20T14:39:53.010272"
 }
