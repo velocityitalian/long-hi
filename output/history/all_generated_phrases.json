@@ -33287,7 +33287,399 @@
       "transliteration": "Mujhe tumhara party outfit bahut pasand hai, kitna bold hai,",
       "category": "Celebrations & Parties",
       "generated_at": "2026-12-20T14:39:52.986463"
+    },
+    {
+      "english": "Soften your belly, not your will",
+      "hindi": "अपने पेट को नरम करो, इरादे को नहीं",
+      "transliteration": "apne peT ko NARAM karo, iraade ko nahin",
+      "category": "Balance",
+      "generated_at": "2026-12-21T18:01:03.777455"
+    },
+    {
+      "english": "Unclench your hands, feel steady",
+      "hindi": "हाथों को ढीला छोड़ो, स्थिर महसूस करो",
+      "transliteration": "haathon ko DHEELA chhodo, sthir mehsus karo",
+      "category": "Balance",
+      "generated_at": "2026-12-21T18:01:03.777455"
+    },
+    {
+      "english": "Center your breath before you speak",
+      "hindi": "बोलने से पहले साँस को बीच में लाओ",
+      "transliteration": "bolne se pehle saans ko beech mein lao",
+      "category": "Balance",
+      "generated_at": "2026-12-21T18:01:03.777455"
+    },
+    {
+      "english": "Eyes forward, mind quiet, body calm",
+      "hindi": "आँखें आगे, मन शांत, शरीर शांत",
+      "transliteration": "aankhen aage, man shaant, shareer shaant",
+      "category": "Balance",
+      "generated_at": "2026-12-21T18:01:03.777455"
+    },
+    {
+      "english": "Pause, then choose kinder words",
+      "hindi": "रुको, फिर नरम और सच्चे शब्द चुनो",
+      "transliteration": "ruko, phir NARAM aur sachche shabd chuno",
+      "category": "Balance",
+      "generated_at": "2026-12-21T18:01:03.777455"
+    },
+    {
+      "english": "Balance effort with a small smile",
+      "hindi": "थोड़ा प्रयास करो, थोड़ी मुस्कान रखो",
+      "transliteration": "thoda prayas karo, thodi muskaan rakho",
+      "category": "Balance",
+      "generated_at": "2026-12-21T18:01:03.777455"
+    },
+    {
+      "english": "Even your steps, even your thoughts",
+      "hindi": "अपने कदम भी बराबर, अपने विचार भी बराबर",
+      "transliteration": "apne kadam bhi barabar, apne vichar bhi barabar",
+      "category": "Balance",
+      "generated_at": "2026-12-21T18:01:03.777455"
+    },
+    {
+      "english": "Tea steams, and my mood rises.",
+      "hindi": "चाय की भाप उठती है, और मेरा मन खिलता है।",
+      "transliteration": "ChAY ki bHAP uthti hai, aur mera man KHILTA hai.",
+      "category": "Joy",
+      "generated_at": "2026-12-21T18:01:03.777455"
+    },
+    {
+      "english": "A thank-you text brightens everything.",
+      "hindi": "एक थैंक-यू टेक्स्ट, सब कुछ रोशन कर देता है।",
+      "transliteration": "Ek thaenk-YU TeksT, sab kuchh roSHAN kar deta hai.",
+      "category": "Joy",
+      "generated_at": "2026-12-21T18:01:03.777455"
+    },
+    {
+      "english": "I sing softly, and joy comes.",
+      "hindi": "मैं धीरे से गुनगुनाता हूँ, और आनंद आ जाता है।",
+      "transliteration": "Main dhiRe se GUNGUNATA hoon, aur ANAND aa jata hai.",
+      "category": "Joy",
+      "generated_at": "2026-12-21T18:01:03.777455"
+    },
+    {
+      "english": "My breath slows, and I smile.",
+      "hindi": "मेरी साँस धीमी होती है, और मैं मुस्कुरा देता हूँ।",
+      "transliteration": "Meri SAANS dheEMI hoti hai, aur main musKURA deta hoon.",
+      "category": "Joy",
+      "generated_at": "2026-12-21T18:01:03.777455"
+    },
+    {
+      "english": "A warm shower feels like relief.",
+      "hindi": "गरम शॉवर मुझे राहत जैसा लगता है।",
+      "transliteration": "garam SHO-var mujhe reLAH jaisa lagta hai.",
+      "category": "Joy",
+      "generated_at": "2026-12-21T18:01:03.777455"
+    },
+    {
+      "english": "I forgive myself, and it lifts.",
+      "hindi": "मैं खुद को माफ़ कर देता हूँ, और मन हल्का होता है।",
+      "transliteration": "Main khud ko maAF kar deta hoon, aur man HAlka hota hai.",
+      "category": "Joy",
+      "generated_at": "2026-12-21T18:01:03.777455"
+    },
+    {
+      "english": "Sunlight on my hands feels good.",
+      "hindi": "मेरे हाथों पर पड़ती धूप, बहुत अच्छी लगती है।",
+      "transliteration": "mere HAathon par padti DHOOP, bahut acCHI lagti hai.",
+      "category": "Joy",
+      "generated_at": "2026-12-21T18:01:03.777455"
+    },
+    {
+      "english": "I keep a trash-can full of drafts.",
+      "hindi": "मैं डस्टबिन में भी ड्राफ्ट जमा करता हूँ, काम के लिए।",
+      "transliteration": "main DAST-bin me bhi DRAFts jama karta hoon, kaam ke liye.",
+      "category": "Creativity",
+      "generated_at": "2026-12-21T18:01:03.777455"
+    },
+    {
+      "english": "I sketch first, then I decide.",
+      "hindi": "पहले मैं स्केच करता हूँ, फिर तय करता हूँ।",
+      "transliteration": "pehle main SKETCH karta hoon, phir tay karta hoon.",
+      "category": "Creativity",
+      "generated_at": "2026-12-21T18:01:03.777455"
+    },
+    {
+      "english": "I swap meanings, not just words.",
+      "hindi": "मैं सिर्फ शब्द नहीं, उनके अर्थ बदलकर खेलता हूँ।",
+      "transliteration": "main sirf SHABD nahi, unke ARTH badalkar khelta hoon.",
+      "category": "Creativity",
+      "generated_at": "2026-12-21T18:01:03.777455"
+    },
+    {
+      "english": "I write while the kettle boils.",
+      "hindi": "जब केतली उबलती है, मैं लिखना शुरू कर देता हूँ।",
+      "transliteration": "jab KET-li ubalti hai, main LIKH-na shuru kar deta hoon.",
+      "category": "Creativity",
+      "generated_at": "2026-12-21T18:01:03.777455"
+    },
+    {
+      "english": "I turn one feeling into a song.",
+      "hindi": "मैं एक भावना को गीत बना देता हूँ।",
+      "transliteration": "main ek bhaaw-na ko GEET bana deta hoon.",
+      "category": "Creativity",
+      "generated_at": "2026-12-21T18:01:03.777455"
+    },
+    {
+      "english": "I ask strangers, what sounds beautiful?",
+      "hindi": "मैं अजनबियों से पूछता हूँ, क्या सुंदर लगता है?",
+      "transliteration": "main anja-biyon se poochta hoon, kya sundar lagta hai?",
+      "category": "Creativity",
+      "generated_at": "2026-12-21T18:01:03.777455"
+    },
+    {
+      "english": "I write a headline for my mood.",
+      "hindi": "मैं अपने मूड के लिए एक हेडलाइन लिखता हूँ।",
+      "transliteration": "main apne MOOD ke liye ek HEAD-line likhta hoon.",
+      "category": "Creativity",
+      "generated_at": "2026-12-21T18:01:03.777455"
+    },
+    {
+      "english": "I can’t wake up, call now.",
+      "hindi": "मैं जग नहीं पा रहा, अभी कॉल करें।",
+      "transliteration": "Main jag nahin paa raha, ABHI CALL karein.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-21T18:01:03.777455"
+    },
+    {
+      "english": "Choking, I can’t breathe, please help.",
+      "hindi": "दम घुट रहा है, मैं सांस नहीं ले पा रहा, मदद कीजिए।",
+      "transliteration": "Dam ghut raha hai, main saans nahin le paa raha, MADAD kijiye.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-21T18:01:03.777455"
+    },
+    {
+      "english": "My throat is swelling, call emergency.",
+      "hindi": "मेरा गला सूज रहा है, इमरजेंसी कॉल करें।",
+      "transliteration": "Mera gala suuj raha hai, imarjensi CALL karein.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-21T18:01:03.777455"
+    },
+    {
+      "english": "I took an overdose, help me now.",
+      "hindi": "मैंने बहुत ज्यादा दवा ली है, मुझे अभी बचाइए।",
+      "transliteration": "Maine bahut zyada dawa li hai, mujhe ABHI bachaiye.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-21T18:01:03.777455"
+    },
+    {
+      "english": "Please check my blood pressure quickly.",
+      "hindi": "कृपया मेरा ब्लड प्रेशर जल्दी जांचें।",
+      "transliteration": "Kripya mera BLOOD PRESser jaldi jaanchen.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-21T18:01:03.777455"
+    },
+    {
+      "english": "My chest pain spreads to my arm.",
+      "hindi": "मेरी छाती का दर्द हाथ तक फैल रहा है।",
+      "transliteration": "Meri chhaati ka dard HAATH tak fail raha hai.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-21T18:01:03.777455"
+    },
+    {
+      "english": "I’m having panic, I can’t calm down.",
+      "hindi": "मुझे घबराहट हो रही है, मैं खुद को शांत नहीं कर पा रहा।",
+      "transliteration": "Mujhe ghabrahat ho rahi hai, main khud ko SHANT nahin kar paa raha.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-21T18:01:03.777455"
+    },
+    {
+      "english": "Knowledge grows when you teach a friend",
+      "hindi": "ज्ञान तब बढ़ता है जब आप किसी दोस्त को समझाते हैं",
+      "transliteration": "JÑAAN tab badhtaa hai jab aap kisī dost ko samjhaate hain",
+      "category": "Wisdom",
+      "generated_at": "2026-12-21T18:01:03.777455"
+    },
+    {
+      "english": "Let questions change your schedule",
+      "hindi": "अपने सवालों को अपनी योजना बदलने दें",
+      "transliteration": "Apne savaalon ko apni yojnaa badalne dein",
+      "category": "Wisdom",
+      "generated_at": "2026-12-21T18:01:03.777455"
+    },
+    {
+      "english": "Practice clarity, not perfection today",
+      "hindi": "आज साफ़ बात बोलिए, परफेक्शन नहीं",
+      "transliteration": "Aaj saaf baat bolie, PER-feKshan nahin",
+      "category": "Wisdom",
+      "generated_at": "2026-12-21T18:01:03.777455"
+    },
+    {
+      "english": "Before advice, understand the situation",
+      "hindi": "सलाह देने से पहले हाल समझें",
+      "transliteration": "Salah dene se pehle haal samjhein",
+      "category": "Wisdom",
+      "generated_at": "2026-12-21T18:01:03.777455"
+    },
+    {
+      "english": "Turn facts into a kinder tone",
+      "hindi": "तथ्यों को नरम, ज़्यादा इंसानी अंदाज़ में बोलें",
+      "transliteration": "TATHyon ko naram, zyaadaa in-saani andaaz mein bolen",
+      "category": "Wisdom",
+      "generated_at": "2026-12-21T18:01:03.777455"
+    },
+    {
+      "english": "One new word, use it immediately",
+      "hindi": "एक नया शब्द, उसी पल इस्तेमाल करें",
+      "transliteration": "Ek naya shabd, usi pal istemaal karein",
+      "category": "Wisdom",
+      "generated_at": "2026-12-21T18:01:03.777455"
+    },
+    {
+      "english": "Catch yourself before you assume",
+      "hindi": "मान लेने से पहले खुद को रोकिए",
+      "transliteration": "Maaan lene se pehle khud ko rokiye",
+      "category": "Wisdom",
+      "generated_at": "2026-12-21T18:01:03.777455"
+    },
+    {
+      "english": "How do I use this ticket?",
+      "hindi": "मैं इस टिकट का उपयोग कैसे करूँ?",
+      "transliteration": "Main is TIKET ka upyog kaise karun?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-21T18:01:03.777455"
+    },
+    {
+      "english": "Does this line run on weekends?",
+      "hindi": "क्या यह लाइन वीकेंड पर भी चलती है?",
+      "transliteration": "Kya yeh LINE weekend par bhi chalti hai?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-21T18:01:03.777455"
+    },
+    {
+      "english": "Which platform is for this bus?",
+      "hindi": "इस बस का प्लेटफॉर्म कौन सा है?",
+      "transliteration": "Is bus ka PLATFORM kaun sa hai?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-21T18:01:03.777455"
+    },
+    {
+      "english": "Is there a different entrance for buses?",
+      "hindi": "क्या बसों के लिए अलग एंट्रेंस है?",
+      "transliteration": "Kya buson ke liye alag ENTRANCE hai?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-21T18:01:03.777455"
+    },
+    {
+      "english": "Do I need to swipe at exit?",
+      "hindi": "क्या मुझे बाहर निकलते समय स्वाइप करना होगा?",
+      "transliteration": "Kya mujhe bahar nikalte samay SWIPE karna hoga?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-21T18:01:03.777455"
+    },
+    {
+      "english": "Can I pay cash on board?",
+      "hindi": "क्या मैं बस में कैश से भुगतान कर सकता हूँ?",
+      "transliteration": "Kya main bus mein CASH se bhugtan kar sakta hoon?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-21T18:01:03.777455"
+    },
+    {
+      "english": "Is there a conductor or driver help?",
+      "hindi": "क्या ड्राइवर या कंडक्टर मदद करते हैं?",
+      "transliteration": "Kya DRIVER ya CONDUCTOR madad karte hain?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-21T18:01:03.777455"
+    },
+    {
+      "english": "How cold is it right now?",
+      "hindi": "अभी अभी कितना ठंडा है?",
+      "transliteration": "ABHI abhi kITNA thanda hai",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-21T18:01:03.777455"
+    },
+    {
+      "english": "Do you smell smoke in the air?",
+      "hindi": "क्या हवा में धुएँ की गंध आ रही है?",
+      "transliteration": "KYA hawa mein DHUE ki gandh aa rahi hai",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-21T18:01:03.777455"
+    },
+    {
+      "english": "The wind is cool, thank goodness.",
+      "hindi": "हवा ठंडी लग रही है, शुक्र है।",
+      "transliteration": "Hawa THANDI lag rahi hai, SHUKR hai",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-21T18:01:03.777455"
+    },
+    {
+      "english": "Is the weather staying calm?",
+      "hindi": "क्या मौसम शांत बना रहेगा?",
+      "transliteration": "KYA mausam shaant bana rahega",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-21T18:01:03.777455"
+    },
+    {
+      "english": "I need a light jacket today.",
+      "hindi": "मुझे आज हल्की जैकेट चाहिए।",
+      "transliteration": "MUJHE aaj halki JACKET chahiye",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-21T18:01:03.777455"
+    },
+    {
+      "english": "Looks like a storm is brewing.",
+      "hindi": "लगता है तूफान बन रहा है।",
+      "transliteration": "LAGTA hai TOOFAN ban raha hai",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-21T18:01:03.777455"
+    },
+    {
+      "english": "Did the pressure drop suddenly?",
+      "hindi": "क्या अचानक दबाव गिर गया है?",
+      "transliteration": "KYA achanak DABAV gir gaya hai",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-21T18:01:03.777455"
+    },
+    {
+      "english": "I choose calm before I respond.",
+      "hindi": "मैं जवाब देने से पहले शांति चुनता",
+      "transliteration": "Main JAwaab dene se pehle SHANTI chunta/chuntee hoon",
+      "category": "Positive Life",
+      "generated_at": "2026-12-21T18:01:03.777455"
+    },
+    {
+      "english": "Small wins count, I acknowledge them.",
+      "hindi": "छोटी जीतें भी मायने रखती हैं, मैं उन्हें मानता",
+      "transliteration": "Chhotee JEET bhee maayne rakhti hain, main unhen MANTA/MANTEE hoon",
+      "category": "Positive Life",
+      "generated_at": "2026-12-21T18:01:03.777455"
+    },
+    {
+      "english": "I let discomfort teach me, not punish me.",
+      "hindi": "मैं असहजता को सिखाने देती हूँ, दंड देने नहीं।",
+      "transliteration": "Main ASHAAJata ko sikhaane detee hoon, dand dene nahin",
+      "category": "Positive Life",
+      "generated_at": "2026-12-21T18:01:03.777455"
+    },
+    {
+      "english": "I protect my energy, thoughtfully.",
+      "hindi": "मैं अपनी ऊर्जा सोच-समझकर बचाता",
+      "transliteration": "Main apnee URJA soch-samajhkar bachata/bachatee hoon",
+      "category": "Positive Life",
+      "generated_at": "2026-12-21T18:01:03.777455"
+    },
+    {
+      "english": "I pause, then I choose the next good.",
+      "hindi": "मैं रुकता",
+      "transliteration": "Main RUKta/ruktee hoon, phir AGla achchha kadam chunta/chuntee hoon",
+      "category": "Positive Life",
+      "generated_at": "2026-12-21T18:01:03.777455"
+    },
+    {
+      "english": "I stop fighting my feelings.",
+      "hindi": "मैं अपनी भावनाओं से लड़ना बंद करता",
+      "transliteration": "Main apnee Bhaavon se ladna BAND karta/kartee hoon",
+      "category": "Positive Life",
+      "generated_at": "2026-12-21T18:01:03.777455"
+    },
+    {
+      "english": "My attention returns gently, again and again.",
+      "hindi": "मेरा ध्यान बार-बार धीरे से लौटता है।",
+      "transliteration": "Mera DHYAAN baar-baar dheere se lautta hai",
+      "category": "Positive Life",
+      "generated_at": "2026-12-21T18:01:03.777455"
     }
   ],
-  "last_updated": "2026-12-20T14:39:52.986463"
+  "last_updated": "2026-12-21T18:01:03.777455"
 }
