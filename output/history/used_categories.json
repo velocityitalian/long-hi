@@ -1411,7 +1411,39 @@
     {
       "category": "Hobbies & Free Time",
       "date": "2026-12-22"
+    },
+    {
+      "category": "Family & Home",
+      "date": "2026-12-23"
+    },
+    {
+      "category": "Growth",
+      "date": "2026-12-23"
+    },
+    {
+      "category": "Strength",
+      "date": "2026-12-23"
+    },
+    {
+      "category": "Asking for Directions",
+      "date": "2026-12-23"
+    },
+    {
+      "category": "Hotel & Accommodation",
+      "date": "2026-12-23"
+    },
+    {
+      "category": "Motivation",
+      "date": "2026-12-23"
+    },
+    {
+      "category": "Banking & Money",
+      "date": "2026-12-23"
+    },
+    {
+      "category": "Success",
+      "date": "2026-12-23"
     }
   ],
-  "last_updated": "2026-12-22T15:58:50.429169"
+  "last_updated": "2026-12-23T15:53:15.877617"
 }
