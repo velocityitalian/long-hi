@@ -1571,7 +1571,39 @@
     {
       "category": "Positive Life",
       "date": "2026-12-27"
+    },
+    {
+      "category": "Joy",
+      "date": "2026-12-28"
+    },
+    {
+      "category": "Weather & Small Talk",
+      "date": "2026-12-28"
+    },
+    {
+      "category": "Mindfulness",
+      "date": "2026-12-28"
+    },
+    {
+      "category": "Common Native Slang",
+      "date": "2026-12-28"
+    },
+    {
+      "category": "Self Improvement",
+      "date": "2026-12-28"
+    },
+    {
+      "category": "Inspiration",
+      "date": "2026-12-28"
+    },
+    {
+      "category": "Shopping & Prices",
+      "date": "2026-12-28"
+    },
+    {
+      "category": "Ordering Food & Dining",
+      "date": "2026-12-28"
     }
   ],
-  "last_updated": "2026-12-27T15:27:46.388696"
+  "last_updated": "2026-12-28T19:14:31.493710"
 }
