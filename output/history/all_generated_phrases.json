@@ -36815,7 +36815,399 @@
       "transliteration": "Ise itna chhota banao ki shuru ho jaaye.",
       "category": "Motivation",
       "generated_at": "2026-12-29T16:39:20.999869"
+    },
+    {
+      "english": "Excuse me, where is the station entrance?",
+      "hindi": "माफ़ कीजिए, स्टेशन का प्रवेश कहाँ है?",
+      "transliteration": "Maaf KIJIYE, STESHAN ka pravesh KAHaan hai?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-30T16:18:29.242685"
+    },
+    {
+      "english": "How do I get to the museum?",
+      "hindi": "मैं म्यूज़ियम तक कैसे पहुँचूँ?",
+      "transliteration": "Main MUSEUM tak KAISE pahunchu",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-30T16:18:29.242685"
+    },
+    {
+      "english": "Is there a nearby pharmacy inside this area?",
+      "hindi": "क्या यहाँ के आसपास कोई दवा की दुकान है?",
+      "transliteration": "Kya YAHaan ke aas-paas koi DAWA ki dukaan hai?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-30T16:18:29.242685"
+    },
+    {
+      "english": "Which bus line stops near the bank?",
+      "hindi": "बैंक के पास कौन-सी बस लाइन रुकती है?",
+      "transliteration": "BAINK ke paas KAUN-si bas LINE rukti hai?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-30T16:18:29.242685"
+    },
+    {
+      "english": "Where should I exit for the old town?",
+      "hindi": "पुराने शहर के लिए मुझे कहाँ उतरना है?",
+      "transliteration": "Puraane SHAHAR ke liye mujhe KAHaan utarna hai?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-30T16:18:29.242685"
+    },
+    {
+      "english": "Is this the right way for the hospital?",
+      "hindi": "क्या यह अस्पताल जाने का सही रास्ता है?",
+      "transliteration": "Kya yeh aspataal jaane ka Sahi RAasta hai?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-30T16:18:29.242685"
+    },
+    {
+      "english": "How long will it take on foot?",
+      "hindi": "पैदल वहाँ पहुँचने में कितना समय लगेगा?",
+      "transliteration": "Paidal vahaan pahunchne mein KITna samay lagega?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-30T16:18:29.242685"
+    },
+    {
+      "english": "Can you join me in the kitchen?",
+      "hindi": "क्या तुम रसोई में मेरे साथ आओगे,",
+      "transliteration": "Kya tum rasoi mein mere saath aaoge,",
+      "category": "Family & Home",
+      "generated_at": "2026-12-30T16:18:29.242685"
+    },
+    {
+      "english": "I'll check the lights, you check locks.",
+      "hindi": "मैं लाइट्स देख लूँगा, तुम ताले देख लो।",
+      "transliteration": "Main lights dekh loonga, tum taale dekh lo.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-30T16:18:29.242685"
+    },
+    {
+      "english": "Our family table feels so alive.",
+      "hindi": "हमारे परिवार की मेज पर सब कुछ जीवंत लगता है।",
+      "transliteration": "Hamaare parivaar ki mej par sab kuch jeevant lagta hai.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-30T16:18:29.242685"
+    },
+    {
+      "english": "Bedsheets need fresh air, please.",
+      "hindi": "चादरें थोड़ी देर खुली हवा में रखनी हैं, प्लीज़।",
+      "transliteration": "Chaadarein thodi der khuli hawa mein rakhni hain, please.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-30T16:18:29.242685"
+    },
+    {
+      "english": "Let's clear the clutter, room by room.",
+      "hindi": "चलो, एक-एक कमरे से अव्यवस्था साफ़ करते हैं।",
+      "transliteration": "Chalo, ek-ek kamre se avyavastha saaf karte hain.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-30T16:18:29.242685"
+    },
+    {
+      "english": "I love how we make tea together.",
+      "hindi": "मुझे बहुत अच्छा लगता है, हम चाय साथ बनाते हैं।",
+      "transliteration": "Mujhe bahut achchha lagta hai, hum chaay saath banate hain.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-30T16:18:29.242685"
+    },
+    {
+      "english": "Who wants to help set the table?",
+      "hindi": "टेबल लगाने में कौन मदद करेगा?",
+      "transliteration": "Table lagaane mein kaun madad karega?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-30T16:18:29.242685"
+    },
+    {
+      "english": "Thank you for your gentle presence.",
+      "hindi": "आपकी नरम मौजूदगी के लिए धन्यवाद।",
+      "transliteration": "Aapki NAMR maujoodgi ke liye dhanyavaad.",
+      "category": "Kindness",
+      "generated_at": "2026-12-30T16:18:29.242685"
+    },
+    {
+      "english": "I’m grateful you speak so kindly.",
+      "hindi": "मैं आभारी हूँ कि आप इतनी दयालुता से बोलते हैं।",
+      "transliteration": "Main aabhaari hoon ki aap itni DAYAALUTA se bolte hain.",
+      "category": "Kindness",
+      "generated_at": "2026-12-30T16:18:29.242685"
+    },
+    {
+      "english": "That was considerate, genuinely.",
+      "hindi": "वह सच में बहुत सोचा-समझा था।",
+      "transliteration": "Woh sach mein bahut socha-SAMAJHA tha.",
+      "category": "Kindness",
+      "generated_at": "2026-12-30T16:18:29.242685"
+    },
+    {
+      "english": "You made it easier to breathe.",
+      "hindi": "आपने सांस लेना आसान कर दिया।",
+      "transliteration": "Aapne SAANS lena aasan kar diya.",
+      "category": "Kindness",
+      "generated_at": "2026-12-30T16:18:29.242685"
+    },
+    {
+      "english": "I notice how patient you are.",
+      "hindi": "मैं देखता हूँ कि आप कितने धैर्यवान हैं।",
+      "transliteration": "Main dekhata hoon ki aap kitne DHAIRYVAAN hain.",
+      "category": "Kindness",
+      "generated_at": "2026-12-30T16:18:29.242685"
+    },
+    {
+      "english": "Please, keep taking care of yourself.",
+      "hindi": "कृपया, खुद का ध्यान रखना जारी रखें।",
+      "transliteration": "Kripya, khud ka dhyaan RAKHna jaari rakhein.",
+      "category": "Kindness",
+      "generated_at": "2026-12-30T16:18:29.242685"
+    },
+    {
+      "english": "You showed kindness without making it a big deal.",
+      "hindi": "आपने बड़ी बात किए बिना दयालुता दिखाई।",
+      "transliteration": "Aapne badi baat kiye BINA dayaaluta dikhayi.",
+      "category": "Kindness",
+      "generated_at": "2026-12-30T16:18:29.242685"
+    },
+    {
+      "english": "What pastries are best sellers today?",
+      "hindi": "आज आपकी कौन सी पेस्ट्री सबसे ज्यादा बिकती है?",
+      "transliteration": "aaj aapki kaun si PESTree sabse zyada bikti hai?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-30T16:18:29.242685"
+    },
+    {
+      "english": "Do you have fresh bagels right now?",
+      "hindi": "क्या अभी आपके पास ताज़े बैगल्स हैं?",
+      "transliteration": "kya abhi aapke paas taaze BEGALS hain?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-30T16:18:29.242685"
+    },
+    {
+      "english": "Is the croissant flaky, not greasy?",
+      "hindi": "क्या क्रोइसाँ परतदार है, ज्यादा चिकना नहीं?",
+      "transliteration": "kya krooasaN paratdaar hai, zyada chikna nahin?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-30T16:18:29.242685"
+    },
+    {
+      "english": "Can I get a latte with oat milk?",
+      "hindi": "क्या मुझे ओट मिल्क वाला लैटे मिल सकता है?",
+      "transliteration": "kya mujhe oat MILK wala LAITE mil sakta hai?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-30T16:18:29.242685"
+    },
+    {
+      "english": "Do you make vegan desserts here?",
+      "hindi": "क्या यहां आप वेगन डेज़र्ट बनाते हैं?",
+      "transliteration": "kya yahan aap VEGAN DEZERT banate hain?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-30T16:18:29.242685"
+    },
+    {
+      "english": "What cookies do you have, warm or fresh?",
+      "hindi": "आपके पास कौन सी कुकीज़ हैं, गरम या ताज़ी?",
+      "transliteration": "aapke paas kaun si KUKEEZ hain, garam ya taazi?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-30T16:18:29.242685"
+    },
+    {
+      "english": "Can I see the breakfast menu, please?",
+      "hindi": "क्या मैं नाश्ते का मेनू देख सकता हूँ?",
+      "transliteration": "kya main naste ka MENU dekh sakta hoon?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-30T16:18:29.242685"
+    },
+    {
+      "english": "Today, I choose consistency.",
+      "hindi": "आज मैं संगति चुनता हूँ,",
+      "transliteration": "aaj main sangati chunta hun,",
+      "category": "Perseverance",
+      "generated_at": "2026-12-30T16:18:29.242685"
+    },
+    {
+      "english": "I set a tiny target, now.",
+      "hindi": "मैं अभी छोटा लक्ष्य तय करता हूँ,",
+      "transliteration": "main abhi chhota lakshya tay karta hun,",
+      "category": "Perseverance",
+      "generated_at": "2026-12-30T16:18:29.242685"
+    },
+    {
+      "english": "One more rep, then breathe.",
+      "hindi": "एक और रेप, फिर मैं सांस लेता हूँ,",
+      "transliteration": "ek aur rep, phir main saans leta hun,",
+      "category": "Perseverance",
+      "generated_at": "2026-12-30T16:18:29.242685"
+    },
+    {
+      "english": "I return to the basics.",
+      "hindi": "मैं बुनियाद पर लौट आता हूँ,",
+      "transliteration": "main buniyaad par laut aata hun,",
+      "category": "Perseverance",
+      "generated_at": "2026-12-30T16:18:29.242685"
+    },
+    {
+      "english": "When I doubt, I start again.",
+      "hindi": "जब शक होता है, मैं फिर से शुरू करता हूँ,",
+      "transliteration": "jab shak hota hai, main phir se shuru karta hun,",
+      "category": "Perseverance",
+      "generated_at": "2026-12-30T16:18:29.242685"
+    },
+    {
+      "english": "I trade excuses for action.",
+      "hindi": "मैं बहाने छोड़कर काम पर लग जाता हूँ,",
+      "transliteration": "main bahane chhodkar kaam par lag jata hun,",
+      "category": "Perseverance",
+      "generated_at": "2026-12-30T16:18:29.242685"
+    },
+    {
+      "english": "I do it messy, not perfect.",
+      "hindi": "मैं गड़बड़ भी करूँ, पर टलूँ नहीं,",
+      "transliteration": "main gadbad bhi karun, par talun nahin,",
+      "category": "Perseverance",
+      "generated_at": "2026-12-30T16:18:29.242685"
+    },
+    {
+      "english": "I feel nervous, but I can do it.",
+      "hindi": "मुझे घबराहट हो रही है, लेकिन मैं कर सकता",
+      "transliteration": "Mujhe GHBARAHAT ho rahi hai, LEKIN main kar sakta/sakti hoon.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-30T16:18:29.242685"
+    },
+    {
+      "english": "I feel tender, like I need care.",
+      "hindi": "मुझे नरमी महसूस हो रही है, जैसे मुझे देखभाल चाहिए।",
+      "transliteration": "Mujhe NARMI mehsoos ho rahi hai, jaise mujhe DEKHBAAL chahiye.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-30T16:18:29.242685"
+    },
+    {
+      "english": "I feel stuck, and I hate it.",
+      "hindi": "मैं अटका हुआ",
+      "transliteration": "Main ATAKaa hua/huI mehsoos kar raha/rahi hoon, aur yeh achha nahin lag raha.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-30T16:18:29.242685"
+    },
+    {
+      "english": "I feel relieved, like pressure eased off.",
+      "hindi": "मुझे राहत महसूस हो रही है, जैसे दबाव हल्का हो गया हो।",
+      "transliteration": "Mujhe RAAHAT mehsoos ho rahi hai, jaise dabaav HALKA ho gaya ho.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-30T16:18:29.242685"
+    },
+    {
+      "english": "I feel jealous, and I want to admit it.",
+      "hindi": "मुझे जलन हो रही है, और मैं इसे मान लेना चाहता",
+      "transliteration": "Mujhe JALAN ho rahi hai, aur main ise MAAN lena chahta/chahti hoon.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-30T16:18:29.242685"
+    },
+    {
+      "english": "I feel hopeful, but I’m not rushing.",
+      "hindi": "मुझे उम्मीद हो रही है, लेकिन मैं जल्दबाज़ी नहीं कर रहा",
+      "transliteration": "Mujhe UMMEED ho rahi hai, lekin main jaldbaazi nahin kar raha/rahi.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-30T16:18:29.242685"
+    },
+    {
+      "english": "I feel proud, and I’m letting it show.",
+      "hindi": "मुझे गर्व महसूस हो रहा है, और मैं इसे दिखाने दे रहा",
+      "transliteration": "Mujhe GURAV mehsoos ho raha hai, aur main ise DIKHANE de raha/rahi hoon.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-30T16:18:29.242685"
+    },
+    {
+      "english": "I forgive you, but I need trust rebuilt.",
+      "hindi": "मैं तुम्हें माफ़ करता हूँ, पर भरोसा दोबारा बनाना होगा।",
+      "transliteration": "main tumhe maaf karta hoon, par bharosa dobara banana hoga",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-30T16:18:29.242685"
+    },
+    {
+      "english": "I forgive, and I keep my limits clear.",
+      "hindi": "मैं माफ़ करता हूँ, और अपनी सीमाएँ साफ़ रखता हूँ।",
+      "transliteration": "main maaf karta hoon, aur apni seemayein saaf rakhta hoon",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-30T16:18:29.242685"
+    },
+    {
+      "english": "I choose forgiveness, not forgetting the facts.",
+      "hindi": "मैं क्षमा चुनता हूँ, सच को भूलता नहीं।",
+      "transliteration": "main kshama chunta hoon, sach ko bhoolta nahi",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-30T16:18:29.242685"
+    },
+    {
+      "english": "I’m ready to talk, not to fight.",
+      "hindi": "मैं बात करने को तैयार हूँ, लड़ने को नहीं।",
+      "transliteration": "main baat karne ko taiyar hoon, ladne ko nahi",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-30T16:18:29.242685"
+    },
+    {
+      "english": "Let’s forgive, then slow down together.",
+      "hindi": "चलो क्षमा कर लें, फिर साथ में धीरे चलते हैं।",
+      "transliteration": "chalo kshama kar lein, phir saath mein dheere chalte hain",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-30T16:18:29.242685"
+    },
+    {
+      "english": "I forgive you, and I stop replaying it.",
+      "hindi": "मैं तुम्हें माफ़ करता हूँ, और उसे बार बार नहीं दोहराता।",
+      "transliteration": "main tumhe maaf karta hoon, aur use baar baar nahi dohrata",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-30T16:18:29.242685"
+    },
+    {
+      "english": "Today, I release the need to win.",
+      "hindi": "आज मैं जीतने की ज़रूरत छोड़ देता हूँ।",
+      "transliteration": "aaj main jeetne ki zarurat chhod deta hoon",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-30T16:18:29.242685"
+    },
+    {
+      "english": "I can breathe, then respond.",
+      "hindi": "मैं सांस ले सकता",
+      "transliteration": "Main SAANS le sakta/sakti hoon, phir JAWAAB deta/deti hoon.",
+      "category": "Patience",
+      "generated_at": "2026-12-30T16:18:29.242685"
+    },
+    {
+      "english": "Give it time, I won’t push.",
+      "hindi": "इसे समय दीजिए, मैं दबाव नहीं डालूंगा",
+      "transliteration": "Ise SAMAY dijiye, main DABAAW nahi daaloonga/daaloongi.",
+      "category": "Patience",
+      "generated_at": "2026-12-30T16:18:29.242685"
+    },
+    {
+      "english": "I’ll stay kind while it unfolds.",
+      "hindi": "ये जैसे-जैसे खुलेगा, मैं दयालु",
+      "transliteration": "Ye jaise-jaise khulega, main DAYAALU bani rahoonga/rahoongi.",
+      "category": "Patience",
+      "generated_at": "2026-12-30T16:18:29.242685"
+    },
+    {
+      "english": "I can pause and let it pass.",
+      "hindi": "मैं रुककर इसे गुजरने देता",
+      "transliteration": "Main RUKK kar ise GUZARNE deta/deti hoon.",
+      "category": "Patience",
+      "generated_at": "2026-12-30T16:18:29.242685"
+    },
+    {
+      "english": "No rush, I’ll take the next step.",
+      "hindi": "कोई जल्दी नहीं, मैं अगला कदम उठाऊँगा",
+      "transliteration": "Koi JALDI nahi, main AGLa kadam uthaunga/uthaungi.",
+      "category": "Patience",
+      "generated_at": "2026-12-30T16:18:29.242685"
+    },
+    {
+      "english": "I don’t argue with the delay.",
+      "hindi": "मैं देरी से बहस नहीं करता",
+      "transliteration": "Main DEri se BAḤS nahi karta/karti.",
+      "category": "Patience",
+      "generated_at": "2026-12-30T16:18:29.242685"
+    },
+    {
+      "english": "I keep my voice even and soft.",
+      "hindi": "मैं अपनी आवाज़ को बराबर और नरम रखता",
+      "transliteration": "Main apni aawaz ko BARABAR aur NARM rakhta/rakhti hoon.",
+      "category": "Patience",
+      "generated_at": "2026-12-30T16:18:29.242685"
     }
   ],
-  "last_updated": "2026-12-29T16:39:20.999869"
+  "last_updated": "2026-12-30T16:18:29.242685"
 }
