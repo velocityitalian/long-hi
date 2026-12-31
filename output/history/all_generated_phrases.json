@@ -37207,7 +37207,399 @@
       "transliteration": "Main apni aawaz ko BARABAR aur NARM rakhta/rakhti hoon.",
       "category": "Patience",
       "generated_at": "2026-12-30T16:18:29.242685"
+    },
+    {
+      "english": "I trust my voice to carry",
+      "hindi": "मैं अपने आत्मविश्वास से अपनी आवाज़ को आगे ले जाती",
+      "transliteration": "Main apne ATMVISHWAAS se apni aawaz ko aage le jaati/leta hoon",
+      "category": "Confidence",
+      "generated_at": "2026-12-31T16:32:12.540688"
+    },
+    {
+      "english": "My calm is my power, today",
+      "hindi": "आज मेरा सुकून ही मेरी ताकत है",
+      "transliteration": "Aaj mera SUKOON hi meri TAQAT hai",
+      "category": "Confidence",
+      "generated_at": "2026-12-31T16:32:12.540688"
+    },
+    {
+      "english": "I deserve to be heard fully",
+      "hindi": "मुझे पूरी तरह सुना जाना चाहिए",
+      "transliteration": "Mujhe poori tarah SUNA jana chahiye",
+      "category": "Confidence",
+      "generated_at": "2026-12-31T16:32:12.540688"
+    },
+    {
+      "english": "I speak my needs, clearly",
+      "hindi": "मैं अपनी ज़रूरतें साफ़-साफ़ बोलता",
+      "transliteration": "Main apni zarooratein saaf-saaf bolta/bolti hoon",
+      "category": "Confidence",
+      "generated_at": "2026-12-31T16:32:12.540688"
+    },
+    {
+      "english": "Even if I doubt, I act",
+      "hindi": "संदेह हो तब भी मैं कदम बढ़ाता",
+      "transliteration": "Sandeh ho tab bhi main kadam badhata/badhati hoon",
+      "category": "Confidence",
+      "generated_at": "2026-12-31T16:32:12.540688"
+    },
+    {
+      "english": "I let my effort be enough",
+      "hindi": "मेरी मेहनत ही काफी है",
+      "transliteration": "Meri mehnat hi kaafi hai",
+      "category": "Confidence",
+      "generated_at": "2026-12-31T16:32:12.540688"
+    },
+    {
+      "english": "I can handle questions without shrinking",
+      "hindi": "मैं सवालों को संभाल सकता",
+      "transliteration": "Main sawalon ko sambhaal sakta/sakti hoon, bina sikkude",
+      "category": "Confidence",
+      "generated_at": "2026-12-31T16:32:12.540688"
+    },
+    {
+      "english": "I need Wi-Fi access for the upload.",
+      "hindi": "मुझे अपलोड के लिए वाई-फाई एक्सेस चाहिए।",
+      "transliteration": "Mujhe upload ke liye Wi-FI access chahiye.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-31T16:32:12.540688"
+    },
+    {
+      "english": "Could you help me find the folder?",
+      "hindi": "क्या आप मेरी मदद कर सकते हैं फोल्डर ढूंढने में।",
+      "transliteration": "Kya aap meri madad kar sakte hain folder dhoondhne mein.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-31T16:32:12.540688"
+    },
+    {
+      "english": "I’m setting up my workstation now.",
+      "hindi": "मैं अभी अपना वर्कस्टेशन सेट कर रहा",
+      "transliteration": "Main abhi apna workstation set kar raha/rahi hoon.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-31T16:32:12.540688"
+    },
+    {
+      "english": "Who do I contact for building security?",
+      "hindi": "बिल्डिंग सिक्योरिटी के लिए मुझे किससे बात करनी चाहिए।",
+      "transliteration": "Building security ke liye mujhe kisse baat karni chahiye.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-31T16:32:12.540688"
+    },
+    {
+      "english": "Please keep me posted on changes.",
+      "hindi": "कृपया बदलावों के बारे में मुझे अपडेट देते रहें।",
+      "transliteration": "Kripya badlaavon ke baare mein mujhe update dete rahen.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-31T16:32:12.540688"
+    },
+    {
+      "english": "I can’t log in, it keeps timing out.",
+      "hindi": "मैं लॉग इन नहीं कर पा रहा",
+      "transliteration": "Main log in nahi kar pa raha/rahi hoon, baar-baar time out ho raha hai.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-31T16:32:12.540688"
+    },
+    {
+      "english": "Can we review this before the deadline?",
+      "hindi": "क्या हम डेडलाइन से पहले इसे एक बार देख लें।",
+      "transliteration": "Kya hum deadline se pehle ise ek baar dekh lein.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-31T16:32:12.540688"
+    },
+    {
+      "english": "I’m grateful you kept it real with me",
+      "hindi": "मैं आभारी हूँ कि तुमने मेरे साथ सच बोल दिया",
+      "transliteration": "main AABHAARI HOON ki tumne mere saath SACH bol diya",
+      "category": "Gratitude",
+      "generated_at": "2026-12-31T16:32:12.540688"
+    },
+    {
+      "english": "Thanks for noticing my effort, not just outcomes",
+      "hindi": "मेरे प्रयास को देखा, सिर्फ़ नतीजों को नहीं, इसके लिए धन्यवाद",
+      "transliteration": "mere PRAYAAS ko dekha, sirf NATEEJON ko nahi, iske LIYE DHANYAVAAD",
+      "category": "Gratitude",
+      "generated_at": "2026-12-31T16:32:12.540688"
+    },
+    {
+      "english": "Thank you for helping me reset today",
+      "hindi": "आज मुझे संभलने और फिर से शुरू करने में मदद करने के लिए धन्यवाद",
+      "transliteration": "aaj mujhe sambhalne aur phir se shuru karne mein MADAD karne ke liye DHANYAVAAD",
+      "category": "Gratitude",
+      "generated_at": "2026-12-31T16:32:12.540688"
+    },
+    {
+      "english": "Your kindness made my day feel lighter",
+      "hindi": "तुम्हारी दयालुता ने मेरा दिन हल्का कर दिया",
+      "transliteration": "tumhari DAYAALUTA ne mera din HALKA kar diya",
+      "category": "Gratitude",
+      "generated_at": "2026-12-31T16:32:12.540688"
+    },
+    {
+      "english": "I appreciate you for cheering quietly",
+      "hindi": "मैं आपकी चुपचाप हौसला बढ़ाने की वजह से आभारी हूँ",
+      "transliteration": "main aapki chupchaap HOUSELA badhane ki vajah se AABHAARI hoon",
+      "category": "Gratitude",
+      "generated_at": "2026-12-31T16:32:12.540688"
+    },
+    {
+      "english": "Thanks for staying kind during stress",
+      "hindi": "तनाव में भी तुम्हारे साथ वाली नरमी के लिए धन्यवाद",
+      "transliteration": "tanaav mein bhi tumhare saath wali NARMIn ke liye DHANYAVAAD",
+      "category": "Gratitude",
+      "generated_at": "2026-12-31T16:32:12.540688"
+    },
+    {
+      "english": "I’m grateful you took my side thoughtfully",
+      "hindi": "तुमने मेरा पक्ष सोच-समझकर लिया, इसके लिए मैं आभारी हूँ",
+      "transliteration": "tumne mera paksh soch-samajhkar liya, iske liye main AABHAARI hoon",
+      "category": "Gratitude",
+      "generated_at": "2026-12-31T16:32:12.540688"
+    },
+    {
+      "english": "I come back to my own breath.",
+      "hindi": "मैं अपनी ही सांस पर लौट आता",
+      "transliteration": "Main apni hi saans par LOUT aata/ati hoon.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-31T16:32:12.540688"
+    },
+    {
+      "english": "Right now, I don’t have to solve.",
+      "hindi": "अभी मुझे सब कुछ हल करने की जरूरत नहीं है।",
+      "transliteration": "Abhi mujhe sab kuchh hal KARNE ki zaroorat nahin hai.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-31T16:32:12.540688"
+    },
+    {
+      "english": "I let my thoughts pass like clouds.",
+      "hindi": "मैं अपने विचारों को बादलों की तरह गुजरने देता",
+      "transliteration": "Main apne VICHARON ko BADLON ki tarah GUZARNE deta/deti hoon.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-31T16:32:12.540688"
+    },
+    {
+      "english": "My mind can rest, even briefly.",
+      "hindi": "मेरा मन थोड़ी देर भी आराम कर सकता है।",
+      "transliteration": "Mera mann thodi der bhi AARAM kar sakta hai.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-31T16:32:12.540688"
+    },
+    {
+      "english": "I soften, before I react.",
+      "hindi": "मैं प्रतिक्रिया देने से पहले अपने आप को नरम करता",
+      "transliteration": "Main pratikriya dene se PEHLE apne aap ko NARAM karta/kar-ti hoon.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-31T16:32:12.540688"
+    },
+    {
+      "english": "I unhook from the loud story.",
+      "hindi": "मैं उस तेज कहानी से खुद को अलग कर देता",
+      "transliteration": "Main us tez kahani se khud ko alag kar deta/deti hoon.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-31T16:32:12.540688"
+    },
+    {
+      "english": "Peace can start in one small moment.",
+      "hindi": "शांति एक छोटे से पल से शुरू हो सकती है।",
+      "transliteration": "Shaanti ek chhote se PAL se shuru ho sakti hai.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-31T16:32:12.540688"
+    },
+    {
+      "english": "Are you available for a quick call?",
+      "hindi": "क्या आप एक छोटी कॉल के लिए उपलब्ध हैं?",
+      "transliteration": "KYA aap ek chhoti CALL ke liye UPLABDH hain?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-31T16:32:12.540688"
+    },
+    {
+      "english": "I have a small update for you.",
+      "hindi": "मेरे पास आपके लिए एक छोटा अपडेट है।",
+      "transliteration": "MERE paas aapke liye ek CHHOTA updeet hai.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-31T16:32:12.540688"
+    },
+    {
+      "english": "I sent a voice note too.",
+      "hindi": "मैंने एक वॉइस नोट भी भेजा है।",
+      "transliteration": "MAINE ek VOICE note bhi bheja hai.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-31T16:32:12.540688"
+    },
+    {
+      "english": "Can we confirm the appointment details?",
+      "hindi": "क्या हम अपॉइंटमेंट की डिटेल्स कन्फर्म कर लें?",
+      "transliteration": "KYA hum APPOINTMENT ki DETAILS confirm kar lein?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-31T16:32:12.540688"
+    },
+    {
+      "english": "I’m calling about the address change.",
+      "hindi": "मैं पते में बदलाव के बारे में कॉल कर रहा",
+      "transliteration": "Main PATE mein BADLAV ke baare mein CALL kar raha/rahi hoon.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-31T16:32:12.540688"
+    },
+    {
+      "english": "Could you send that by email too?",
+      "hindi": "क्या आप वह ईमेल से भी भेज सकते हैं?",
+      "transliteration": "KYA aap vah EMAIL se bhi bhej sakte hain?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-31T16:32:12.540688"
+    },
+    {
+      "english": "I need to reach you today urgently.",
+      "hindi": "मुझे आज आपको तुरंत संपर्क करना है।",
+      "transliteration": "Mujhe aaj aapko TURANT sampark karna hai.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-31T16:32:12.540688"
+    },
+    {
+      "english": "I thank my body for today",
+      "hindi": "मैं आज मेरे शरीर का धन्यवाद करती",
+      "transliteration": "main aaj mere shareer ka dhanyavaad karti/karte hoon,",
+      "category": "Happiness",
+      "generated_at": "2026-12-31T16:32:12.540688"
+    },
+    {
+      "english": "I let silence heal for a minute",
+      "hindi": "मैं एक मिनट के लिए चुप्पी को हद से ज्यादा सुकून देने देती",
+      "transliteration": "main ek minute ke liye chuppi ko had se zyada sukoon dene deti/deta hoon,",
+      "category": "Happiness",
+      "generated_at": "2026-12-31T16:32:12.540688"
+    },
+    {
+      "english": "I choose soft words, always",
+      "hindi": "मैं हमेशा नरम शब्द चुनती",
+      "transliteration": "main hamesha naram shabd chunti/chunta hoon,",
+      "category": "Happiness",
+      "generated_at": "2026-12-31T16:32:12.540688"
+    },
+    {
+      "english": "Music on, worries fade a bit",
+      "hindi": "गाना चालू, मेरी चिंताएँ थोड़ी कम हो जाती हैं,",
+      "transliteration": "gaana chaalu, meri chintayein thodi kam ho jaati hain,",
+      "category": "Happiness",
+      "generated_at": "2026-12-31T16:32:12.540688"
+    },
+    {
+      "english": "I text back, then breathe",
+      "hindi": "मैं जवाब भेजती",
+      "transliteration": "main jawaab bhejti/bhejta hoon, phir aaram se saans leti/leeta hoon,",
+      "category": "Happiness",
+      "generated_at": "2026-12-31T16:32:12.540688"
+    },
+    {
+      "english": "I open a window for fresh air",
+      "hindi": "मैं ताज़ी हवा के लिए खिड़की खोलती",
+      "transliteration": "main taazi hawa ke liye khidki kholti/kholta hoon,",
+      "category": "Happiness",
+      "generated_at": "2026-12-31T16:32:12.540688"
+    },
+    {
+      "english": "I cuddle my blanket, feel safe",
+      "hindi": "मैं कम्बल ओढ़कर खुद को सुरक्षित महसूस करती",
+      "transliteration": "main kambal odhkar khud ko surakshit mehsoos karti/karta hoon,",
+      "category": "Happiness",
+      "generated_at": "2026-12-31T16:32:12.540688"
+    },
+    {
+      "english": "Dinner sounds perfect, want to go?",
+      "hindi": "डिनर पर चलते हैं, चलोगे?",
+      "transliteration": "Diner par CHALte hain, chaloGE?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-31T16:32:12.540688"
+    },
+    {
+      "english": "Your texts make my day better.",
+      "hindi": "तुम्हारे मैसेज मेरा दिन बेहतर बना देते हैं।",
+      "transliteration": "Tumhaare MAI-jij mera DIN behtar bana DETE hain.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-31T16:32:12.540688"
+    },
+    {
+      "english": "I want a slow, real connection.",
+      "hindi": "मुझे एक धीमा, सच्चा कनेक्शन चाहिए।",
+      "transliteration": "Mujhe ek DHII-ma, SAC-cha conNEK-shan CHAHI-e.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-31T16:32:12.540688"
+    },
+    {
+      "english": "Can we steal a few minutes?",
+      "hindi": "क्या हम कुछ मिनट चुरा सकते हैं?",
+      "transliteration": "Kya hum kuch MIN-t chura saKTE hain?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-31T16:32:12.540688"
+    },
+    {
+      "english": "Tell me, what flirt looks like to you?",
+      "hindi": "बताओ, तुम्हारे हिसाब से फ्लर्ट कैसा होता है?",
+      "transliteration": "BA-tao, tumhaare HISaab se FLIRT kaisa HO-ta hai?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-31T16:32:12.540688"
+    },
+    {
+      "english": "I love how you listen to me.",
+      "hindi": "मुझे बहुत पसंद है, तुम मेरी बात ध्यान से सुनते हो।",
+      "transliteration": "Mujhe bahut PASAND hai, tum MERI baat dhyaan se SUN-te ho.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-31T16:32:12.540688"
+    },
+    {
+      "english": "Let’s share stories, no rush tonight.",
+      "hindi": "आज रात, जल्दी नहीं, चलो साथ में बातें करें।",
+      "transliteration": "Aaj Raat, jaldee nahi, chalo saath mein BAATEIN karein.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-31T16:32:12.540688"
+    },
+    {
+      "english": "I’m on the same page, mostly.",
+      "hindi": "मैं ज़्यादातर उसी बात पर हूँ।",
+      "transliteration": "Main ZYAADATAR USI BAAT PAR HŪṄ.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-31T16:32:12.540688"
+    },
+    {
+      "english": "Fair point, but I disagree on timing.",
+      "hindi": "बात ठीक है, लेकिन समय को लेकर मैं अलग हूँ।",
+      "transliteration": "Baat THIK HAI, LEKIN SAMAY ko LEKAR MAIN ALAG HŪṄ.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-31T16:32:12.540688"
+    },
+    {
+      "english": "I agree, and here’s the key difference.",
+      "hindi": "मैं सहमत हूँ, लेकिन असली फर्क यह है।",
+      "transliteration": "Main SAHMAT HŪṄ, LEKIN ASLI FARK YAH HAI.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-31T16:32:12.540688"
+    },
+    {
+      "english": "That’s tempting, but I’m not convinced.",
+      "hindi": "यह लुभावना है, मगर मैं नहीं मान रहा।",
+      "transliteration": "Yah LUBHAAVANĀ HAI, MAGAR MAIN NAHIN MAAN RAHĀ.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-31T16:32:12.540688"
+    },
+    {
+      "english": "I get it, and I still disagree.",
+      "hindi": "मैं समझ गया, फिर भी मैं सहमत नहीं हूँ।",
+      "transliteration": "Main SAMajh GAYĀ, PHIR BHI MAIN SAHMAT NAHIN HŪṄ.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-31T16:32:12.540688"
+    },
+    {
+      "english": "Yes, I like that direction.",
+      "hindi": "हाँ, मुझे यह दिशा पसंद है।",
+      "transliteration": "HĀŊ, MUJHE YAH DISHA PASAND HAI.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-31T16:32:12.540688"
+    },
+    {
+      "english": "We can agree to disagree for now.",
+      "hindi": "अभी के लिए हम मतभेद रहने दें।",
+      "transliteration": "Abhī KE LIYE HAM MATBHEd REHNE DEṈ.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-31T16:32:12.540688"
     }
   ],
-  "last_updated": "2026-12-30T16:18:29.242685"
+  "last_updated": "2026-12-31T16:32:12.540688"
 }
