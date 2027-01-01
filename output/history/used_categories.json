@@ -1699,7 +1699,39 @@
     {
       "category": "Agreeing & Disagreeing",
       "date": "2026-12-31"
+    },
+    {
+      "category": "Love",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Doctor & Pharmacy",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Meeting People & Greetings",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Purpose",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Celebrations & Parties",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Travel & Airport",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Daily Routine",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Courage",
+      "date": "2027-01-01"
     }
   ],
-  "last_updated": "2026-12-31T16:32:12.569356"
+  "last_updated": "2027-01-01T16:49:18.368489"
 }
